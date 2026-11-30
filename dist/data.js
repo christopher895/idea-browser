@@ -5325,5 +5325,561 @@ window.IDEAS = [
         "https://www.etsy.com/listing/4607357588"
       ]
     ]
+  },
+  {
+    "id": "referee-earnings-ledger",
+    "name": "GameLedger",
+    "title": "One earnings, payment and mileage log for sports officials who work for several assignors",
+    "category": "Sports",
+    "model": "B2C",
+    "type": "Mobile app",
+    "summary": "An app for part-time referees and umpires who take games from several assigning platforms, pulling every game into one log of fees owed, fees paid and miles driven for tax time. Officials do keep their own spreadsheets and forum threads describe unpaid games, but a new app (RefReady) already claims imports from ArbiterSports, Assignr and GameOfficials with mileage and tax summaries, a $3.99 app covers manual tracking, and payment platforms increasingly handle pay and 1099s. Buyers are hobby-income individuals with small budgets.",
+    "buyer": "Part-time high school and youth sports officials (basketball, soccer, baseball, softball) who work games for two or more assignors or associations. The official is the payer.",
+    "problem": "Officials are independent contractors who may receive several 1099s or none, and must reconcile fees across assignors, chase unpaid game checks and keep a contemporaneous mileage log. Forum posters describe building their own spreadsheets with date, school, fee, assignor and mileage, and threads describe games left unpaid for months.",
+    "solution": "If pursued: import schedules from assigning platforms (iCal or account link), mark each game paid or unpaid, auto-calculate mileage from venue addresses, and export a year-end income and mileage summary per payer.",
+    "revenue": "Hypothesis (unvalidated): $3-6 per month or $25-40 per year per official. Anchors seen are offers, not proof of buyers: Officials Assistant listed at $3.99, RefReady Pro at $9.99 per month.",
+    "gap": "Alternatives: RefReady (claims imports from ArbiterSports, Assignr and GameOfficials, mileage tracking and tax summaries; free with paid tiers), Officials Assistant ($3.99, iCal import, paid/unpaid flags, expenses), Refr Sports and ArbiterPay (earnings and payouts inside the payment platform), general mileage apps (Everlance, Hurdlr, QuickBooks Self-Employed), and personal spreadsheets. RefReady appears to cover the proposed workflow; no uncovered segment was found.",
+    "timing": "Payment platforms (Refr, Arbiter) are moving officials to digital payouts and centralized 1099s, which shrinks the reconciliation problem rather than growing it.",
+    "fit": "Unconfirmed assumptions. The builder is a solo software developer with no confirmed officiating background or access to officials associations. Assigning-platform imports may depend on unofficial calendar feeds that can break.",
+    "risks": [
+      "Direct competitor: RefReady already claims multi-platform imports, mileage and tax summaries.",
+      "Small budgets: officiating is side income; the cheapest app found sells for $3.99 once.",
+      "Shrinking pain: payment platforms increasingly pay officials digitally and issue 1099s.",
+      "Integration fragility: platforms may not offer stable APIs for third-party imports.",
+      "Evidence quality: forum material is mostly old and every page fetch failed."
+    ],
+    "pilot": [
+      "Interview 10 officials who worked for 3 or more assignors last season (recruit through local officials associations). Ask how they tracked games and pay last season, whether any game went unpaid and for how long, and whether they tried RefReady or Officials Assistant. Stop if fewer than 4 report an unpaid or lost game fee in the last year.",
+      "If interviews pass, offer a $20 per season concierge tracker (shared spreadsheet plus monthly unpaid-game report) to 10 officials. Success means 5 pay. Stop if fewer than 3 pay or most say RefReady already does this."
+    ],
+    "assumptions": [
+      "That multi-assignor officials lose track of unpaid fees often enough to pay is assumed from old forum anecdotes.",
+      "RefReady's import and mileage features are vendor claims and untested.",
+      "The number of officials working for several assignors is unknown.",
+      "The price range is a hypothesis with no buyer evidence."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Several officials independently describe hand-built spreadsheets for games, fees and mileage, and forum threads describe unpaid games, so the problem is real. But a recent app (RefReady) already markets the exact multi-platform import, mileage and tax-summary workflow, a cheap manual app exists, payment platforms are absorbing payouts and 1099s, and buyers spend little on hobby income. Confidence is limited because every page fetch failed and the forum material is mostly years old. This would move to Watch if officials reported RefReady imports failing or recent, repeated unpaid-fee problems across assignors.",
+    "nextStep": "Shelve the idea. If revisiting, check RefReady reviews after a full season and search officials associations for recent complaints about unpaid game fees.",
+    "evidence": "Researched report",
+    "status": "Officials keep their own spreadsheets, but an app already claims the full multi-assignor workflow",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist, including forum.officiating.com and apps.apple.com), so every entry relies on search-result summaries and is unverified until re-fetched. Official voices come from The Official Forum threads, mostly from roughly 2003-2013. App features and prices come from App Store listings as summarized by search. Vendor blogs (Refr Sports) and a beancount.io guide were seen but are logged only where they describe the landscape.",
+    "reviewedAt": "2026-11-30",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Officials described tracking date, school, fee and mileage in spreadsheets, one using a lookup table so miles fill in when the school is entered, another logging every game, meeting and trip, and a third tracking expenses, location, association, assignor and mileage.",
+        "label": "The Official Forum: basketball software thread",
+        "url": "https://forum.officiating.com/basketball/923-software.html",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Independent officials build their own game, fee and mileage logs.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Thread date not seen; likely old. Several distinct posters, but the same thread counts as one community signal."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Officials described an AAU assigner who kept officials’ money; replies discussed an intent-to-sue letter and small claims court, and noted legal fees could exceed the amount owed.",
+        "label": "The Official Forum: AAU non-payment issues",
+        "url": "https://forum.officiating.com/basketball/96133-aau-non-payment-issues-print.html",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Unpaid game fees happen and are costly to recover.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Thread date not seen; search summary described related forum material as roughly 2003-2013. A single incident discussed by several people."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "A thread about a payment provider described colleges prepaying a company that was supposed to pay officials after games, with an official reporting games from January still unpaid and one school deciding to pay officials directly.",
+        "label": "The Official Forum: AssignByWeb problems",
+        "url": "https://forum.officiating.com/basketball/52339-assignbyweb-problems-print.html",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Payment intermediaries have left officials unpaid.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Thread date not seen; probably old. Attribution of each quote to this thread versus the AAU thread is from a combined search summary."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "A forum member said they document all officiating income by game, including mileage compensation, and record all miles driven as expenses; other posters disagreed about how mileage paid in game checks should be treated.",
+        "label": "The Official Forum: tax question",
+        "url": "https://forum.officiating.com/basketball/93642-tax-question.html",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Officials track income and mileage themselves for taxes and find the rules confusing.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Thread date not seen. Tax positions are posters’ opinions, not guidance."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The listing says RefReady imports games from ArbiterSports, Assignr and GameOfficials, logs game fees from the schedule, tracks mileage to and from matches and gives summaries for tax season. It is free with RefReady Pro at $9.99 per month and a coordinator plan at $14.99 per month; it had too few ratings to show an overview.",
+        "label": "App Store: RefReady",
+        "url": "https://apps.apple.com/us/app/refready/id6765746933",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A direct competitor already markets the proposed workflow (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor claims; imports untested; no reviews; aimed at youth soccer referees per one summary."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Officials Assistant is listed at $3.99 and lets officials and umpires track their schedule, get reminders, flag games as paid when the check arrives and track expenses by sport; it can import schedules via iCal. It showed one rating averaging 2.0.",
+        "label": "App Store: Officials Assistant",
+        "url": "https://apps.apple.com/us/app/id1447764972",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A cheap manual tracker already exists (counterevidence); low ratings count suggests little traction.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Price is an offer, not proof of buyers."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Refr Sports describes earnings tracking with detailed reports and weekly direct deposits for officials.",
+        "label": "App Store: Refr Sports",
+        "url": "https://apps.apple.com/us/app/refr-sports/id1629866058",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Payment platforms already give officials earnings records (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Covers only games paid through Refr."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The blog says most non-professional officials in the US and Canada are independent contractors responsible for tracking their own income, may receive multiple 1099s or none, and should track mileage, uniforms and equipment.",
+        "label": "Refr Sports blog: best way to manage taxes as a referee",
+        "url": "https://www.refrsports.com/blog/best-way-to-manage-taxes-as-a-referee",
+        "sourceType": "vendor",
+        "publishedAt": "2025-06-23",
+        "supports": "Self-tracking is a recognized need among officials.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor content marketing; also states Refr handles W-9 collection and 1099s from the 2025 tax year, a vendor claim."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The article describes online officials payment systems that record game fees electronically, with ease of keeping track of game fee payments listed as a benefit.",
+        "label": "NFHS: options in online officials payment systems",
+        "url": "https://nfhs.org/stories/options-in-online-officials-payment-systems",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Electronic payment systems reduce the tracking problem (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Date not seen; adoption by schools and associations varies."
+      }
+    ],
+    "sources": [
+      [
+        "The Official Forum: basketball software thread",
+        "https://forum.officiating.com/basketball/923-software.html"
+      ],
+      [
+        "The Official Forum: AAU non-payment issues",
+        "https://forum.officiating.com/basketball/96133-aau-non-payment-issues-print.html"
+      ],
+      [
+        "The Official Forum: AssignByWeb problems",
+        "https://forum.officiating.com/basketball/52339-assignbyweb-problems-print.html"
+      ],
+      [
+        "The Official Forum: tax question",
+        "https://forum.officiating.com/basketball/93642-tax-question.html"
+      ],
+      [
+        "App Store: RefReady",
+        "https://apps.apple.com/us/app/refready/id6765746933"
+      ],
+      [
+        "App Store: Officials Assistant",
+        "https://apps.apple.com/us/app/id1447764972"
+      ],
+      [
+        "App Store: Refr Sports",
+        "https://apps.apple.com/us/app/refr-sports/id1629866058"
+      ],
+      [
+        "Refr Sports blog: best way to manage taxes as a referee",
+        "https://www.refrsports.com/blog/best-way-to-manage-taxes-as-a-referee"
+      ],
+      [
+        "NFHS: options in online officials payment systems",
+        "https://nfhs.org/stories/options-in-online-officials-payment-systems"
+      ]
+    ]
+  },
+  {
+    "id": "family-conservator-accounting",
+    "name": "WardBooks",
+    "title": "Annual court accounting prep for family members serving as conservators",
+    "category": "Legal",
+    "model": "B2C",
+    "type": "SaaS",
+    "summary": "A guided ledger for adult children and other family members appointed as conservators or guardians of the estate, turning bank activity into the annual accounting the probate court requires. Courts do flag late, unbalanced and undocumented accountings, and public fiduciaries charge for the work. But several states already provide free online filing or tracking tools, forms differ by state and county, family conservators file once a year for a few years, and the only customer voice found was a vague complaint about paperwork stress.",
+    "buyer": "Family members (often an adult child) appointed by a probate court as conservator or guardian of the estate for one relative. The conservator is the user; fees may be paid from the protected person’s estate with court approval.",
+    "problem": "Conservators must file an annual accounting, typically within 60 days of each appointment anniversary, listing money received and paid from each account, to whom and why, with bank statements and receipts. Courts and auditors report recurring defects: late filings, wrong periods, missing statements or schedules, and accounts that do not balance.",
+    "solution": "If pursued: connect or upload the protected person’s bank statements, categorize transactions into the court’s schedules, flag missing receipts, reconcile opening and closing balances and produce a state-specific accounting form or attachment.",
+    "revenue": "Hypothesis (unvalidated): $99-199 per annual accounting. Anchors seen are offers or fee schedules, not proof of buyers: Yuma County public fiduciary charges $350 for an annual or final accounting; Maricopa County lists $85 per hour for fiduciary work.",
+    "gap": "Alternatives: free court tools (Texas Guardianship Online Reporting System, Pennsylvania Guardianship Tracking System, MyMNGuardian, Illinois 22nd Circuit Guardianship Accounting Program, Alaska’s income and expense tracking software), state paper forms and checklists, Thomson Reuters’ California accounting calculator for attorneys, professional fiduciary software (Tekoa, Trust Accountant), Quicken or Excel exports that several courts accept, bookkeepers and fiduciary tax firms, and the family’s attorney. A national consumer tool spanning states was not found, but state-by-state form differences are what make one expensive to build.",
+    "timing": "Court oversight is tightening in some states (audit programs, online filing portals), which helps compliance demand but also means courts build their own free tools.",
+    "fit": "Unconfirmed assumptions. The builder is a solo software developer with no confirmed probate or fiduciary accounting background. Each state needs its own output format, and errors carry legal consequences for users.",
+    "risks": [
+      "Free government substitutes: at least five state or county courts offer their own filing or tracking tools.",
+      "Fragmentation: forms, schedules and deadlines differ by state and sometimes county.",
+      "Episodic, short-lived customers: one filing per year, ending when the protected person dies.",
+      "Liability and trust: a wrong accounting can bring court sanctions; users may prefer their attorney.",
+      "Weak customer evidence: no family conservator was seen describing time or money spent on accountings.",
+      "Evidence quality: every page fetch failed; all entries rely on search summaries."
+    ],
+    "pilot": [
+      "Pick one state without a free court tool (to be confirmed) and interview 8 family conservators recruited through elder-law attorneys or caregiver groups. Ask how they prepared their last accounting, how long it took, what they paid an attorney or bookkeeper, and whether the court sent it back. Stop if fewer than 3 spent over 10 hours or paid over $300.",
+      "If interviews pass, prepare 3 accountings by hand from statements for $149 each. Success means 2 pay and the court accepts the filings without correction. Stop if attorneys insist on preparing them or the court rejects the format."
+    ],
+    "assumptions": [
+      "That family conservators struggle enough to pay is inferred from court guidance and audit checklists, not from customer reports.",
+      "Which states lack free court tools has not been mapped.",
+      "Whether an estate can reimburse a software fee without court approval is unknown and likely varies by state.",
+      "The price range is a hypothesis with no buyer evidence."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Courts and oversight bodies repeatedly describe the same accounting defects (late filings, missing statements, accounts that do not balance), and public fiduciaries charge hundreds of dollars per accounting, so the task is real and sometimes paid for. But several states give conservators free online tools, forms vary by jurisdiction, each customer files once a year for a limited time, and no family conservator was found describing the cost. A solo builder would face high per-state build cost and legal-risk support for small, short-lived revenue. Confidence is limited because every page fetch failed. This would move to Watch if several family conservators in one large state without a court tool reported paying $300 or more for preparation or having accountings returned.",
+    "nextStep": "Shelve the idea. If revisiting, map which large states lack a free court filing tool and ask elder-law attorneys what they charge family conservators for annual accountings.",
+    "evidence": "Researched report",
+    "status": "Courts flag accounting errors, but free court tools exist and family demand is unconfirmed",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist, including agingcare.com), so every entry relies on search-result summaries and is unverified until re-fetched. Most sources are court and government pages; no Reddit or forum thread from a family conservator about accountings was found, and an AgingCare post calling paperwork stressful was not logged because it did not clearly concern accountings. A DimovTax page marketing conservatorship bookkeeping was seen but showed no pricing.",
+    "reviewedAt": "2026-11-30",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The review protocol lists red flags including late accountings or reports, incorrect reporting periods, reports lacking standard forms, schedules or supporting documentation, and financial documents that do not balance or are mathematically inaccurate.",
+        "label": "National Center for State Courts: Accounting Red Flags",
+        "url": "https://ncfsc-web.squiz.cloud/__data/assets/pdf_file/0026/87191/Accounting-Red-Flags.pdf",
+        "sourceType": "research",
+        "publishedAt": null,
+        "supports": "Accounting defects recur often enough for courts to codify them.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Red flags cover misconduct as well as honest errors and do not separate family from professional fiduciaries. Attribution to NCSC is from the search summary; date not seen."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The clerk’s audit guidance lists recurring defects in guardianship accountings, such as missing bank statements for the final day of the period and missing invoices, and says forgetting schedule E is the most common mistake in final accountings.",
+        "label": "Lake County (FL) Clerk: guardianship audits",
+        "url": "https://www.lakecountyclerkfl.gov/departments/inspector-general/guardianship-audits/",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Auditors see the same preparation mistakes repeatedly.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One county; frequency counts not seen."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "A court handout for guardians of the estate stresses record keeping, saying sloppy records equals sloppy guardian.",
+        "label": "Washington Courts: Reporting to the Court when you are Guardian of the Estate",
+        "url": "https://www.courts.wa.gov/content/publicUpload/Guardian%20WINGS%20II/Reporting%20to%20the%20Court%20when%20you%20are%20Guardian%20of%20the%20Estate%20Handourt.pdf",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Courts see record keeping as a weak point for lay guardians.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Guidance, not a measure of how often guardians struggle."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Utah requires a conservator’s annual accounting within 60 days after each anniversary of appointment, alongside a separate annual guardian status report.",
+        "label": "Utah Courts: Reports required from the guardian and conservator",
+        "url": "https://www.utcourts.gov/howto/family/gc/reports.html",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "The obligation is recurring and deadline-bound.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One state; deadlines vary elsewhere."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Nebraska lets conservators attach a report from accounting software such as Excel or Quicken if it lists amounts received and paid from each account, to whom and for what purpose; some reporting can be waived for good cause, and a court-approved budget option exists.",
+        "label": "Nebraska Supreme Court: Guardianship and conservatorship reporting requirements",
+        "url": "https://supremecourt.nebraska.gov/book/export/html/2094",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Generic tools already satisfy some courts (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One state."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Texas offers an online system that walks guardians through annual reports, annual accounts and inventories with a question-based guide; the annual account is due within 60 days of the anniversary of qualification.",
+        "label": "Texas Guardianship Online Reporting System: Help",
+        "url": "https://guardianship.txcourts.gov/Home/Help",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "A large state provides a free guided tool (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Whether use is free or mandatory was not confirmed."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "MyMNGuardian is an electronic tool for guardians or their attorneys to prepare, review and file annual reports.",
+        "label": "Minnesota Judicial Branch: MyMNGuardian",
+        "url": "https://mncourts.gov/mmg",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Another state offers a free filing tool (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Scope (reports versus full accountings) not confirmed."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The circuit’s Guardianship Accounting Program gives guardians a structured filing process with automated checks on reports.",
+        "label": "22nd Judicial Circuit of Illinois: Guardianship Accounting Program",
+        "url": "https://www.22ndcircuitil.gov/guardianship-accounting-program/",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Even individual circuits build their own accounting tools (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One county circuit."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Alaska offers income and expense tracking software for personal use; the court does not see the data, and using it does not replace documentation such as bank statements and receipts.",
+        "label": "Alaska Court System: Self-Help guardianship and conservatorship",
+        "url": "https://courts.alaska.gov/shc/guardian-conservator/",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Free tracking software is available to conservators (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Personal tracking only, not a filing system."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Yuma County’s public fiduciary lists $350 for an annual or final accounting and a $500 annual administrative fee, taken only after court approval.",
+        "label": "Yuma County: Public Fiduciary fee schedule",
+        "url": "https://www.yumacountyaz.gov/government/public-fiduciary/fee-schedule",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Preparing an accounting carries a recognized price when a fiduciary does it.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. A public fiduciary fee schedule, not evidence that family conservators pay anyone."
+      }
+    ],
+    "sources": [
+      [
+        "National Center for State Courts: Accounting Red Flags",
+        "https://ncfsc-web.squiz.cloud/__data/assets/pdf_file/0026/87191/Accounting-Red-Flags.pdf"
+      ],
+      [
+        "Lake County (FL) Clerk: guardianship audits",
+        "https://www.lakecountyclerkfl.gov/departments/inspector-general/guardianship-audits/"
+      ],
+      [
+        "Washington Courts: Reporting to the Court when you are Guardian of the Estate",
+        "https://www.courts.wa.gov/content/publicUpload/Guardian%20WINGS%20II/Reporting%20to%20the%20Court%20when%20you%20are%20Guardian%20of%20the%20Estate%20Handourt.pdf"
+      ],
+      [
+        "Utah Courts: Reports required from the guardian and conservator",
+        "https://www.utcourts.gov/howto/family/gc/reports.html"
+      ],
+      [
+        "Nebraska Supreme Court: Guardianship and conservatorship reporting requirements",
+        "https://supremecourt.nebraska.gov/book/export/html/2094"
+      ],
+      [
+        "Texas Guardianship Online Reporting System: Help",
+        "https://guardianship.txcourts.gov/Home/Help"
+      ],
+      [
+        "Minnesota Judicial Branch: MyMNGuardian",
+        "https://mncourts.gov/mmg"
+      ],
+      [
+        "22nd Judicial Circuit of Illinois: Guardianship Accounting Program",
+        "https://www.22ndcircuitil.gov/guardianship-accounting-program/"
+      ],
+      [
+        "Alaska Court System: Self-Help guardianship and conservatorship",
+        "https://courts.alaska.gov/shc/guardian-conservator/"
+      ],
+      [
+        "Yuma County: Public Fiduciary fee schedule",
+        "https://www.yumacountyaz.gov/government/public-fiduciary/fee-schedule"
+      ]
+    ]
+  },
+  {
+    "id": "shared-kitchen-booking",
+    "name": "PrepSlot",
+    "title": "Booking and hourly billing for small shared commercial kitchens",
+    "category": "Food & Beverage",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "Scheduling, hour tracking and invoicing for small shared-use and incubator commercial kitchens that rent time to caterers, food trucks and packaged-food startups. Manual booking and billing is a real cost: a student case study estimated automation would save one food hub director about 24 hours a month. But a dedicated incumbent (The Food Corridor, reported from $129 per month and powering 80+ kitchens) plus coworking platforms that target kitchens already serve a market of only several hundred facilities.",
+    "buyer": "Owners or managers of independent shared-use, commissary or incubator kitchens renting hourly or monthly blocks to food businesses. The operator is the payer; many are nonprofits or economic-development programs.",
+    "problem": "Operators take booking requests, check calendars by hand, track hours used against prepaid plans, bill overtime and chase payment, often personally. Most offer monthly prepaid hours with no rollover or pay-as-you-go, which makes usage tracking and billing rules fiddly.",
+    "solution": "If pursued: a tenant booking calendar for stations and equipment, check-in hour tracking, prepaid-hour balances, automatic monthly invoices and card autopay, and compliance-document reminders.",
+    "revenue": "Hypothesis (unvalidated): $49-99 per month per kitchen. Anchors seen are offers, not proof of buyers: The Food Corridor reported from $129 per month on one review site; a commissary spreadsheet system sells for $82 on Payhip.",
+    "gap": "Alternatives: The Food Corridor (shared-kitchen-specific booking, billing and compliance), Spacebring and Optix (coworking platforms with shared-kitchen pages), Nexudus (evaluated by a food hub), Google Calendar plus QuickBooks, and paid spreadsheet systems. A cheaper tier for very small kitchens is the only possible opening, and no evidence was found that those kitchens are dissatisfied with current options.",
+    "timing": "Shared kitchens grew quickly in the last decade (a 2023 operator survey reported 38% of incubator kitchens launched since 2020), but no new trigger for switching software was found.",
+    "fit": "Unconfirmed assumptions. The builder is a solo software developer with no confirmed access to kitchen operators. Operators gather through The Food Corridor’s own network, which is controlled by the incumbent.",
+    "risks": [
+      "Dedicated incumbent: The Food Corridor serves 80+ facilities and runs the industry’s survey and toolkit.",
+      "Small market: the number of shared kitchens is in the hundreds, not thousands.",
+      "Budget-constrained buyers: many kitchens are nonprofits or grant-funded.",
+      "Substitutes: coworking booking platforms and calendar-plus-accounting setups.",
+      "Evidence quality: every page fetch failed; the time-savings figure comes from one student project."
+    ],
+    "pilot": [
+      "Interview 8 shared kitchen operators with fewer than 20 tenants who do not use The Food Corridor. Ask how they booked and billed last month, how many hours it took, and why they have not bought kitchen software. Stop if fewer than 3 spend over 8 hours a month or most cite reasons other than price.",
+      "If interviews pass, run booking and billing for 2 kitchens for one month at $59. Success means both pay for a second month. Stop if operators will not move tenants to a new booking flow."
+    ],
+    "assumptions": [
+      "That small kitchens still schedule and bill by hand is supported only by one food hub case study and vendor marketing.",
+      "The number of shared kitchens and how many use software are unknown.",
+      "The Food Corridor’s current price was not confirmed.",
+      "The price range is a hypothesis with no buyer evidence."
+    ],
+    "level": "costly-workaround",
+    "verdict": "Pass",
+    "verdictRationale": "Manual scheduling and billing has a measurable cost (an estimated 24 hours a month at one food hub) and operators commonly carry the work themselves. But a well-established, shared-kitchen-specific incumbent already covers booking, billing and compliance, coworking platforms compete too, the market numbers in the hundreds of facilities, and many buyers are budget-limited nonprofits. Confidence is limited because every page fetch failed and the cost estimate comes from a single student project. This would move to Watch if small operators described leaving or rejecting The Food Corridor on price or fit.",
+    "nextStep": "Shelve the idea. If revisiting, interview operators who left The Food Corridor or chose spreadsheets over it.",
+    "evidence": "Researched report",
+    "status": "Manual booking costs operators time, but a dedicated incumbent serves a small market",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. Survey figures come from The Food Corridor, the main incumbent, whose 2023 survey had 199 responses per the summary; its methodology was not checked. A search summary cited a figure of nearly 625 kitchens in a Culinary Incubator database without a clearly identified page, so it is not logged as evidence. No independent reviews of The Food Corridor were found.",
+    "reviewedAt": "2026-11-30",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The case study says scheduling and billing at the food hub took a lot of time because the director did them by hand, booking entrepreneurs into a Google Calendar, and estimates automated scheduling would save the director about 24 hours per month. The project evaluated Nexudus for booking and billing.",
+        "label": "WPI student project: Worcester Regional Food Hub kitchen report",
+        "url": "https://digital.wpi.edu/downloads/js956j49j?locale=de",
+        "sourceType": "research",
+        "publishedAt": null,
+        "supports": "Manual booking and billing has a measurable time cost.",
+        "level": "costly-workaround",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Student project about one facility; the savings figure is an estimate. Date not seen."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Per the survey summary, 54% of shared kitchen operators offer monthly prepaid plans with no rollover and 39% offer pay-as-you-go for some renters; two-thirds of incubator kitchens opened after 2010 and 38% since 2020.",
+        "label": "The Food Corridor: 2023 Shared Kitchen Operator Survey data summary",
+        "url": "https://thefoodcorridor.com/toolkit-guide/chapter-21",
+        "sourceType": "vendor",
+        "publishedAt": "2023",
+        "supports": "Billing models require tracking hours against plans.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Survey by the main incumbent; 199 responses per one summary; methodology not checked."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The guide lists a kitchen operator’s duties as marketing and recruitment, onboarding, scheduling, billing and financial management, and special events.",
+        "label": "The Food Corridor toolkit: staffing and team management",
+        "url": "https://www.thefoodcorridor.com/toolkit-guide/staffing-and-team-management/",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Operators often carry scheduling and billing themselves.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor guidance, not a measured burden."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The toolkit notes that subscription systems streamline scheduling, invoicing and payments, manage multiple equipment and space calendars, and track client compliance documents.",
+        "label": "SARE: Shared Kitchen Toolkit",
+        "url": "https://projects.sare.org/media/pdf/M/A/Y/MAY18-Shared-Kitchen-Toolkit.pdf",
+        "sourceType": "research",
+        "publishedAt": null,
+        "supports": "Software is the established answer for kitchen operations (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Date not seen; may predate current products."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "The Food Corridor is listed as shared kitchen management software; a review-site figure reported in search summaries put its starting price at $129 per month.",
+        "label": "Capterra: The Food Corridor",
+        "url": "https://www.capterra.ca/software/210722/the-food-corridor",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A dedicated incumbent with published pricing exists (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. The $129 figure was attributed to \"one review site\" in a combined summary and may not come from this page. Price is an offer."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "In an interview, The Food Corridor was described as powering 80+ shared kitchen facilities across the US and Canada without owning any physical space.",
+        "label": "The Spoon: In the future, shared kitchens will function like community centers",
+        "url": "https://thespoon.tech/in-the-future-shared-kitchens-will-function-like-community-centers",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "The incumbent already serves a large share of a small market (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Date not seen; the count may be outdated."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Spacebring markets self-serve scheduling, automated invoicing and member onboarding for shared kitchens.",
+        "label": "Spacebring: shared kitchen management software",
+        "url": "https://www.spacebring.com/solutions/shared-kitchen-management-software",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Coworking platforms also target shared kitchens (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor marketing; pricing not seen."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "Optix has a solutions page positioning its coworking software for shared kitchens.",
+        "label": "Optix: coworking space software for shared kitchens",
+        "url": "https://optixapp.com/solutions-page-shared-kitchens",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Another substitute targets the segment (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor marketing; features and pricing not seen."
+      },
+      {
+        "observedAt": "2026-11-30",
+        "observation": "A commissary spreadsheet system covering member billing, bay bookings and accounts receivable tracking sells for $82.",
+        "label": "Payhip: commissary kitchen spreadsheet system",
+        "url": "https://payhip.com/b/jdJyt",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Some operators may buy spreadsheet systems instead of software (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Single seller listing; sales and reviews not seen."
+      }
+    ],
+    "sources": [
+      [
+        "WPI student project: Worcester Regional Food Hub kitchen report",
+        "https://digital.wpi.edu/downloads/js956j49j?locale=de"
+      ],
+      [
+        "The Food Corridor: 2023 Shared Kitchen Operator Survey data summary",
+        "https://thefoodcorridor.com/toolkit-guide/chapter-21"
+      ],
+      [
+        "The Food Corridor toolkit: staffing and team management",
+        "https://www.thefoodcorridor.com/toolkit-guide/staffing-and-team-management/"
+      ],
+      [
+        "SARE: Shared Kitchen Toolkit",
+        "https://projects.sare.org/media/pdf/M/A/Y/MAY18-Shared-Kitchen-Toolkit.pdf"
+      ],
+      [
+        "Capterra: The Food Corridor",
+        "https://www.capterra.ca/software/210722/the-food-corridor"
+      ],
+      [
+        "The Spoon: In the future, shared kitchens will function like community centers",
+        "https://thespoon.tech/in-the-future-shared-kitchens-will-function-like-community-centers"
+      ],
+      [
+        "Spacebring: shared kitchen management software",
+        "https://www.spacebring.com/solutions/shared-kitchen-management-software"
+      ],
+      [
+        "Optix: coworking space software for shared kitchens",
+        "https://optixapp.com/solutions-page-shared-kitchens"
+      ],
+      [
+        "Payhip: commissary kitchen spreadsheet system",
+        "https://payhip.com/b/jdJyt"
+      ]
+    ]
   }
 ];
