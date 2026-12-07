@@ -12,12 +12,13 @@ window.IDEAS = [
     "problem": "A short autonomy failure can produce a long operational interruption when nobody is available to recover the robot. The buyer needs dependable exception handling, but may not have enough deployments to justify an internal round-the-clock team.",
     "solution": "Operate a remote exception desk using approved vendor control tools. Diagnose incidents, perform permitted resets or rerouting, verify recovery, and escalate physical or hardware failures to onsite staff. Start with one platform rather than promising universal integration.",
     "revenue": "Test a paid integration fee plus a monthly coverage retainer with included interventions and usage limits. The supplied $99 and $1,000 fleet plans are hypotheses; price only after measuring total operator time and peak incident load.",
-    "gap": "The proposed wedge is taking responsibility for a defined exception queue with an agreed response time. A dashboard alone is insufficient differentiation; staffed alternatives already exist.",
+    "gap": "Staffed alternatives already exist: InOrbit Total Support (24/7 roboteers with its fleet platform), Cognicept (remote operator center), OBI (staffed monitoring and teleoperation), and in-house night-shift teams at robot vendors (Dexory, Nomagic, Cobalt, Vecna). A dashboard alone is insufficient differentiation, and a pure service without the control software competes with vendors who own both.",
     "risks": [
       "A robot stuck on a physical threshold may need an onsite person. Remote recovery rate is the central assumption.",
       "Correlated incidents can overwhelm a pooled operator even when average utilization is low.",
       "Vendor permissions, local safety controls, command auditing, and escalation procedures must be agreed before intervention.",
-      "Cross-customer data rights and transferable failure patterns are unproven."
+      "Cross-customer data rights and transferable failure patterns are unproven.",
+      "Incumbents bundle 24/7 remote support with their fleet software (InOrbit), and robot vendors hire night-shift operators directly."
     ],
     "pilot": [
       "Recruit three paying customers using the same indoor robot platform.",
@@ -26,7 +27,7 @@ window.IDEAS = [
       "Measure remote resolution rate, operator minutes per incident, response time during bursts, downtime avoided, and renewal intent."
     ],
     "evidence": "Sources included",
-    "status": "Demand unvalidated",
+    "status": "Vendors pay for overnight robot support, but mostly in-house or through fleet-software vendors",
     "timing": "Vendors with growing deployments may need coverage before they can justify a dedicated operations team. Validate that staffing gap in customer interviews rather than relying on a broad robot-market forecast.",
     "sources": [
       [
@@ -44,10 +45,38 @@ window.IDEAS = [
       [
         "Formant: operations platform",
         "https://www.formant.ai/operations"
+      ],
+      [
+        "Vecna Robotics: 24/7/365 monitoring and support",
+        "https://www.vecnarobotics.com/?p=1604"
+      ],
+      [
+        "Robotics 24/7: InOrbit adds Total Support for comprehensive remote robot operations",
+        "https://www.robotics247.com/article/inorbit_adds_total_support_comprehensive_remote_robot_operations/"
+      ],
+      [
+        "CACM: Humans are needed in the robotic loop",
+        "https://cacm.acm.org/news/humans-are-needed-in-the-robotic-loop"
+      ],
+      [
+        "Avidbots: Feature highlight - Remote Assistance",
+        "https://avidbots.com/resources/feature-highlight-remote-assistance/"
+      ],
+      [
+        "Dexory careers: Remote Support Engineer, night shift",
+        "https://job-boards.eu.greenhouse.io/dexory/jobs/4961066101"
+      ],
+      [
+        "Nomagic careers: Remote Robot Operator, night shift",
+        "https://jobs.khoslaventures.com/companies/nomagic/jobs/65727901-remote-robot-operator-night-shift"
+      ],
+      [
+        "Wellfound: Cobalt Robotics, Robot Operations Specialist (Overnight)",
+        "https://wellfound.com/jobs/3037598-robot-operations-specialist-overnight"
       ]
     ],
-    "sourceNote": "These sources establish existing support and control capabilities. They do not establish Sentrik’s demand, recovery rate, or unit economics.",
-    "reviewedAt": "2026-10-07",
+    "sourceNote": "Refreshed 2026-12-07. All page fetches failed in this refresh (WebFetch could not resolve hosts outside the session allowlist), so new entries rely on search-result summaries and the four original entries were not re-checked. Job posts show vendors staffing overnight support in-house; none shows a vendor buying it from a third party. Sources do not establish Sentrik’s demand, recovery rate, or unit economics.",
+    "reviewedAt": "2026-12-07",
     "evidenceLog": [
       {
         "observation": "OBI markets staffed remote monitoring and teleoperation for robot fleets.",
@@ -58,7 +87,7 @@ window.IDEAS = [
         "observedAt": "2026-10-07",
         "supports": "Staffed remote robot operations already exist as a service.",
         "level": "context",
-        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price."
+        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price. Observed 2026-10-07; this 2026-12-07 refresh could not re-fetch the page (host not on the session allowlist)."
       },
       {
         "observation": "InOrbit markets remote operations capabilities for managing robot fleets.",
@@ -69,7 +98,7 @@ window.IDEAS = [
         "observedAt": "2026-10-07",
         "supports": "Fleet operations software already covers monitoring and remote control.",
         "level": "context",
-        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price."
+        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price. Observed 2026-10-07; this 2026-12-07 refresh could not re-fetch the page (host not on the session allowlist)."
       },
       {
         "observation": "OTTO describes supporting customers and partners remotely.",
@@ -80,7 +109,7 @@ window.IDEAS = [
         "observedAt": "2026-10-07",
         "supports": "Robot vendors already provide some remote support themselves.",
         "level": "context",
-        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price."
+        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price. Observed 2026-10-07; this 2026-12-07 refresh could not re-fetch the page (host not on the session allowlist)."
       },
       {
         "observation": "Formant markets an operations platform for robot fleets.",
@@ -91,17 +120,95 @@ window.IDEAS = [
         "observedAt": "2026-10-07",
         "supports": "Operations platforms compete for the same workflow.",
         "level": "context",
-        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price."
+        "limitations": "Seller marketing. Shows the capability exists, not how many vendors buy it or at what price. Observed 2026-10-07; this 2026-12-07 refresh could not re-fetch the page (host not on the session allowlist)."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Vecna runs a 24/7/365 command center that monitors its fleets and intervenes remotely, claiming 99.9% uptime and a local-assist rate under 1%.",
+        "label": "Vecna Robotics: 24/7/365 monitoring and support",
+        "url": "https://www.vecnarobotics.com/?p=1604",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Larger robot vendors build round-the-clock remote recovery in-house.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor claims; not independently verified."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "InOrbit’s Total Support bundle adds 24/7 remote robot support by its roboteer team, incident response and root-cause analysis for robot developers and companies with growing multi-site or multi-vendor fleets; offered with its Enterprise Edition; pricing on request.",
+        "label": "Robotics 24/7: InOrbit adds Total Support for comprehensive remote robot operations",
+        "url": "https://www.robotics247.com/article/inorbit_adds_total_support_comprehensive_remote_robot_operations/",
+        "sourceType": "news",
+        "publishedAt": "2023-03-01",
+        "supports": "A staffed overnight exception service for robot fleets is already sold (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Syndicated press release; customer counts and price not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Cognicept runs a teleoperation center in Singapore where a team of 14 remote operators is alerted when a robot hits a problem and views its cameras to help.",
+        "label": "CACM: Humans are needed in the robotic loop",
+        "url": "https://cacm.acm.org/news/humans-are-needed-in-the-robotic-loop",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Outsourced remote robot operators exist as a business.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Date not seen; team size may be outdated."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Avidbots describes its remote assistance team stepping in when a cleaning robot enters an aisle blocked by pallets, to minimize downtime.",
+        "label": "Avidbots: Feature highlight - Remote Assistance",
+        "url": "https://avidbots.com/resources/feature-highlight-remote-assistance/",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Robot vendors bundle remote recovery into their own support.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor marketing; staffing hours not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Dexory advertised a remote night-shift role on its Client Operations team to monitor autonomous robots, diagnose issues and support them in real time on a 4-on, 4-off rota.",
+        "label": "Dexory careers: Remote Support Engineer, night shift",
+        "url": "https://job-boards.eu.greenhouse.io/dexory/jobs/4961066101",
+        "sourceType": "job",
+        "publishedAt": null,
+        "supports": "A robot vendor budgets for overnight remote robot support staff.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. A job post shows intent to spend, not a hire; the spend is on in-house staff, which competes with outsourcing."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Nomagic posted a remote night-shift role in Poland overseeing pick-and-place robots; the posting is no longer accepting applications.",
+        "label": "Nomagic careers: Remote Robot Operator, night shift",
+        "url": "https://jobs.khoslaventures.com/companies/nomagic/jobs/65727901-remote-robot-operator-night-shift",
+        "sourceType": "job",
+        "publishedAt": "2026-01",
+        "supports": "Another robot company staffs overnight remote operations itself.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Closed posting; intent to spend, not a confirmed hire; manipulation robots rather than indoor mobile robots."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Cobalt Robotics listed an overnight robot operations specialist role, about five months old at the time of the search.",
+        "label": "Wellfound: Cobalt Robotics, Robot Operations Specialist (Overnight)",
+        "url": "https://wellfound.com/jobs/3037598-robot-operations-specialist-overnight",
+        "sourceType": "job",
+        "publishedAt": null,
+        "supports": "Overnight robot operations is a recurring staffing need.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Few details in the snippet; remote versus on-site unknown."
       }
     ],
-    "level": "concept",
-    "verdict": "Interview",
-    "verdictRationale": "Competitors show the service category exists, but no source shows small vendors paying for outsourced overnight exception handling. Interviews about the last overnight incident would move this to Pilot or Pass.",
-    "nextStep": "Interview three small indoor-robot vendors about their most recent overnight incident: who responded, how long recovery took, and what it cost.",
+    "level": "existing-spend",
+    "verdict": "Pass",
+    "verdictRationale": "The December 2026 refresh found the need is real: robot companies (Dexory, Nomagic, Cobalt) post night-shift remote operator and support roles, and Vecna runs its own 24/7 command center. That is budget for overnight coverage, but it is spent in-house. Where it is outsourced, InOrbit sells 24/7 roboteer support with its fleet platform and Cognicept runs a remote operator center, so the proposed wedge is already offered by companies that also own the control software. A staffed round-the-clock service also needs vendor permissions and on-call labor that do not suit a solo software builder. Confidence is limited: every page fetch failed and no small vendor was asked. This would move to Interview if several vendors with 20-200 robots said they rejected in-house staffing and InOrbit-style bundles on cost or platform lock-in.",
+    "nextStep": "Shelve the idea. If revisiting, ask three small indoor-robot vendors who covered their last overnight incident and whether they priced InOrbit Total Support or a night-shift hire.",
     "assumptions": [
       "Most overnight stalls can be recovered remotely.",
       "Small vendors lack, and would pay for, overnight coverage.",
-      "The supplied $99 and $1,000 fleet plans are placeholders."
+      "The supplied $99 and $1,000 fleet plans are placeholders.",
+      "That small vendors would outsource rather than hire night-shift operators is contradicted by the job posts found and remains unproven."
     ],
     "fit": "Unconfirmed: assumes access to robot vendors and comfort operating a staffed, on-call service."
   },
@@ -5879,6 +5986,426 @@ window.IDEAS = [
       [
         "Payhip: commissary kitchen spreadsheet system",
         "https://payhip.com/b/jdJyt"
+      ]
+    ]
+  },
+  {
+    "id": "interpreter-agency-ledger",
+    "name": "LSA Ledger",
+    "title": "Assignment, mileage and receivables tracker for freelance interpreters working for several agencies",
+    "category": "Professional Services",
+    "model": "B2C",
+    "type": "SaaS",
+    "summary": "One place for a freelance community or medical interpreter to log jobs from several language agencies, apply each agency’s rates, mileage and late-cancel rules, and see who owes what and how late. Late and slow agency payment is a real, repeated complaint (net-60 to net-90 terms, a 40+ interpreter dispute in Canada, a $280,000 missed-payment claim in Washington State). But the main cause is agency cash flow, which a tracker cannot fix, and free apps and templates already cover multi-agency job logging.",
+    "buyer": "Self-employed community, medical and legal interpreters who take assignments from several language service agencies. The interpreter is the user and payer. BLS-based reporting puts about a third of roughly 78,000 US interpreter and translator jobs as self-employed (unverified).",
+    "problem": "Each agency has its own scheduling portal, rates, minimums, mileage and cancellation rules and invoicing process, often a custom portal. Interpreters reconcile jobs, invoices and payments in spreadsheets and chase payments on terms that can run 60 to 90 days, sometimes facing outright non-payment.",
+    "solution": "If pursued: a mobile log of assignments (manual entry or calendar import) with per-agency rate cards, automatic mileage and late-cancel charges, invoice generation per agency, an aging view of unpaid invoices with reminders, and year-end income and mileage totals for taxes.",
+    "revenue": "Hypothesis (unvalidated): $5-10 per month per interpreter. No buyer evidence. Anchors are free: LingoForce is listed free on the App Store and Taskade offers a free interpreter invoice template.",
+    "gap": "Alternatives: On The Spot! (multi-agency schedule view), LingoForce (free, built for interpreters managing jobs from several agencies), Timesheet (multi-client time and invoicing for translators), free Taskade and spreadsheet templates, and agency-run platforms (Propio Workforce OS, Fluency Mobile, uSked) that already handle assignments, time and mileage for that agency’s work. A combined assignments-plus-receivables view may be thinner in existing tools, but this was not verified against current product features.",
+    "timing": "No new trigger found. BLS projects 2% employment growth for interpreters and translators over 2025-2035, slower than average, and AI interpretation adds pressure on freelance income.",
+    "fit": "Unconfirmed assumptions. The builder is a solo software developer with no confirmed access to interpreter communities. Interpreters gather in professional associations (ATA, NAJIT, state medical interpreter groups) and on ProZ.",
+    "risks": [
+      "The core pain is agency cash flow and non-payment; tracking who owes what does not get interpreters paid faster.",
+      "Free substitutes: LingoForce, Taskade templates, spreadsheets, and agencies’ own apps.",
+      "Low willingness to pay: individual freelancers with modest incomes and slow-growing demand.",
+      "Agencies control scheduling platforms, so automatic job import is unlikely without integrations agencies may refuse.",
+      "Evidence quality: every page fetch failed; customer voices come from a few forum posts and news coverage of disputes."
+    ],
+    "pilot": [
+      "Interview 10 freelance interpreters who work for at least 3 agencies. Ask how they tracked jobs and invoices last month, how many hours it took, which payments were late, and what they tried. Stop if fewer than 4 spend over 2 hours a month on it or most already use a free app they like.",
+      "If interviews pass, offer a concierge receivables tracker for 5 interpreters at $8 per month for two months. Success means 3 pay for a second month. Stop if usage drops after the first invoice cycle."
+    ],
+    "assumptions": [
+      "That multi-agency tracking costs interpreters meaningful time is supported only by forum thread titles and vendor copy.",
+      "The share of US interpreters working for several agencies at once is unknown.",
+      "The 32% self-employed figure comes from Slator’s reading of BLS, not the BLS page itself.",
+      "The price range is a hypothesis with no buyer evidence."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Freelance interpreters repeatedly report slow and missed agency payments, and multi-agency admin is a real chore. But the pain a buyer would pay to remove is getting paid, which depends on agencies, not on a tracker. Free apps and templates already target multi-agency job logging, agencies run their own assignment and expense apps, and the buyers are individual freelancers in a slow-growing occupation. Confidence is limited because every page fetch failed and no interpreter was asked about current tools. This would move to Watch if interviews showed interpreters losing measurable money to unbilled mileage, cancellations or forgotten invoices rather than to agency delay.",
+    "nextStep": "Shelve the idea. If revisiting, ask interpreters in a state medical-interpreter association whether they have ever under-billed or forgotten an invoice, and how much it cost.",
+    "evidence": "Researched report",
+    "status": "Late agency payment is a repeated complaint, but free tools exist and a tracker does not fix it",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. Some forum entries rely only on thread titles. No Reddit threads surfaced in searches. A ProZ user’s colour-coded invoice spreadsheet was described in a search summary without a clear source page, so it is not logged. A landing page for a similar interpreter tool appeared in results but its claims were not logged as demand.",
+    "reviewedAt": "2026-12-07",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Per the summary, CBC reported that more than 40 freelance interpreters contacted it with allegations of delayed payments or outright non-payment by Able Translations, whose usual freelancer terms allow payment within 60 to 90 days.",
+        "label": "Slator: Canadian interpreter pay dispute gets national media attention",
+        "url": "https://tech.slator.com/canadian-interpreter-pay-dispute-gets-national-media-attention/",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Many independent interpreters report late or missing agency payments.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One agency dispute; allegations, not findings. Date not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Interpreters alleged more than 3,500 missed payments ranging from $6 to $494, totalling $280,000 and dating back to 2021. The state said interpreters are now paid on time since the contract moved to SOSi.",
+        "label": "ATA: Washington interpreters demand state address more than $280K in missed payments",
+        "url": "https://www.atanet.org/industry-news/washington-interpreters-demand-state-address-more-than-280k-in-missed-payments/",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Missed payments add up to real money and are hard for individuals to track.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. A state contract case, possibly resolved; individual payments are small. Date not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "A freelance interpreter called net-60 and net-90 terms egregious for solo freelancers, who typically cannot float on net-90 payments.",
+        "label": "Ask MetaFilter: How to handle late/mismanaged payments for freelance work",
+        "url": "https://ask.metafilter.com/328010/How-to-handle-late-mismanaged-payments-for-freelance-work/amp",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Customer voice: long payment terms strain freelance interpreters.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. A single post; date not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "A freelance language professional started a thread seeking agencies with short payment terms because of liquidity problems.",
+        "label": "ProZ forum: Liquidity issues - looking for agencies with short payment terms",
+        "url": "https://ces.proz.com/forum/money_matters/327041-liquidity_issues_looking_for_agencies_with_short_payment_terms.html",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Payment terms affect freelancers’ cash flow enough to drive agency choice.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Only the thread title was seen; the poster may be a translator rather than an interpreter."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "A freelancer started a thread about keeping track of work done during a month when invoices are sent weeks later.",
+        "label": "ProZ forum: Keeping track of work done during the month, when invoicing weeks later",
+        "url": "https://arm.proz.com/topic/356558",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Tracking work for later invoicing is a recognised chore.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Only the thread title was seen; replies and the poster’s role are unknown."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "The listing says linguists can see multiple schedules from different language service companies and track the status of their assignments.",
+        "label": "App Store: On The Spot!",
+        "url": "https://apps.apple.com/us/app/on-the-spot/id1458121126",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Multi-agency schedule tracking already exists (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor copy; price, ratings and how many agencies it supports were not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Listed free; described as designed exclusively for language interpreters who need one app to manage all jobs accepted from agencies and businesses, with job creation, rates and a calendar view. Not enough ratings to show an overview.",
+        "label": "App Store: LingoForce",
+        "url": "https://apps.apple.com/au/app/lingoforce/id1450904610",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A free interpreter-specific job manager exists (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor copy; low rating count suggests limited adoption; developer name varies across regional listings."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Markets multi-client time tracking with expenses, payment status tracking and PDF export, including turning a month of agency jobs into one invoice with each job as a line.",
+        "label": "Timesheet: invoicing software for translators",
+        "url": "https://timesheet.io/en/invoicing-software-translators",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "General freelancer invoicing tools already cover agency invoicing (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor marketing; pricing not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "A free interpreter invoicing template that handles travel time at half rate, mileage and late cancel fees.",
+        "label": "Taskade: Interpreter Invoice template",
+        "url": "https://www.taskade.com/app/interpreter-invoice-yonrl3n4w86q21a9",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Free templates cover interpreter-specific billing rules (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Template listing; usage not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Employment of interpreters and translators is projected to grow 2 percent from 2025 to 2035, slower than average; median annual wage was $60,170 in May 2025; self-employed interpreters frequently have variable schedules.",
+        "label": "BLS Occupational Outlook Handbook: Interpreters and translators",
+        "url": "https://www.bls.gov/OOH/media-and-communication/interpreters-and-translators.htm",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Small, slow-growing buyer pool with modest incomes.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Wage figures exclude the self-employed."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Slator reported the BLS estimate of about 78,300 interpreter and translator jobs in 2023, with nearly one-third (32%) self-employed.",
+        "label": "Slator: US Labor Bureau’s job outlook for translators and interpreters worsens",
+        "url": "https://tech.slator.com/?p=105543",
+        "sourceType": "news",
+        "publishedAt": "2025",
+        "supports": "Rough size of the self-employed buyer pool (about 25,000 in the US).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. The 32% figure is Slator’s reading and was not seen on the BLS page; includes translators, not only interpreters."
+      }
+    ],
+    "sources": [
+      [
+        "Slator: Canadian interpreter pay dispute gets national media attention",
+        "https://tech.slator.com/canadian-interpreter-pay-dispute-gets-national-media-attention/"
+      ],
+      [
+        "ATA: Washington interpreters demand state address more than $280K in missed payments",
+        "https://www.atanet.org/industry-news/washington-interpreters-demand-state-address-more-than-280k-in-missed-payments/"
+      ],
+      [
+        "Ask MetaFilter: How to handle late/mismanaged payments for freelance work",
+        "https://ask.metafilter.com/328010/How-to-handle-late-mismanaged-payments-for-freelance-work/amp"
+      ],
+      [
+        "ProZ forum: Liquidity issues - looking for agencies with short payment terms",
+        "https://ces.proz.com/forum/money_matters/327041-liquidity_issues_looking_for_agencies_with_short_payment_terms.html"
+      ],
+      [
+        "ProZ forum: Keeping track of work done during the month, when invoicing weeks later",
+        "https://arm.proz.com/topic/356558"
+      ],
+      [
+        "App Store: On The Spot!",
+        "https://apps.apple.com/us/app/on-the-spot/id1458121126"
+      ],
+      [
+        "App Store: LingoForce",
+        "https://apps.apple.com/au/app/lingoforce/id1450904610"
+      ],
+      [
+        "Timesheet: invoicing software for translators",
+        "https://timesheet.io/en/invoicing-software-translators"
+      ],
+      [
+        "Taskade: Interpreter Invoice template",
+        "https://www.taskade.com/app/interpreter-invoice-yonrl3n4w86q21a9"
+      ],
+      [
+        "BLS Occupational Outlook Handbook: Interpreters and translators",
+        "https://www.bls.gov/OOH/media-and-communication/interpreters-and-translators.htm"
+      ],
+      [
+        "Slator: US Labor Bureau’s job outlook for translators and interpreters worsens",
+        "https://tech.slator.com/?p=105543"
+      ]
+    ]
+  },
+  {
+    "id": "small-water-system-compliance",
+    "name": "TapCalendar",
+    "title": "Sampling and reporting calendar for very small drinking water systems",
+    "category": "Utilities & Environment",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "A sampling-schedule, reminder and Consumer Confidence Report helper for very small community water systems (mobile home parks, small districts, HOAs) and the contract operators who run several of them. Missed monitoring is common: EPA’s 2023 compliance report says about 20% of public water systems (29,703) failed at least one monitoring or reporting requirement. But states already send per-system monitoring schedules, EPA offers a free CCR writer, free technical assistance exists, paid platforms target utilities, and very small systems are often financially strained.",
+    "buyer": "Owners, boards or certified operators of community water systems serving a few hundred people, and contract operators who run sampling for several such systems. Payers are small districts, park owners or associations with tight budgets.",
+    "problem": "Each system must collect coliform and other samples on schedules set by its state, report results, and issue an annual CCR. Missing a sample or a report is a violation that can bring a public notice and, in EPA-administered states, an administrative order naming both owner and operator.",
+    "solution": "If pursued: import the state monitoring schedule for each system, send sample-due and report-due reminders to the operator, log lab results, flag make-up sampling windows, and prefill the annual CCR and Tier 3 public notices.",
+    "revenue": "Hypothesis (unvalidated): $20-40 per system per month, sold to contract operators by the system. Anchors are offers, not proof of buyers: TapWaterData lists CCR tiers from $299 per report or $99 per month; Klir is estimated at $15,000-75,000 per year by a third-party listing.",
+    "gap": "Alternatives: state monitoring schedules and summaries (Alaska’s lists sampling frequency and last report per system), state tracking tables (Texas), EPA’s free CCR iWriter and state CCR templates, free technical assistance for systems up to 10,000 people, and paid platforms (Klir, 120Water Sample Manager, WaterTrax, LabWare WATER, TapWaterData). A cheap reminder tool for contract operators juggling several tiny systems could be thinner in the market, but no operator was found asking for one.",
+    "timing": "EPA’s Consumer Confidence Report Rule Revisions (final May 2024) apply to reports due July 1, 2027, which may prompt some systems to revisit how they produce CCRs. No evidence that small systems plan to buy software because of it.",
+    "fit": "Unconfirmed assumptions. The builder is a solo software developer with no confirmed water-industry access. State rural water associations and certification-renewal trainings are the likely channels and are run by others.",
+    "risks": [
+      "Free substitutes: state-issued monitoring schedules, EPA CCR iWriter, state templates and free technical assistance.",
+      "Budget-constrained buyers: financially strained small systems are the ones most likely to miss monitoring (UNC EFC).",
+      "Fifty state variations in schedules, forms and reporting portals raise support burden.",
+      "Even a CCR vendor tells clean small systems not to pay for software.",
+      "Evidence quality: every page fetch failed and no operator or owner voices were found."
+    ],
+    "pilot": [
+      "Interview 8 contract operators or small-system owners. Ask about their last missed or late sample, what it cost (re-sampling, public notice, staff time), and how they track schedules today. Stop if fewer than 3 had a monitoring violation or near miss in the past two years or most rely happily on the state schedule.",
+      "If interviews pass, run reminders and CCR prep for 10 systems held by 2-3 contract operators at $25 per system per month for one year’s cycle. Success means operators renew after the first CCR. Stop if they will not enter state schedules or lab results."
+    ],
+    "assumptions": [
+      "That missed monitoring is a tracking problem rather than a staffing or money problem is unproven.",
+      "The number of contract operators running several very small systems is unknown.",
+      "Paid platform prices were not confirmed; the Klir figure is a third-party estimate.",
+      "The price range is a hypothesis with no buyer evidence."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Government data shows missed monitoring and reporting is widespread (about a fifth of public water systems each year), and it carries real consequences. But states already provide per-system schedules, CCR writing has free federal and state tools, free technical assistance targets exactly these systems, and paid compliance platforms exist. The systems that miss monitoring most are often the least able to pay, and a 50-state rules engine is heavy for a solo builder. Confidence is limited: every page fetch failed, the violation data is not split by system size here, and no operators were heard from. This would move to Watch if contract operators described paying for re-sampling or penalties because of missed reminders across several systems.",
+    "nextStep": "Shelve the idea. If revisiting, pull EPA ECHO violation data for systems serving 500 or fewer people in one state and interview contract operators named on those systems.",
+    "evidence": "Researched report",
+    "status": "Missed monitoring is common, but free state and federal tools and budget limits weaken the case",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. No customer or community sources (operator forums, Reddit) surfaced; demand evidence is government violation data, which shows a problem but not willingness to pay. A figure of 26.3% of systems under 500 people having at least one violation appeared in a summary without a clear source and is not logged.",
+    "reviewedAt": "2026-12-07",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-07",
+        "observation": "An excerpt of the 2023 report says twenty percent (29,703) of public water systems failed to meet at least one monitoring or reporting requirement.",
+        "label": "EPA: Providing Safe Drinking Water in America, 2023 National Public Water Systems Compliance Report",
+        "url": "https://www.epa.gov/compliance/providing-safe-drinking-water-america-2023-national-public-water-systems-compliance",
+        "sourceType": "government",
+        "publishedAt": "2023",
+        "supports": "Missed monitoring and reporting is widespread.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Not split by system size in the summary; a violation is an outcome, not a buyer’s stated pain. Year of publication inferred from the title."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "The Inspector General reported that states reported monitoring and reporting violations for about 19 percent of all public water systems (29,157 of 151,137) in 2016.",
+        "label": "EPA OIG report 17-P-0326 on drinking water monitoring and reporting",
+        "url": "https://www.epa.gov/sites/default/files/2017-07/documents/_epaoig_20170718-17-p-0326.pdf",
+        "sourceType": "government",
+        "publishedAt": "2017-07-18",
+        "supports": "The violation rate has been persistent for years.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Older data; not split by size."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Small systems with financial difficulties were 67% more likely to have monitoring or reporting violations than those without; the authors note causation could run either way.",
+        "label": "UNC Environmental Finance Center: Small water systems with financial difficulties are more likely to violate EPA regulations",
+        "url": "https://efc.sog.unc.edu/2015/01",
+        "sourceType": "research",
+        "publishedAt": "2015-01",
+        "supports": "The systems most likely to miss monitoring are financially strained (counterevidence on budget).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Full study and methodology not seen; dated."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Per the summary, the order cites a Wyoming district for missing its June 2017 total coliform sample and names both the district treasurer and the chief operator.",
+        "label": "EPA Region 8 administrative order SDWA-08-2018-0022",
+        "url": "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/Filings/A19F03FFC6DF14E0852582CF001BCCB1/$File/SDWA-08-2018-0022%20%20Administrative%20Order.pdf",
+        "sourceType": "government",
+        "publishedAt": "2018",
+        "supports": "A missed sample carries formal enforcement consequences for owner and operator.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One case; Region 8 directly enforces in Wyoming, so consequences differ in other states."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "The Texas manual says operators can use its tables and O&M manual or develop their own system for tracking requirements, and should record date, time, location and collector for each sample.",
+        "label": "TCEQ RG-501d: small public water system manual",
+        "url": "https://www.tceq.texas.gov/downloads/assistance/publications/rg-501d.pdf/@@download/file/rg-501d.pdf",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "Operators are expected to track schedules themselves; the state supplies templates (partly counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One state; date not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Alaska publishes a per-system monitoring summary listing sampling frequency and when the last operator report was submitted, including non-sampling items such as the CCR.",
+        "label": "Alaska DEC: Navigating the monitoring summary",
+        "url": "https://dec.alaska.gov/eh/dw/monitoring-summary/navigating-monitoring-summary/",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "States already give systems a schedule and status view (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One state; other states vary."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "EPA points community water systems to CCR iWriter, a free web tool hosted on its SDWIS site that walks users through each section to produce a regulation-compliant CCR.",
+        "label": "EPA: CCR compliance help",
+        "url": "https://www.epa.gov/ccr/compliance-help",
+        "sourceType": "government",
+        "publishedAt": null,
+        "supports": "A free federal tool covers CCR writing (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Current tool features not checked."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Lists a free trial, Starter at $299 per CCR, Pro at $699 per CCR or $99 per month, and Full Service at $1,499; also says that if a small system meets five conditions it should not pay for software.",
+        "label": "TapWaterData: CCR software pricing",
+        "url": "https://www.tapwaterdata.com/ccr/ccr-software-pricing",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Paid CCR tools exist, and even a vendor says clean small systems can use free options (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor prices are offers, not proof of buyers; promotional terms not confirmed."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "The listing says Klir sends reminders for approaching compliance due dates and estimates its price at $15,000-75,000 per year based on industry benchmarks.",
+        "label": "Software Finder: Klir",
+        "url": "https://softwarefinder.com/governance-risk-compliance-software/klir",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Compliance-calendar software exists for utilities, priced for larger buyers.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Third-party estimate, not a vendor price; no customer counts."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "Vendor news says Sample Manager simplifies how utilities manage sampling tasks, deadlines and data.",
+        "label": "Water Online: 120Water launches Sample Manager",
+        "url": "https://www.wateronline.com/doc/water-launches-sample-manager-to-bring-confidence-and-predictability-to-compliance-0001",
+        "sourceType": "vendor",
+        "publishedAt": "2025-11-18",
+        "supports": "Funded vendors already target sampling schedules (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor announcement; target system size and pricing not seen."
+      },
+      {
+        "observedAt": "2026-12-07",
+        "observation": "EPA announced the final Consumer Confidence Report Rule Revisions; systems are expected to comply beginning with reports due July 1, 2027, summarizing 2026 data.",
+        "label": "EPA news release: final rule to improve public awareness of drinking water quality",
+        "url": "https://epa.gov/newsreleases/epa-announces-final-rule-improve-public-awareness-drinking-water-quality",
+        "sourceType": "government",
+        "publishedAt": "2024-05-15",
+        "supports": "A dated regulatory change could prompt systems to revisit CCR production.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Which revisions apply to systems under 10,000 people was not confirmed."
+      }
+    ],
+    "sources": [
+      [
+        "EPA: Providing Safe Drinking Water in America, 2023 National Public Water Systems Compliance Report",
+        "https://www.epa.gov/compliance/providing-safe-drinking-water-america-2023-national-public-water-systems-compliance"
+      ],
+      [
+        "EPA OIG report 17-P-0326 on drinking water monitoring and reporting",
+        "https://www.epa.gov/sites/default/files/2017-07/documents/_epaoig_20170718-17-p-0326.pdf"
+      ],
+      [
+        "UNC Environmental Finance Center: Small water systems with financial difficulties are more likely to violate EPA regulations",
+        "https://efc.sog.unc.edu/2015/01"
+      ],
+      [
+        "EPA Region 8 administrative order SDWA-08-2018-0022",
+        "https://yosemite.epa.gov/OA/RHC/EPAAdmin.nsf/Filings/A19F03FFC6DF14E0852582CF001BCCB1/$File/SDWA-08-2018-0022%20%20Administrative%20Order.pdf"
+      ],
+      [
+        "TCEQ RG-501d: small public water system manual",
+        "https://www.tceq.texas.gov/downloads/assistance/publications/rg-501d.pdf/@@download/file/rg-501d.pdf"
+      ],
+      [
+        "Alaska DEC: Navigating the monitoring summary",
+        "https://dec.alaska.gov/eh/dw/monitoring-summary/navigating-monitoring-summary/"
+      ],
+      [
+        "EPA: CCR compliance help",
+        "https://www.epa.gov/ccr/compliance-help"
+      ],
+      [
+        "TapWaterData: CCR software pricing",
+        "https://www.tapwaterdata.com/ccr/ccr-software-pricing"
+      ],
+      [
+        "Software Finder: Klir",
+        "https://softwarefinder.com/governance-risk-compliance-software/klir"
+      ],
+      [
+        "Water Online: 120Water launches Sample Manager",
+        "https://www.wateronline.com/doc/water-launches-sample-manager-to-bring-confidence-and-predictability-to-compliance-0001"
+      ],
+      [
+        "EPA news release: final rule to improve public awareness of drinking water quality",
+        "https://epa.gov/newsreleases/epa-announces-final-rule-improve-public-awareness-drinking-water-quality"
       ]
     ]
   }
