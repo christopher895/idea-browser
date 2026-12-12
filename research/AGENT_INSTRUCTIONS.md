@@ -6,7 +6,11 @@ Read `docs/RESEARCH_METHOD.md` first and follow it. Today's date is the date the
 
 ## Each run does three things
 
-1. **Discover 2–3 new ideas.** Look for observed problems, not solutions: repeated complaints from people in a specific trade or role, job posts and freelance listings paying for manual work, complaints from paying users of existing tools, and costly spreadsheet or phone-based workarounds. Favor problems a solo software builder could serve. Skip anything already in `dist/ideas.json` (check ids, titles, and buyers).
+1. **Screen 8–10 candidates, then pick the best 2–3.** Look for observed problems, not solutions: repeated complaints from people in a specific trade or role, job posts and freelance listings paying for manual work, complaints from paying users of existing tools, and costly spreadsheet or phone-based workarounds. Favor problems a solo software builder could serve. Skip anything already in `dist/ideas.json` (check ids, titles, and buyers).
+   - **Vary the search.** Most of the collection is record-keeping, deadline, and compliance tools for small trades. At most one pick per run may be that kind of idea. Cover at least four different kinds of problem across the candidates, such as winning customers, pricing, producing or repurposing content, customer support, data cleanup and integration, developer tools, consumer products, or gaps in a popular platform.
+   - **Check each candidate quickly before researching it.** Who already pays, and for what? What do free tools, cheap tools, and the platform the buyer already uses cover? What specific gap do buyers describe? Could software fix the cause, or does it depend on someone else's behavior?
+   - **Drop a candidate early** when free or cheap tools already do the job and no buyer describes a gap, when software cannot fix the cause, or when the buyers have little money. Replace it and keep looking until you have screened 8–10.
+   - **Pick the strongest 2–3** on evidence of spending, a specific gap in what exists, and buyers a solo builder could reach. Screening chooses what to research; it does not set the verdict.
 2. **Research each one** into a full report (schema below). Look hard for counterevidence: incumbents, free alternatives, reasons buyers won't switch. An honest Pass is a good result; do not inflate verdicts to make the run look productive.
 3. **Refresh stale reports.** For up to 2 reports whose `reviewedAt` is more than 60 days old, recheck the sources, prices, and competitors. Update entries, the verdict, and `reviewedAt`, but never change `addedAt`: the site sorts by it and uses it for the New label. If a source is dead, drop it or say so in `limitations`.
 
@@ -30,7 +34,7 @@ Aim for 6–10 evidence entries per report, at least 2 from customer, community,
 
 1. Run `node scripts/build-data.mjs` and `node --test tests/build-data.test.mjs`. Both must pass; fix the report, never the validator.
 2. Start from the latest `main`. If a research pull request is still open (a failed auto-merge), do not duplicate its reports. Create a branch `research/YYYY-MM-DD`, commit `dist/ideas.json` and `dist/data.js`, push, and open a pull request against `main` titled `Research: YYYY-MM-DD`.
-3. In the PR description, list each new or refreshed report with its verdict, level, a one-line summary, and any sources you could not verify.
+3. In the PR description, list each new or refreshed report with its verdict, level, a one-line summary, and any sources you could not verify. Also list every candidate you dropped with a one-line reason.
 4. Never push to `main` directly and never merge your own pull request; the workflow merges it. Change no other files in the research pull request, or it will not auto-merge.
 
 If nothing worth reporting turns up, open no PR and say so in your final message.
