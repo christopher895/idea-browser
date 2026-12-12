@@ -17,6 +17,7 @@ export function validate(ideas, today = new Date().toISOString().slice(0, 10)) {
     for (const key of ['name', 'title', 'summary', 'category', 'model', 'type', 'buyer', 'problem', 'solution', 'revenue', 'gap', 'timing', 'evidence', 'status']) {
       if (!text(idea[key])) fail(`missing ${key}`);
     }
+    if (!isDate(idea.addedAt) || idea.addedAt > today) fail('addedAt must be a past ISO date');
     for (const key of ['risks', 'pilot']) {
       if (!Array.isArray(idea[key]) || !idea[key].length || idea[key].some(x => !text(x))) fail(`invalid ${key}`);
     }

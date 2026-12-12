@@ -7,7 +7,7 @@ const TODAY = '2026-10-08';
 const entry = { observation: 'Owners describe the problem.', label: 'Forum thread', url: 'https://example.com/a', sourceType: 'community', publishedAt: '2026-05', observedAt: '2026-10-08', supports: 'Repeated pain', level: 'repeated-pain', limitations: 'Self-selected posters' };
 const idea = (changes = {}) => ({
   id: 'one', name: 'One', title: 'T', summary: 'S', category: 'C', model: 'B2B', type: 'Workflow software', buyer: 'B', problem: 'P', solution: 'S', revenue: 'R', gap: 'G', timing: 'T', evidence: 'Researched report', status: 'Untested', risks: ['r'], pilot: ['p'],
-  sources: [['Forum thread', 'https://example.com/a']], evidenceLog: [entry], level: 'repeated-pain', verdict: 'Interview', verdictRationale: 'Why', nextStep: 'Next', sourceNote: 'Note', reviewedAt: '2026-10-08', ...changes,
+  sources: [['Forum thread', 'https://example.com/a']], evidenceLog: [entry], level: 'repeated-pain', verdict: 'Interview', verdictRationale: 'Why', nextStep: 'Next', sourceNote: 'Note', addedAt: '2026-10-08', reviewedAt: '2026-10-08', ...changes,
 });
 const rejects = (changes, pattern) => assert.throws(() => validate([idea(changes)], TODAY), pattern);
 
@@ -28,6 +28,11 @@ test('evidence entries must be traceable and dated', () => {
   rejects({ evidenceLog: [{ ...entry, observedAt: '2027-01-01' }] }, /observedAt/);
   rejects({ evidenceLog: [{ ...entry, sourceType: 'vibes' }] }, /sourceType/);
   rejects({ evidenceLog: [{ ...entry, limitations: '' }] }, /limitations/);
+});
+
+test('every idea needs the date it was added', () => {
+  rejects({ addedAt: undefined }, /addedAt/);
+  rejects({ addedAt: '2027-01-01' }, /addedAt/);
 });
 
 test('researched reports need a verdict, next step, and review date', () => {
