@@ -2,13 +2,13 @@
 
 Instructions for the scheduled research agent. Each run opens a pull request, which `.github/workflows/research-automerge.yml` merges and publishes automatically if it changes only `dist/ideas.json` and `dist/data.js` and the checks pass. There is no human review before publishing, so the evidence rules below are the only safeguard.
 
-Read `docs/RESEARCH_METHOD.md` first and follow it. Today's date is the date the run starts; use it for `observedAt` and `reviewedAt`.
+Read `docs/RESEARCH_METHOD.md` first and follow it. Today's date is the date the run starts; use it for `observedAt`, `reviewedAt`, and, on new ideas only, `addedAt`.
 
 ## Each run does three things
 
 1. **Discover 2–3 new ideas.** Look for observed problems, not solutions: repeated complaints from people in a specific trade or role, job posts and freelance listings paying for manual work, complaints from paying users of existing tools, and costly spreadsheet or phone-based workarounds. Favor problems a solo software builder could serve. Skip anything already in `dist/ideas.json` (check ids, titles, and buyers).
 2. **Research each one** into a full report (schema below). Look hard for counterevidence: incumbents, free alternatives, reasons buyers won't switch. An honest Pass is a good result; do not inflate verdicts to make the run look productive.
-3. **Refresh stale reports.** For up to 2 reports whose `reviewedAt` is more than 60 days old, recheck the sources, prices, and competitors. Update entries, the verdict, and `reviewedAt`. If a source is dead, drop it or say so in `limitations`.
+3. **Refresh stale reports.** For up to 2 reports whose `reviewedAt` is more than 60 days old, recheck the sources, prices, and competitors. Update entries, the verdict, and `reviewedAt`, but never change `addedAt`: the site sorts by it and uses it for the New label. If a source is dead, drop it or say so in `limitations`.
 
 ## Evidence rules (non-negotiable)
 
@@ -22,7 +22,7 @@ Read `docs/RESEARCH_METHOD.md` first and follow it. Today's date is the date the
 
 Add each new report to `dist/ideas.json` as an object with these fields:
 
-`id` (kebab-case, unique), `name`, `title`, `category`, `model` (B2B or B2C), `type`, `summary`, `buyer`, `problem`, `solution`, `revenue` (labeled hypothesis), `gap`, `timing`, `fit`, `risks` (list), `pilot` (list, with success and stop criteria), `assumptions` (list), `level` (concept | attention | repeated-pain | costly-workaround | existing-spend | paid-pilot | retention), `verdict` (Watch | Interview | Pilot | Build | Pass), `verdictRationale`, `nextStep`, `evidence` ("Researched report"), `status` (short honest demand status), `sourceNote`, `reviewedAt`, `sources` (list of `[label, url]`, one per evidence URL), and `evidenceLog`: a list of entries with `observation`, `label`, `url`, `sourceType` (customer | community | job | vendor | review | government | research | news), `publishedAt` (YYYY, YYYY-MM, YYYY-MM-DD, or null), `observedAt`, `supports`, `level`, `limitations`.
+`id` (kebab-case, unique), `name`, `title`, `category`, `model` (B2B or B2C), `type`, `summary`, `buyer`, `problem`, `solution`, `revenue` (labeled hypothesis), `gap`, `timing`, `fit`, `risks` (list), `pilot` (list, with success and stop criteria), `assumptions` (list), `level` (concept | attention | repeated-pain | costly-workaround | existing-spend | paid-pilot | retention), `verdict` (Watch | Interview | Pilot | Build | Pass), `verdictRationale`, `nextStep`, `evidence` ("Researched report"), `status` (short honest demand status), `sourceNote`, `addedAt` (the date the idea first joined the collection), `reviewedAt`, `sources` (list of `[label, url]`, one per evidence URL), and `evidenceLog`: a list of entries with `observation`, `label`, `url`, `sourceType` (customer | community | job | vendor | review | government | research | news), `publishedAt` (YYYY, YYYY-MM, YYYY-MM-DD, or null), `observedAt`, `supports`, `level`, `limitations`.
 
 Aim for 6–10 evidence entries per report, at least 2 from customer, community, or job sources when they exist.
 

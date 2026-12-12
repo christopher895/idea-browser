@@ -76,6 +76,7 @@ window.IDEAS = [
       ]
     ],
     "sourceNote": "Refreshed 2026-12-07. All page fetches failed in this refresh (WebFetch could not resolve hosts outside the session allowlist), so new entries rely on search-result summaries and the four original entries were not re-checked. Job posts show vendors staffing overnight support in-house; none shows a vendor buying it from a third party. Sources do not establish Sentrik’s demand, recovery rate, or unit economics.",
+    "addedAt": "2026-10-07",
     "reviewedAt": "2026-12-07",
     "evidenceLog": [
       {
@@ -393,6 +394,7 @@ window.IDEAS = [
         "https://permitplace.com/permit-expediter-cost-guide/"
       ]
     ],
+    "addedAt": "2026-10-07",
     "reviewedAt": "2026-10-08"
   },
   {
@@ -590,6 +592,7 @@ window.IDEAS = [
         "https://stitchflow.com/tools/renewal-tracker"
       ]
     ],
+    "addedAt": "2026-10-07",
     "reviewedAt": "2026-10-08"
   },
   {
@@ -787,6 +790,7 @@ window.IDEAS = [
         "https://sourceforge.net/software/construction-change-order/for-startup/"
       ]
     ],
+    "addedAt": "2026-10-07",
     "reviewedAt": "2026-10-08"
   },
   {
@@ -983,6 +987,7 @@ window.IDEAS = [
         "https://alternativeto.net/software/patient-waitlist-management/about"
       ]
     ],
+    "addedAt": "2026-10-07",
     "reviewedAt": "2026-10-08"
   },
   {
@@ -1150,6 +1155,7 @@ window.IDEAS = [
         "https://companycam.com/pricing"
       ]
     ],
+    "addedAt": "2026-10-07",
     "reviewedAt": "2026-10-08"
   },
   {
@@ -1177,7 +1183,8 @@ window.IDEAS = [
     ],
     "timing": "Start with a brand that has an established product and repeatable support volume.",
     "evidence": "Concept brief",
-    "status": "Unvalidated hypothesis"
+    "status": "Unvalidated hypothesis",
+    "addedAt": "2026-10-07"
   },
   {
     "id": "grant-calendar",
@@ -1374,6 +1381,7 @@ window.IDEAS = [
         "https://cep.org/blog/why-do-we-bother-the-tragedy-of-foundation-reporting-requirements/"
       ]
     ],
+    "addedAt": "2026-10-07",
     "reviewedAt": "2026-10-08"
   },
   {
@@ -1401,7 +1409,8 @@ window.IDEAS = [
     ],
     "timing": "Target learners already paying for lessons; motivation and willingness to spend are still hypotheses to test.",
     "evidence": "Concept brief",
-    "status": "Unvalidated hypothesis"
+    "status": "Unvalidated hypothesis",
+    "addedAt": "2026-10-07"
   },
   {
     "id": "care-handoff",
@@ -1428,7 +1437,8 @@ window.IDEAS = [
     ],
     "timing": "Recruit around a clear coordination transition, such as a new caregiver joining the family routine.",
     "evidence": "Concept brief",
-    "status": "Unvalidated hypothesis"
+    "status": "Unvalidated hypothesis",
+    "addedAt": "2026-10-07"
   },
   {
     "id": "distributor-deduction-disputes",
@@ -1471,6 +1481,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Costly pain confirmed by a job post and lawsuits; crowded with funded vendors; sources unverified",
     "sourceNote": "Page fetching failed for every site during this run (DNS errors from the fetch tool and proxy refusals for direct requests), so all ten entries rely on search-result summaries and are labeled unverified. They show that distributor deductions cost small food brands real money and staff time, and that multiple funded vendors and services already sell reconciliation and recovery. No independent source showed unmet demand for a new self-serve tool. A link check on 2026-10-09 found 6 of the 10 remaining source pages load (the rest block automated requests); page contents were not re-read. Entries whose pages returned 404 were removed.",
+    "addedAt": "2026-10-09",
     "reviewedAt": "2026-10-09",
     "sources": [
       [
@@ -1668,6 +1679,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Real, staffed pain; solved inside incumbent agency systems",
     "sourceNote": "All ten sources were seen only through web-search result summaries because page fetching and direct HTTPS were blocked during this run. They establish that COI issuance is a costly, mostly unpaid agency task with paid labor behind it, and that self-service certificates and contract parsing are already offered by incumbents. No source showed unmet demand for a new standalone tool. A link check on 2026-10-09 found 8 of the 9 remaining source pages load (the rest block automated requests); page contents were not re-read. Entries whose pages returned 404 were removed.",
+    "addedAt": "2026-10-09",
     "reviewedAt": "2026-10-09",
     "sources": [
       [
@@ -1930,6 +1942,7 @@ window.IDEAS = [
       }
     ],
     "sourceNote": "All page fetches failed in this run (DNS/proxy errors), so every entry relies on search-result summaries and is unverified until re-fetched. The sources show that subsidy payment delays and reconciliation work are real and that larger operators pay staff for them. They also show that established platforms already sell subsidy reconciliation, including to in-home providers. No first-hand provider forum posts were found. A link check on 2026-10-09 found 7 of the 7 remaining source pages load (the rest block automated requests); page contents were not re-read. Entries whose pages returned 404 were removed.",
+    "addedAt": "2026-10-09",
     "reviewedAt": "2026-10-09",
     "sources": [
       [
@@ -2003,6 +2016,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Large measured loss; documentation tools already cheap, collection blocked by leverage",
     "sourceNote": "All sources were seen only through web-search result summaries because page fetching and direct HTTPS were blocked during this run. They establish that detention is frequent and often unpaid, that carriers voice repeated frustration, and that carrier- and broker-side detention tools already exist. No source showed carriers paying for a collection service, and the strongest carrier-voice source suggests claims fail on broker refusal rather than missing evidence.",
+    "addedAt": "2026-10-19",
     "reviewedAt": "2026-10-19",
     "sources": [
       [
@@ -2185,6 +2199,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Clear existing spend; saturated with incumbents and services",
     "sourceNote": "All sources were seen only through web-search result summaries because page fetching and direct HTTPS were blocked during this run. They establish paid demand (job posts and outsourced service pricing) and a crowded competitive field. Most problem descriptions come from vendors and trade articles; no independent practice forum posts were found in search results.",
+    "addedAt": "2026-10-19",
     "reviewedAt": "2026-10-19",
     "sources": [
       [
@@ -2366,6 +2381,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Real penalties, low frequency; covered by free templates",
     "sourceNote": "All sources were seen only through web-search result summaries because page fetching and direct HTTPS were blocked during this run. Government sources establish penalties; a few forum threads show landlords sued over deductions; many vendors give templates away. No evidence of spend on this task was found.",
+    "addedAt": "2026-10-19",
     "reviewedAt": "2026-10-19",
     "sources": [
       [
@@ -2534,6 +2550,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Real pain; served by cheap incumbents and free reputation sites",
     "sourceNote": "All page fetches in this run were blocked (WebFetch DNS errors; curl got proxy CONNECT 403), and Reddit was not available to search. Every entry relies on search-result summaries and is unverified until re-fetched. Community sources are Notary Cafe threads and one Trustpilot review. No Facebook group or r/notary content was seen. Duplicate company-specific non-payment threads are counted as one signal.",
+    "addedAt": "2026-10-12",
     "reviewedAt": "2026-10-12",
     "evidenceLog": [
       {
@@ -2843,6 +2860,7 @@ window.IDEAS = [
       }
     ],
     "sourceNote": "All page fetches failed in this run (WebFetch DNS errors; the egress proxy returned 403 for direct requests), so every entry relies on search-result summaries and is unverified until re-fetched. The sources show that slip-and-fall claims are the main liability for snow contractors, that claims can arrive years later, and that records often decide them. They also show many snow apps already sell GPS-verified, timestamped proof of service. No Reddit threads were found; PlowSite threads are reportedly about ten years old.",
+    "addedAt": "2026-10-12",
     "reviewedAt": "2026-10-12",
     "sources": [
       [
@@ -3029,6 +3047,7 @@ window.IDEAS = [
       }
     ],
     "sourceNote": "All page fetches failed in this run (WebFetch DNS errors; the egress proxy returned 403 for direct requests), so every entry relies on search-result summaries and is unverified until re-fetched. The sources establish the 2026 regulatory trigger and a crowded vendor field, including a tool priced for small contractors. Searches aimed at Reddit, HVAC-Talk and other technician forums returned no contractor or owner discussion of the new records duty, so customer demand is unobserved.",
+    "addedAt": "2026-10-26",
     "reviewedAt": "2026-10-26",
     "sources": [
       [
@@ -3210,6 +3229,7 @@ window.IDEAS = [
       }
     ],
     "sourceNote": "All page fetches failed in this run (WebFetch DNS errors; the egress proxy returned 403 for direct requests), so every entry relies on search-result summaries and is unverified until re-fetched. Seller pain is supported by Shopify and Etsy forum threads; no Reddit threads surfaced. Pricing and competitor information comes from vendor pages and guides with a commercial interest. Some vendor content claimed many Etsy shops turned off EU shipping in December 2024 and left it off, but that claim could not be attributed to a specific source and is not used.",
+    "addedAt": "2026-10-26",
     "reviewedAt": "2026-10-26",
     "sources": [
       [
@@ -3402,6 +3422,7 @@ window.IDEAS = [
       }
     ],
     "sourceNote": "All page fetches failed in this run (WebFetch DNS errors; the egress proxy returned 403 for direct requests), so every entry relies on search-result summaries and is unverified until re-fetched. Job postings show markets paying for reconciliation hours; government and extension sources confirm the workflow and its accounting difficulty. Free templates and existing platforms cover the same work. No Reddit or forum threads from market managers were found.",
+    "addedAt": "2026-10-26",
     "reviewedAt": "2026-10-26",
     "sources": [
       [
@@ -3486,6 +3507,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "District-by-district filing rules confirmed; incumbent already sells portal submission; no tester complaints found",
     "sourceNote": "All page fetches failed in this run (WebFetch DNS errors; the egress proxy returned 403 for direct requests), so every entry relies on search-result summaries and is unverified until re-fetched. Utility pages establish the fragmentation and per-report fees; vendor pages and directories show existing tester tools. Searches aimed at Reddit and tester forums returned no tester discussion of filing burdens, so demand is unobserved.",
+    "addedAt": "2026-11-02",
     "reviewedAt": "2026-11-02",
     "evidenceLog": [
       {
@@ -3714,6 +3736,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Paid recurring chore confirmed; many tools and free routes already exist; one customer voice found",
     "sourceNote": "All page fetches failed in this run (WebFetch DNS errors; the egress proxy returned 403 for direct requests), so every entry relies on search-result summaries and is unverified until re-fetched. Job posts and a freelance offer show money spent on the work; agency guides establish the weekly obligation; vendor and affiliate pages show a crowded field. Searches aimed at Reddit returned no threads, so subcontractor demand rests on one forum post. Competitor names and prices for Points North, Sunburst, eBacon and Contractor Foreman appeared in unattributed summaries of third-party comparison guides and are not logged as evidence entries.",
+    "addedAt": "2026-11-02",
     "reviewedAt": "2026-11-02",
     "evidenceLog": [
       {
@@ -4051,6 +4074,7 @@ window.IDEAS = [
       }
     ],
     "evidence": "Researched report",
+    "addedAt": "2026-11-09",
     "reviewedAt": "2026-11-09",
     "sources": [
       [
@@ -4224,6 +4248,7 @@ window.IDEAS = [
       }
     ],
     "evidence": "Researched report",
+    "addedAt": "2026-11-09",
     "reviewedAt": "2026-11-09",
     "sources": [
       [
@@ -4411,6 +4436,7 @@ window.IDEAS = [
       }
     ],
     "evidence": "Researched report",
+    "addedAt": "2026-11-09",
     "reviewedAt": "2026-11-09",
     "sources": [
       [
@@ -4617,6 +4643,7 @@ window.IDEAS = [
       }
     ],
     "evidence": "Researched report",
+    "addedAt": "2026-11-16",
     "reviewedAt": "2026-11-16",
     "sources": [
       [
@@ -4805,6 +4832,7 @@ window.IDEAS = [
       }
     ],
     "evidence": "Researched report",
+    "addedAt": "2026-11-16",
     "reviewedAt": "2026-11-16",
     "sources": [
       [
@@ -5008,6 +5036,7 @@ window.IDEAS = [
       }
     ],
     "evidence": "Researched report",
+    "addedAt": "2026-11-16",
     "reviewedAt": "2026-11-16",
     "sources": [
       [
@@ -5096,6 +5125,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Records problems are documented, but free cemetery software already targets small boards",
     "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. Customer-side evidence comes from a state regulator's complaint summary, a local newspaper report, a letter to a local paper and a genealogy society profile; competitor details come from directory listings and vendor marketing. No forum threads from cemetery officers surfaced.",
+    "addedAt": "2026-11-23",
     "reviewedAt": "2026-11-23",
     "evidenceLog": [
       {
@@ -5292,6 +5322,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Billing extras is discussed, but missed-charge pain is unconfirmed and barn software is plentiful",
     "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. Owner voices come from Chronicle of the Horse forum threads seen only as titles and summarized replies; competitor details come from directory listings. Claims that vendors market against missed charges, and descriptions of HayNet and EZHorse, appeared in search summaries without a clear source page and are not logged as evidence.",
+    "addedAt": "2026-11-23",
     "reviewedAt": "2026-11-23",
     "evidenceLog": [
       {
@@ -5472,6 +5503,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Officials keep their own spreadsheets, but an app already claims the full multi-assignor workflow",
     "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist, including forum.officiating.com and apps.apple.com), so every entry relies on search-result summaries and is unverified until re-fetched. Official voices come from The Official Forum threads, mostly from roughly 2003-2013. App features and prices come from App Store listings as summarized by search. Vendor blogs (Refr Sports) and a beancount.io guide were seen but are logged only where they describe the landscape.",
+    "addedAt": "2026-11-30",
     "reviewedAt": "2026-11-30",
     "evidenceLog": [
       {
@@ -5653,6 +5685,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Courts flag accounting errors, but free court tools exist and family demand is unconfirmed",
     "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist, including agingcare.com), so every entry relies on search-result summaries and is unverified until re-fetched. Most sources are court and government pages; no Reddit or forum thread from a family conservator about accountings was found, and an AgingCare post calling paperwork stressful was not logged because it did not clearly concern accountings. A DimovTax page marketing conservatorship bookkeeping was seen but showed no pricing.",
+    "addedAt": "2026-11-30",
     "reviewedAt": "2026-11-30",
     "evidenceLog": [
       {
@@ -5848,6 +5881,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Manual booking costs operators time, but a dedicated incumbent serves a small market",
     "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. Survey figures come from The Food Corridor, the main incumbent, whose 2023 survey had 199 responses per the summary; its methodology was not checked. A search summary cited a figure of nearly 625 kitchens in a Culinary Incubator database without a clearly identified page, so it is not logged as evidence. No independent reviews of The Food Corridor were found.",
+    "addedAt": "2026-11-30",
     "reviewedAt": "2026-11-30",
     "evidenceLog": [
       {
@@ -6028,6 +6062,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Late agency payment is a repeated complaint, but free tools exist and a tracker does not fix it",
     "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. Some forum entries rely only on thread titles. No Reddit threads surfaced in searches. A ProZ user’s colour-coded invoice spreadsheet was described in a search summary without a clear source page, so it is not logged. A landing page for a similar interpreter tool appeared in results but its claims were not logged as demand.",
+    "addedAt": "2026-12-07",
     "reviewedAt": "2026-12-07",
     "evidenceLog": [
       {
@@ -6238,6 +6273,7 @@ window.IDEAS = [
     "evidence": "Researched report",
     "status": "Missed monitoring is common, but free state and federal tools and budget limits weaken the case",
     "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. No customer or community sources (operator forums, Reddit) surfaced; demand evidence is government violation data, which shows a problem but not willingness to pay. A figure of 26.3% of systems under 500 people having at least one violation appeared in a summary without a clear source and is not logged.",
+    "addedAt": "2026-12-07",
     "reviewedAt": "2026-12-07",
     "evidenceLog": [
       {
