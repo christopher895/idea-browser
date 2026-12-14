@@ -223,7 +223,7 @@
     "buyer": "Owner-operators of small residential remodeling or specialty-trade firms (roughly 5-20 active jobs) pulling permits in several adjacent jurisdictions. The owner pays, and an office manager or project manager would use it day to day. This segment is a hypothesis. No buyer in it was observed asking for this tool.",
     "problem": "Permitting rules, portals, inspection scheduling and fees vary by jurisdiction. In Minnesota, for example, about 66 cities run their own electrical inspections with their own forms and fees. Review times in neighboring cities can range from weeks to months. Applicants report inconsistent review comments, repeated resubmittals and slow responses, and one Denver respondent put the cost of delay above $24,000. The available evidence shows that permitting is slow and painful. It does not show that contractors struggle to keep track of status, which is the problem this product would solve.",
     "solution": "Start manual. Run a shared tracker in a spreadsheet or Airtable for 3-5 contractors, with one row per permit, a separate row per required inspection, an owner and next action for each correction, and expiry dates. Send a weekly status email. Build software only if contractors pay for the concierge version and keep using it.",
-    "revenue": "Hypothesis, untested: $49-99/month per company for software, or $150-300/month for a concierge version where someone else updates the tracker. Price anchors come from offers, not purchases: Plotwise lists from $49/month (Capterra), ClearedNo $79/month (vendor, via search), a $9.99 Excel tracker plus a free tool from NextPermit, Procore at about $10,000/year (per Projul citing Capterra), and residential expediting at about $500-2,500 per project (expediter guide). No source shows how many small contractors pay for any of these.",
+    "revenue": "Hypothesis, untested: $49-99/month per company for software, or $150-300/month for a concierge version where someone else updates the tracker. Price anchors come from offers, not purchases: Plotwise lists $49/month for 3 permits up to $399/month for 30 (Capterra, rechecked December 2026), a $9.99 Excel tracker plus a free tool from NextPermit, Procore at about $10,000/year (per Projul citing Capterra), PermitFlow on custom quotes, and residential expediting at about $500-2,500 per project (expediter guide). ClearedNo’s $79/month offer could not be found again in December. No source shows how many small contractors pay for any of these.",
     "gap": "Every tier already has alternatives. Expediters and PermitFlow ($54M Series B, Dec 2025, targeting home-services contractors among others) handle the work itself. Plotwise, ClearedNo and NextPermit offer cheap tracking. Spreadsheet templates, Airtable/Softr and Zapier recipes are free or nearly free. Construction PM suites such as Projul argue small contractors should track permits inside the suite. The only gap left is a narrow one: a lightweight tracker that handles correction and resubmittal loops plus per-jurisdiction inspection rules for contractors too small for PermitFlow and not on a PM suite. No customer evidence collected here shows that this segment is unserved or would pay.",
     "timing": "Timing evidence is weak. PermitFlow's funding shows investor interest in permitting software, but that interest favors well-funded competitors as much as a new entrant. Audits and news reports show permitting backlogs persisting, though the evidence for a recent change is thin.",
     "fit": "Unconfirmed assumptions. The builder can ship a simple CRUD tracker quickly. The builder has no confirmed construction or permitting experience and no confirmed access to contractors. Selling to small contractors usually takes in-person or phone outreach, local trade associations or supplier counters, and that channel is not confirmed. Maintaining jurisdiction-specific templates is ongoing operational work, not just software.",
@@ -249,7 +249,7 @@
     ],
     "level": "repeated-pain",
     "verdict": "Watch",
-    "verdictRationale": "Several independent sources show that permitting is slow, inconsistent and different in every jurisdiction (Denver audit survey, BiggerPockets thread, Minnesota rules). Employers post coordinator jobs whose duties include tracking permit status, which suggests labor budgets exist at larger firms. But no evidence came from small contractors saying that tracking, as opposed to city delay, is their problem. The space has a well-funded entrant (PermitFlow), cheap trackers ($49-79/month), free templates, and PM suites telling the target segment not to buy dedicated tools. With no confirmed customer access, it should not move to Interview yet. It would move to Interview if the builder can reach a group of small contractors (a trade association, supplier or personal network) and if a few of them describe recent missed corrections, inspections or expiries that cost money. It would move to Pass if early conversations say spreadsheets or existing PM suites are good enough.",
+    "verdictRationale": "Several independent sources show that permitting is slow, inconsistent and different in every jurisdiction (Denver audit survey, BiggerPockets thread, Minnesota rules). Employers post coordinator jobs whose duties include tracking permit status, which suggests labor budgets exist at larger firms. But no evidence came from small contractors saying that tracking, as opposed to city delay, is their problem. The space has a well-funded entrant (PermitFlow), cheap trackers ($49-79/month), free templates, and PM suites telling the target segment not to buy dedicated tools. With no confirmed customer access, it should not move to Interview yet. It would move to Interview if the builder can reach a group of small contractors (a trade association, supplier or personal network) and if a few of them describe recent missed corrections, inspections or expiries that cost money. It would move to Pass if early conversations say spreadsheets or existing PM suites are good enough. December 2026 recheck: no new demand evidence was found. Plotwise now sells per-permit tiers sized for small contractors, PermitFlow still sells only on custom quotes and is described as a weak fit for small remodelers, and ClearedNo no longer appears in searches. The picture is unchanged, so the verdict stays Watch; with a second review and still no customer access, the next recheck should default to Pass unless contractor interviews have happened.",
     "nextStep": "Find out whether you can reach 8-10 small contractors this week (personal network, a local builders' association, or a supply-house counter). If you can, run the last-delay interview script. If you can't, park this idea.",
     "evidence": "Researched report",
     "status": "Permitting pain is real; tracker demand unverified; crowded",
@@ -340,7 +340,7 @@
         "observedAt": "2026-10-08",
         "supports": "Price anchors of $49-79/month for small-contractor permit tracking. Counterevidence that cheap alternatives exist.",
         "level": "context",
-        "limitations": "Both the ClearedNo page and Plotwise's Capterra page returned 403 when fetched, so the prices come from search summaries only. List prices are offers, not evidence of customers."
+        "limitations": "Both the ClearedNo page and Plotwise's Capterra page returned 403 when fetched, so the prices come from search summaries only. List prices are offers, not evidence of customers. December 2026 recheck: searches no longer returned ClearedNo at all, so its offer and price may be stale or discontinued."
       },
       {
         "observation": "An expediter-industry guide puts residential permit expediting at about $500-2,500 per project, with hourly rates also common.",
@@ -352,9 +352,31 @@
         "supports": "Upper anchor for spend on outsourcing permit work, as an adjacent service.",
         "level": "context",
         "limitations": "Seen only in search results and not fetched. The seller sets the prices. It does not show that small contractors outsource tracking, as opposed to submission."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Plotwise lists flat monthly tiers by permit-tracking slots: Starter $49 (3 permits, 1 user), Professional $149 (10 permits, 2 users), Agency $299 (20 permits, 5 users), Enterprise $399 (30 permits, 10 users), with a free trial.",
+        "label": "Capterra: Plotwise pricing",
+        "url": "https://www.capterra.com/p/10038054/Plotwise/",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Cheap trackers sized for small contractors exist; a contractor with 10 active permits would pay about $149 a month (counterevidence and price anchor).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Third-party listing; buyers and adoption not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "PermitFlow does not publish self-serve pricing and sells through custom quotes; the profile describes it as a weaker fit for small contractors or remodelers who pull only a handful of permits a year.",
+        "label": "fieldservicesoftware.io: PermitFlow profile",
+        "url": "https://fieldservicesoftware.io/software/permitflow/",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "The funded leader is not aimed at the small-contractor segment, but cheap trackers are.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Directory profile, not PermitFlow’s own statement."
       }
     ],
-    "sourceNote": "The sources establish that permitting is slow, inconsistent and jurisdiction-specific, and that both well-funded and cheap tracking tools already exist. They do not establish that small contractors struggle to track status or would pay for a new tracker. Contractor forums (Reddit, ContractorTalk, Mike Holt, Fine Homebuilding) were blocked, so direct customer voice is thin.",
+    "sourceNote": "The sources establish that permitting is slow, inconsistent and jurisdiction-specific, and that both well-funded and cheap tracking tools already exist. They do not establish that small contractors struggle to track status or would pay for a new tracker. Contractor forums (Reddit, ContractorTalk, Mike Holt, Fine Homebuilding) were blocked, so direct customer voice is thin. December 2026 refresh: page fetches failed (WebFetch could not resolve hosts outside the session allowlist), so new entries rely on search-result summaries. Older entries were not re-fetched.",
     "sources": [
       [
         "CBS Colorado: Denver permitting audit",
@@ -391,10 +413,18 @@
       [
         "PermitPlace: permit expediter cost guide (via search)",
         "https://permitplace.com/permit-expediter-cost-guide/"
+      ],
+      [
+        "Capterra: Plotwise pricing",
+        "https://www.capterra.com/p/10038054/Plotwise/"
+      ],
+      [
+        "fieldservicesoftware.io: PermitFlow profile",
+        "https://fieldservicesoftware.io/software/permitflow/"
       ]
     ],
     "addedAt": "2026-10-07",
-    "reviewedAt": "2026-10-08"
+    "reviewedAt": "2026-12-14"
   },
   {
     "id": "renewal-radar",
@@ -605,12 +635,12 @@
     "buyer": "Owner-operators of 1-10 person residential electrical, plumbing, and remodeling shops; the owner both feels the loss and approves the spend. Sharpened candidate: shops already on Jobber or Housecall Pro whose software lacks a signed change order on an existing job.",
     "problem": "Homeowners ask for extras mid-job ('while you're here'), the crew does the work on a verbal or texted OK, and the owner later cannot prove approval or price. Contractor Q&A sites and trade forums show the same question recurring for years, and in California a home-improvement change must be in writing and signed before work starts, so verbal approvals can be unenforceable. Jobber users report that editing a job or quote either leaves no client sign-off on the added work or wipes the original signature.",
     "solution": "Smallest offer: a mobile form that captures the request, photos, price, and effect on schedule, sends the client a no-login approval link, and stores a timestamped signed PDF linked to the job number in the contractor's existing system. Start manual-first: a template plus link-based e-sign for a handful of contractors, before building any integration.",
-    "revenue": "Hypothesis (unvalidated): $25-50 per company per month flat, matching the anchors of standalone tools Digital Change Orders ($29/month) and JustSignOff ($49 starting). Full suites that include change orders cost far more (JobTread $199/month plus $20 per user). These are vendor offers, not evidence of buyers.",
-    "gap": "Weak. Standalone tools already sell this exact workflow to residential trades (Digital Change Orders, JustSignOff), construction suites include it (JobTread, Buildertrend), and a SourceForge category lists 57 change-order products. The only specific underserved slice found is Jobber users who want a signed change order attached to an existing job; however, third-party add-ons for that are already being promoted on Jobber's own forum, and Jobber or Housecall Pro could ship it natively (Housecall Pro added estimate e-signatures in January 2025).",
+    "revenue": "Hypothesis (unvalidated): $25-50 per company per month flat. Anchors have fallen since October: JobAmend offers a Jobber-specific signed change order add-on at $29 a month, ScopeProof sells unlimited change orders for a one-time in-app purchase (reported at $9.99), Digital Change Orders lists $29 a month, and JustSignOff about $49. Full suites cost far more (JobTread $199/month plus $20 per user). These are vendor offers, not evidence of buyers.",
+    "gap": "Gone. Standalone tools sell this exact workflow (Digital Change Orders, JustSignOff, ScopeProof, ReScope, AddWork), suites include it (JobTread, Buildertrend), and SourceForge lists 57 change-order products. The one underserved slice found in October, Jobber users wanting a signed change order on an existing job, is now targeted by at least one Jobber add-on (JobAmend, $29 a month) promoted in Jobber’s own forum. Jobber and Housecall Pro still do not appear to offer it natively, which leaves platform risk for every add-on.",
     "timing": "Timing evidence is weak. The pain is old (forum threads from 2005). Recent signals are a 2026 vendor-sponsored survey on change-order cash-flow strain, which concerns subcontractor-to-GC change orders on larger projects rather than homeowner extras, and the arrival of cheap e-sign tools that make the workflow easy to copy.",
     "fit": "Unconfirmed assumptions: the builder can build a mobile form, e-sign link, and PDF trail quickly; the builder has no confirmed access to trade contractors, no confirmed construction domain experience, and no confirmed capital for paid acquisition. Distribution to small trades is usually the hard part and is unproven for this builder.",
     "risks": [
-      "Crowded, cheap category: at least two near-identical standalone tools at $29-49/month and dozens of suites that include change orders.",
+      "Crowded, cheap category: several near-identical standalone tools from a one-time ~$10 app to $29-49/month, a Jobber-specific add-on at $29/month, and dozens of suites that include change orders.",
       "Platform risk: Jobber, Housecall Pro, or ServiceTitan can add native signed change orders and remove the reason to buy an add-on.",
       "Behavior risk: owners do small extras on a handshake to keep goodwill and may not want to slow an urgent job for a signature, so the tool may go unused even when bought.",
       "Low willingness to pay: a texted 'Approved' reply or a free e-sign/estimate feature already in their software may be good enough for most small jobs.",
@@ -629,11 +659,11 @@
       "Whether Jobber or Housecall Pro have shipped native change orders since the sources were written was not confirmed."
     ],
     "level": "repeated-pain",
-    "verdict": "Watch",
-    "verdictRationale": "Independent sources (contractor Q&A, trade forums, Jobber community posts) show the same unpaid-extras pain recurring for years, so the problem is real. But the exact offer already exists at low prices from standalone vendors and inside major suites, and no source shows buyers switching or paying for a new entrant. The strongest cost evidence (Clearstory/Dodge 2026 survey) is vendor-sponsored and covers GC-subcontractor change orders, a different buyer already served by Clearstory. Without customer access or a distinct wedge, this is not worth a pilot now. It would move to Interview if conversations confirm that users of a specific platform such as Jobber lose real money and that existing add-ons have failed them; it would move to Pass if Jobber or Housecall Pro ship native signed change orders on existing jobs.",
-    "nextStep": "Check Jobber's and Housecall Pro's current release notes for native change orders, then message 5 trade owners in your network or a local trade group asking about their last unpaid extra and how they recorded approval.",
+    "verdict": "Pass",
+    "verdictRationale": "Independent sources (contractor Q&A, trade forums, Jobber community posts) show the same unpaid-extras pain recurring for years, so the problem is real. The October report kept this on Watch because Jobber users lacked a signed change order on an existing job. The December recheck found that gap now targeted by a Jobber add-on at $29 a month, plus near-free phone apps, while Jobber and Housecall Pro could still ship it natively. No source shows buyers paying for or switching to any of these. With no distinct wedge left and no customer access, this is a Pass. It would return to Watch only if interviews showed contractors trying and abandoning the existing tools for a reason a new product could fix.",
+    "nextStep": "Shelve. If revisiting, ask 5 Jobber users whether they tried JobAmend or a standalone change order app and why they kept or dropped it.",
     "evidence": "Researched report",
-    "status": "Pain recurs; offer already sold cheaply by others",
+    "status": "Pain recurs; the Jobber wedge is now taken by cheap add-ons",
     "evidenceLog": [
       {
         "observation": "A Texas remodeling contractor asks what to do because the owner requested a change order by email and text but won't pay; the owner calls the contractor's lien fraudulent. The answer covers homestead lien limits, a certified demand letter, and small claims.",
@@ -669,15 +699,15 @@
         "limitations": "Twenty years old; only page 1 of 3 read; no cost data."
       },
       {
-        "observation": "Search results from Jobber's community 'Change orders' thread show support suggesting workarounds (edit the job, or 'Create Similar Quote') and users saying editing leaves no client sign-off on added work and editing a quote wipes the original signature; some posters promote their own add-ons.",
+        "observation": "Search results from Jobber’s community “Change orders” thread show support and community coaches suggesting workarounds (edit the job, add line items, or “Create Similar Quote”) and users saying editing leaves no client sign-off on added work and editing a quote wipes the original signature. Rechecked December 2026: later replies include a developer building an add-on that creates a signed change order against an existing Jobber job and writes approved items back, and a post promoting JobAmend (not affiliated with Jobber), free until the first approved change order, then $29 a month flat.",
         "label": "Jobber Community: change orders thread (search results)",
         "url": "https://community.getjobber.com/discussions/quoting/change-orders/1000",
         "sourceType": "community",
         "publishedAt": null,
-        "observedAt": "2026-10-08",
-        "supports": "A specific gap exists for Jobber users wanting signed change orders on existing jobs, and third parties already target it.",
+        "observedAt": "2026-12-14",
+        "supports": "Jobber users want signed change orders on existing jobs, and third-party add-ons now target exactly that gap.",
         "level": "repeated-pain",
-        "limitations": "Page returned HTTP 403; observed only through search-result summaries. Post dates, counts, and whether Jobber has since shipped a native feature are unverified."
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Add-on posts are vendor promotions; JobAmend’s pricing and adoption were not verified. Reply dates not seen."
       },
       {
         "observation": "Dodge Data & Analytics and Clearstory report that 83% of specialty contractors cite a direct negative cash-flow impact from change orders not fully paid, 96% report poor or untimely processing with average approval of 26 days, and nearly all start work before a change order is issued.",
@@ -707,10 +737,10 @@
         "url": "https://sourceforge.net/software/product/Digital-Change-Orders/",
         "sourceType": "vendor",
         "publishedAt": null,
-        "observedAt": "2026-10-08",
+        "observedAt": "2026-12-14",
         "supports": "The proposed offer already exists at a low price point; price anchor for revenue hypothesis.",
         "level": "context",
-        "limitations": "Listing price is an offer; a single review does not show meaningful adoption."
+        "limitations": "Rechecked December 2026 via search summaries only (page fetches failed): still listed from $29/month with a free trial; Slashdot also shows a $29.99 one-time Pro option, so pricing is inconsistent. Listing price is an offer; a single review does not show meaningful adoption."
       },
       {
         "observation": "Search results for Capterra's JustSignOff listing describe change-order software for residential contractors, plumbers, electricians, and handymen with photos, line items, a no-app approval link by text or email, and signed PDFs; starting price US$49 flat rate, US only, no ratings.",
@@ -744,9 +774,31 @@
         "supports": "The category is crowded with incumbents and cheap alternatives.",
         "level": "context",
         "limitations": "Directory listings, not market share; some listed products may barely be used."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Free to download with up to 3 active change orders; a one-time Pro purchase (listed by a third-party tracker at $9.99) unlocks unlimited change orders; no subscription. Version 1.1 released June 15, 2026; no ratings shown.",
+        "label": "App Store: ScopeProof: Change Orders",
+        "url": "https://apps.apple.com/app/id6761591086",
+        "sourceType": "vendor",
+        "publishedAt": "2026-06-15",
+        "supports": "Signed change orders are now available almost free on a phone (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Price from a third-party app tracker; no ratings, so adoption is unknown."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A competitor’s comparison says Housecall Pro and Jobber have no change order feature it could document. Housecall Pro’s help centre documents e-signatures on estimates and custom job signatures.",
+        "label": "QuoteIQ: Best e-signature software for plumbing businesses 2026",
+        "url": "https://myquoteiq.com/best-e-signature-software-plumbing-businesses-2026/",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "The native platform gap appears to persist, though now served by add-ons.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Competitor marketing; not confirmed against current Jobber or Housecall Pro release notes."
       }
     ],
-    "sourceNote": "The sources establish a long-recurring pain around unpaid verbal extras and a crowded, cheap set of existing tools, but none shows contractors paying for or switching to a new entrant, and the strongest cost data comes from a vendor survey about a different (commercial subcontractor) segment.",
+    "sourceNote": "The sources establish a long-recurring pain around unpaid verbal extras and a crowded, cheap set of existing tools, but none shows contractors paying for or switching to a new entrant, and the strongest cost data comes from a vendor survey about a different (commercial subcontractor) segment. December 2026 refresh: page fetches failed (WebFetch could not resolve hosts outside the session allowlist), so new and rechecked entries rely on search-result summaries. Older entries were not re-fetched and their wording is from October.",
     "sources": [
       [
         "Levelset Payment Help: texted change order unpaid",
@@ -787,10 +839,18 @@
       [
         "SourceForge: construction change order software category",
         "https://sourceforge.net/software/construction-change-order/for-startup/"
+      ],
+      [
+        "App Store: ScopeProof: Change Orders",
+        "https://apps.apple.com/app/id6761591086"
+      ],
+      [
+        "QuoteIQ: Best e-signature software for plumbing businesses 2026",
+        "https://myquoteiq.com/best-e-signature-software-plumbing-businesses-2026/"
       ]
     ],
     "addedAt": "2026-10-07",
-    "reviewedAt": "2026-10-08"
+    "reviewedAt": "2026-12-14"
   },
   {
     "id": "clinic-waitlist",
@@ -6441,6 +6501,591 @@
       [
         "EPA news release: final rule to improve public awareness of drinking water quality",
         "https://epa.gov/newsreleases/epa-announces-final-rule-improve-public-awareness-drinking-water-quality"
+      ]
+    ]
+  },
+  {
+    "id": "actions-cost-attribution",
+    "name": "CI Bill Lens",
+    "title": "Per-workflow cost attribution and alerts for small teams paying for GitHub Actions",
+    "category": "Developer Tools",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "A dashboard that turns a GitHub organization’s Actions usage into dollars per repository, workflow and pull request, with alerts when a change makes CI more expensive. GitHub’s 2026 pricing changes produced a lot of commentary and some complaints that billing shows totals rather than causes. But GitHub’s own usage reports now include repository and workflow path fields, a free open-source CLI already ranks cost per workflow, runner vendors bundle analytics, and GitHub says most small teams will not pay more.",
+    "buyer": "Engineering leads or the one DevOps-minded engineer at startups and small software companies (roughly 5-50 developers) on GitHub Team plans whose Actions spend exceeds the included allowance. The engineer feels the problem; a founder or finance lead approves spend. Whether many such teams exceed the allowance is unverified.",
+    "problem": "GitHub bills Actions as one monthly total. Users have asked for years which repository or workflow drives the bill, and a commenter on GitHub’s billing API discussion says summary endpoints aggregate by owner, which makes per-project attribution hard. 2026 changes (a shared dollar allowance, Copilot code review drawing Actions minutes on private repos, a self-hosted runner fee that was announced and then postponed) made costs harder to predict, according to blogs and vendor posts.",
+    "solution": "If pursued: a GitHub App that ingests the detailed usage report and workflow run data, prices each run with the runner multipliers, shows cost per repository, workflow and pull request, comments on PRs that raise CI cost, and alerts on budget thresholds.",
+    "revenue": "Hypothesis (unvalidated): $20-100 per organization per month. No buyer evidence. Anchors are free or bundled: the ci-bill crate is open source, cost calculators are free, and Blacksmith markets per-workflow analytics alongside cheaper runners.",
+    "gap": "Thin. GitHub’s detailed usage report already includes repository and workflow_path, though only in the web interface, not the REST API. ci-bill (open source) ranks cost per workflow from that CSV. CICosts and CI Cost Diff target the same questions. Runner vendors (Blacksmith, Depot, RunsOn) compete on price and offer their own analytics, and switching runners usually saves more than measuring does. The only gap found is automating the detailed report (no API access) into alerts and PR comments, which GitHub could close by exposing the data.",
+    "timing": "GitHub changed Actions pricing several times in 2026, which created attention (many blog posts and calculators). GitHub also cut hosted-runner prices and postponed the self-hosted fee, and said most individuals and small teams would see no increase, which weakens the urgency for small teams.",
+    "fit": "Unconfirmed assumptions. A solo developer can plausibly build a GitHub App and reach developers through GitHub Marketplace, dev.to and Hacker News. Whether the builder can compete with free tools and with runner vendors that give analytics away is unknown.",
+    "risks": [
+      "Platform risk: GitHub can expose workflow-level cost in its UI or API and remove the reason to buy.",
+      "Free substitutes: ci-bill, free calculators, and GitHub’s own detailed usage CSV.",
+      "Runner vendors (Blacksmith, Depot, RunsOn) cut the bill directly and bundle analytics, which is a stronger pitch than measurement.",
+      "Most small teams may stay within the included allowance, per GitHub’s own statement, so the buyer pool may be small.",
+      "Much of the complaint evidence is vendor content or self-promotional dev.to posts, not independent customer voices."
+    ],
+    "pilot": [
+      "Find 10 small teams that paid GitHub Actions overages in the last three months (ask in developer communities). Ask what the last bill was, whether they knew which workflow caused it, and what they did. Stop if fewer than 4 overspent by more than $100 a month or most solved it with the usage CSV or a runner switch.",
+      "If interviews pass, run ci-bill-style reports by hand for 5 teams for one month at $30. Success means 3 pay for a second month. Stop if teams only want a one-time audit."
+    ],
+    "assumptions": [
+      "That many small teams exceed the included Actions allowance is unverified; GitHub says most will not see higher costs.",
+      "That GitHub will not expose workflow-level cost through its API soon is assumed.",
+      "Copilot code review drawing Actions minutes and the shared dollar allowance come from secondary dev.to posts and were not confirmed on GitHub pages.",
+      "The price range is a hypothesis with no buyer evidence."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Users have asked for per-repository and per-workflow Actions cost for years, and 2026 pricing changes raised attention. But GitHub’s detailed usage report already carries repository and workflow path, a free open-source tool ranks workflow cost from it, runner vendors sell cheaper minutes with analytics included, and GitHub says most small teams will not pay more. A paid measurement tool sits between a free CSV and a vendor that cuts the bill. Confidence is limited because every page fetch failed and no team was asked about its bill. This would move to Watch if several small teams described recurring overages of hundreds of dollars a month they could not trace with the usage report.",
+    "nextStep": "Shelve. If revisiting, check whether GitHub’s REST API still omits workflow_path from usage data, and ask 5 teams that switched to a third-party runner whether cost visibility or price drove the switch.",
+    "evidence": "Researched report",
+    "status": "Real attention after 2026 pricing changes, but free tools and GitHub’s own reports cover most of it",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist, including dev.to and github.blog), so every entry relies on search-result summaries and is unverified until re-fetched. Many complaint-style sources are dev.to posts by people promoting their own calculators, so they are logged as attention at most. No Hacker News thread about a specific surprise bill was found. Reddit was not reachable.",
+    "addedAt": "2026-12-14",
+    "reviewedAt": "2026-12-14",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Users asked for a per-repository breakdown of organization Actions billing. GitHub staff replied that there was no way to view it yet, that the Actions and Billing teams were working on it, and that the feedback was added to an internal feature request.",
+        "label": "GitHub Community #26150: Billing in organization only shows total, not which repo",
+        "url": "https://github.com/orgs/community/discussions/26150",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Customer voice: organizations want to know which repository drives Actions cost.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Date not seen; likely older than GitHub’s newer usage reports, which now include a repository field (see the billing reports entry)."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A commenter argues the billing summary endpoints aggregate by owner, not by intent, which makes per-project attribution hard, and suggests tagging costs per job and reconciling against the billing API.",
+        "label": "GitHub Community #178723: Manage budgets and track usage with new billing API updates",
+        "url": "https://github.com/orgs/community/discussions/178723",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Programmatic cost attribution is still awkward for teams.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One commenter; date not seen; may be a vendor or consultant."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "The usage report includes product, SKU, repository and workflow_path fields. workflow_path appears only in the detailed report, which is available in the web interface and not through the REST API /usage endpoint.",
+        "label": "GitHub Docs: Billing reports",
+        "url": "https://docs.github.com/en/billing/reference/billing-reports",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "GitHub already exposes per-repository and per-workflow usage, though not by API (counterevidence, plus a narrow automation gap).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Field availability may differ by plan; not confirmed in the product."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "GitHub says it postponed the announced billing change for self-hosted GitHub Actions to re-evaluate its approach, and opened a discussion to collect feedback.",
+        "label": "GitHub Resources: Pricing changes for GitHub Actions",
+        "url": "https://resources.github.com/actions/2026-pricing-changes-for-github-actions/",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "The most-discussed new fee did not take effect, reducing urgency.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Exact date of the postponement not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Headline reports that GitHub cut hosted runner prices while adding a new usage fee. GitHub’s December 2025 changelog, as summarised in search results, said the vast majority of users, especially individuals and small teams, would see no price increase.",
+        "label": "IT Brief: GitHub cuts Actions runner prices, adds new usage fee",
+        "url": "https://itbrief.news/story/github-cuts-actions-runner-prices-adds-new-usage-fee",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Small teams are not clearly paying more (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Only the headline and a summary of GitHub’s changelog were seen; the changelog itself (github.blog) could not be fetched."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Socket’s write-up says per-minute billing punished slower hardware and experimentation, especially for volunteers, hobbyists and small teams.",
+        "label": "Socket: GitHub Actions pricing whiplash",
+        "url": "https://socket.dev/blog/github-actions-pricing-whiplash",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Developers paid attention to the pricing changes.",
+        "level": "attention",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Commentary from a developer-tools company, not a buyer; date not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Per the summary, Copilot code review consumes Actions minutes on private repositories from June 1, 2026, with an example of a Team plan losing about 40% of its $18 allowance to reviews; the included allowance became a shared dollar pool on October 28, 2026.",
+        "label": "dev.to (kalemi): GitHub Actions pricing changes in 2026",
+        "url": "https://dev.to/kalemi/github-actions-pricing-changes-in-2026-4g0j",
+        "sourceType": "community",
+        "publishedAt": "2026",
+        "supports": "New ways for the allowance to drain create cost surprises.",
+        "level": "attention",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Secondary blog; claims not confirmed on GitHub pages; the author also publishes runner-vendor explainers."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "An open-source CLI that ranks GitHub Actions cost per workflow from the billing usage CSV and points to likely causes; non-Actions products are lumped into one total.",
+        "label": "docs.rs: ci-bill 0.1.0",
+        "url": "https://docs.rs/crate/ci-bill/0.1.0",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A free tool already answers “which workflow costs the most” (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Maintenance status and adoption not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A runner vendor says GitHub aggregates Actions into one monthly bill and that usage CSVs need manual dollar calculation, and markets its own per-workflow analytics with cheaper runners.",
+        "label": "Blacksmith: How to get per-workflow cost breakdowns in GitHub Actions",
+        "url": "https://info.blacksmith.sh/task/blog/how-to-get-per-workflow-cost-breakdowns-github-actions",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Runner vendors bundle cost analytics with lower prices (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor marketing; date not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "One comparison puts 100,000 Linux minutes a month at about $600 on GitHub runners, $400 on Blacksmith, $608 on Depot and $104 on RunsOn.",
+        "label": "DevToolReviews: Actions runner costs 2026, Blacksmith vs Depot vs RunsOn",
+        "url": "https://www.devtoolreviews.com/reviews/github-actions-runner-costs-blacksmith-vs-depot-vs-runson-2026",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Teams with meaningful spend can cut it by switching runners, a stronger fix than measurement.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Affiliate-style comparison; figures differ across sources and were not checked on vendor pages."
+      }
+    ],
+    "sources": [
+      [
+        "GitHub Community #26150: Billing in organization only shows total, not which repo",
+        "https://github.com/orgs/community/discussions/26150"
+      ],
+      [
+        "GitHub Community #178723: Manage budgets and track usage with new billing API updates",
+        "https://github.com/orgs/community/discussions/178723"
+      ],
+      [
+        "GitHub Docs: Billing reports",
+        "https://docs.github.com/en/billing/reference/billing-reports"
+      ],
+      [
+        "GitHub Resources: Pricing changes for GitHub Actions",
+        "https://resources.github.com/actions/2026-pricing-changes-for-github-actions/"
+      ],
+      [
+        "IT Brief: GitHub cuts Actions runner prices, adds new usage fee",
+        "https://itbrief.news/story/github-cuts-actions-runner-prices-adds-new-usage-fee"
+      ],
+      [
+        "Socket: GitHub Actions pricing whiplash",
+        "https://socket.dev/blog/github-actions-pricing-whiplash"
+      ],
+      [
+        "dev.to (kalemi): GitHub Actions pricing changes in 2026",
+        "https://dev.to/kalemi/github-actions-pricing-changes-in-2026-4g0j"
+      ],
+      [
+        "docs.rs: ci-bill 0.1.0",
+        "https://docs.rs/crate/ci-bill/0.1.0"
+      ],
+      [
+        "Blacksmith: How to get per-workflow cost breakdowns in GitHub Actions",
+        "https://info.blacksmith.sh/task/blog/how-to-get-per-workflow-cost-breakdowns-github-actions"
+      ],
+      [
+        "DevToolReviews: Actions runner costs 2026, Blacksmith vs Depot vs RunsOn",
+        "https://www.devtoolreviews.com/reviews/github-actions-runner-costs-blacksmith-vs-depot-vs-runson-2026"
+      ]
+    ]
+  },
+  {
+    "id": "wedding-lead-roi",
+    "name": "Booked From",
+    "title": "Lead-source ROI tracker for wedding vendors paying for directory listings",
+    "category": "Marketing",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "A tool that tells a wedding photographer, DJ or florist what each paid lead source (The Knot, WeddingWire, ads, referrals) actually returned in bookings and revenue, so they can decide whether to renew. Vendors do pay hundreds of dollars a month for directory listings and many complain the leads do not pay off. But the CRMs they already use (HoneyBook, Studio Ninja) report lead source, revenue by source and conversion, and the real complaint is the directory’s contract and lead quality, which a tracker cannot change.",
+    "buyer": "Owners of small wedding businesses (photographers, videographers, DJs, florists, planners) who pay for a directory listing. The owner both feels the cost and pays.",
+    "problem": "Directory subscriptions run on 12-month auto-renewing terms. Vendors report paying $164-400 a month and struggling to tell which bookings came from the listing; one photographer found WeddingWire bookings averaged $1,248 less than others. Reviews describe near-zero bookings, alleged fake leads and difficult cancellation.",
+    "solution": "If pursued: tag every inquiry with its source (form field, tracking number or email parsing of directory lead notifications), match it to the booking and contract value in the vendor’s CRM, and show cost per booking and payback per source before each renewal date.",
+    "revenue": "Hypothesis (unvalidated): $10-20 per month. No buyer evidence. A tracker competes with features already in the CRM the vendor pays for.",
+    "gap": "Weak. HoneyBook’s Monthly Sales Report shows lead source distribution, revenue by source, conversion and time to book. Studio Ninja logs lead source from contact forms and reports which sources convert best. Any CRM plus a spreadsheet can compute cost per booking. A HoneyBook user did ask for one report combining lead source, time to book and reasons leads do not convert, so a narrow reporting gap may exist, but it is a feature request to an incumbent rather than a product.",
+    "timing": "No new trigger found. Complaints about directory lead quality span several years, and a 2025 Senate letter to the FTC about alleged fake leads drew attention, but it concerns the directory’s conduct, not vendors’ tracking.",
+    "fit": "Unconfirmed assumptions. A solo builder could build CRM integrations, but wedding vendors are reached through Facebook groups, podcasts and education brands that the builder has no confirmed access to.",
+    "risks": [
+      "The pain is the directory’s price, contract and lead quality; better attribution only confirms what owners already suspect.",
+      "Incumbent CRMs (HoneyBook, Studio Ninja, Dubsado, VSCO Workspace) already track lead source and can add any missing report.",
+      "Small owner-run businesses with seasonal cash flow and low willingness to add another subscription.",
+      "Directory lead notifications and phone leads may be hard to attribute automatically without the directory’s cooperation.",
+      "Evidence quality: every page fetch failed; customer voices are review-site posts and one photographer’s article."
+    ],
+    "pilot": [
+      "Interview 10 wedding vendors who paid for a directory listing in the last year. Ask what they paid, how many bookings they traced to it, how they worked that out, and what they decided at renewal. Stop if most already know the answer from their CRM or simply cancelled.",
+      "If several could not tell, offer a one-off attribution audit of last season’s bookings for $49. Success means 5 of 10 buy and at least 2 ask for ongoing tracking. Stop otherwise."
+    ],
+    "assumptions": [
+      "That vendors cannot already see bookings by source in their CRM is contradicted by HoneyBook and Studio Ninja documentation; it may hold only for vendors without a CRM.",
+      "Directory prices ($164-400 a month) come from individual vendor reports and a competitor’s article, not from The Knot.",
+      "The price range is a hypothesis with no buyer evidence."
+    ],
+    "level": "existing-spend",
+    "verdict": "Pass",
+    "verdictRationale": "Wedding vendors clearly spend real money on directory listings and many say the leads do not pay off, so there is a budget and a pain. But what they would pay to fix is the lead quality and the contract, which software cannot change, and the CRMs most of them already pay for report lead source, revenue by source and conversion. A tracker would compete with free features in tools they already use. Confidence is limited because every page fetch failed and no vendor was asked how they decide whether to renew. This would move to Watch if interviews showed many vendors renewing or cancelling blind because their CRM cannot attribute directory leads.",
+    "nextStep": "Shelve. If revisiting, ask 5 photographers in a wedding-business Facebook group how they decided whether to renew their last directory contract and whether their CRM’s lead-source report was enough.",
+    "evidence": "Researched report",
+    "status": "Vendors pay for listings and dislike the results, but CRMs already report lead source",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist, including fstoppers.com), so every entry relies on search-result summaries and is unverified until re-fetched. Trustpilot and BBB reviews are self-selected and unverified. planning.wedding sells a competing listing, so its figures are logged as vendor context. No Reddit threads surfaced.",
+    "addedAt": "2026-12-14",
+    "reviewedAt": "2026-12-14",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A photographer paying $164 a month for a featured WeddingWire listing says leads are extremely difficult to quantify and that WeddingWire bookings average $1,248 less than other bookings.",
+        "label": "Fstoppers: Is paying to advertise on WeddingWire a waste of money?",
+        "url": "https://fstoppers.com/business/paying-advertise-wedding-photographer-weddingwire-waste-money-166611",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Customer voice: vendors pay for listings and struggle to measure return.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One photographer’s experience; date not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "WeddingWire has about 2,850 Trustpilot reviews. One vendor reports paying $221 a month for less than one wedding booking over four months; others say the plan produced no usable leads or that cancellation requests were ignored.",
+        "label": "Trustpilot: WeddingWire reviews (page 7)",
+        "url": "https://www.trustpilot.com/review/weddingwire.com?page=7",
+        "sourceType": "review",
+        "publishedAt": null,
+        "supports": "Repeated complaints from paying vendors about return on listing spend.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Self-selected, unverified reviews; reviews mix vendors and couples and several countries."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A reviewer says that at the end of the year you are locked into, the contract auto-renews with a new contract and a new price without warning.",
+        "label": "BBB: The Knot Worldwide customer reviews",
+        "url": "https://prod.bbb.org/us/md/chevy-chase/profile/wedding-consultant/the-knot-worldwide-inc-0241-235980765/customer-reviews?page=2",
+        "sourceType": "review",
+        "publishedAt": null,
+        "supports": "Renewal decisions are a recurring pain point for vendors.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Single unverified review; date not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Subscription vendor services have an initial twelve-month term and automatically renew for successive twelve-month terms unless the order form says otherwise.",
+        "label": "The Knot Worldwide: U.S. Terms of Purchase",
+        "url": "https://www.theknotww.com/terms-of-purchase",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Annual auto-renewal creates a recurring keep-or-cancel decision.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Order forms may differ."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "The letter describes a small business owner’s complaint, with screenshots, about allegedly fake leads as part of an alleged bait-and-switch, and cites a March 2025 New Yorker article on a “fake brides” problem.",
+        "label": "Senator Grassley: letter to the FTC about The Knot",
+        "url": "https://www.grassley.senate.gov/download/grassley-to-ftc_-the-knot-iii_redacted?download=1",
+        "sourceType": "government",
+        "publishedAt": "2025",
+        "supports": "Lead quality concerns are serious enough to reach a senator, but they concern the directory’s conduct, which a tracker cannot fix.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Allegations, not findings; exact date of the letter not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "The Monthly Sales Report has tabs for lead source distribution, revenue by source, conversion percentage and time to book; vendors can add up to 23 custom lead sources.",
+        "label": "HoneyBook Help: About reports",
+        "url": "https://help.honeybook.com/en/articles/2209117-about-reports",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A popular wedding-vendor CRM already reports return by lead source (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Plan availability not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A user says reports cannot be filtered by lead source, time to book and reasons leads do not convert all in one report.",
+        "label": "HoneyBook Community: More data on leads",
+        "url": "https://community.honeybook.com/honeybook-product-talk-7/more-data-on-leads-6489",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "A narrow reporting gap exists inside an incumbent.",
+        "level": "attention",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One feature request; date and replies not seen; the poster may not be a wedding vendor."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Describes Studio Ninja as tracking lead source and referral attribution, logging the lead source when a contact form creates a job, and reporting which sources convert best; Dubsado is described as more general-purpose.",
+        "label": "Agiled: Studio Ninja vs Dubsado comparison",
+        "url": "https://agiled.app/compare/studioninja-vs-dubsado",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Photographer-focused CRMs already cover lead-source attribution (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Comparison written by another software vendor."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "The Knot’s pro-facing site quotes an expert advising vendors to track cost per lead and conversion rate by channel, then follow the math.",
+        "label": "WeddingPro: Marketing worth paying for",
+        "url": "https://pros.weddingpro.com/blog/marketing-worth-paying-for/",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Even the directory tells vendors to measure return per channel, a method any CRM supports.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Published by the directory’s owner; date not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Says pricing is not public and that at a reported mid-range of $400 a month a listing commits a vendor to about $4,800 a year; a photographer averaging $3,000 a wedding needs two extra bookings a year to break even.",
+        "label": "planning.wedding: Is The Knot worth it for vendors?",
+        "url": "https://planning.wedding/is-the-knot-worth-it-for-vendors",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Rough size of the spend at stake for each vendor.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Written by a competitor selling a $19-a-month listing; figures are not from The Knot."
+      }
+    ],
+    "sources": [
+      [
+        "Fstoppers: Is paying to advertise on WeddingWire a waste of money?",
+        "https://fstoppers.com/business/paying-advertise-wedding-photographer-weddingwire-waste-money-166611"
+      ],
+      [
+        "Trustpilot: WeddingWire reviews (page 7)",
+        "https://www.trustpilot.com/review/weddingwire.com?page=7"
+      ],
+      [
+        "BBB: The Knot Worldwide customer reviews",
+        "https://prod.bbb.org/us/md/chevy-chase/profile/wedding-consultant/the-knot-worldwide-inc-0241-235980765/customer-reviews?page=2"
+      ],
+      [
+        "The Knot Worldwide: U.S. Terms of Purchase",
+        "https://www.theknotww.com/terms-of-purchase"
+      ],
+      [
+        "Senator Grassley: letter to the FTC about The Knot",
+        "https://www.grassley.senate.gov/download/grassley-to-ftc_-the-knot-iii_redacted?download=1"
+      ],
+      [
+        "HoneyBook Help: About reports",
+        "https://help.honeybook.com/en/articles/2209117-about-reports"
+      ],
+      [
+        "HoneyBook Community: More data on leads",
+        "https://community.honeybook.com/honeybook-product-talk-7/more-data-on-leads-6489"
+      ],
+      [
+        "Agiled: Studio Ninja vs Dubsado comparison",
+        "https://agiled.app/compare/studioninja-vs-dubsado"
+      ],
+      [
+        "WeddingPro: Marketing worth paying for",
+        "https://pros.weddingpro.com/blog/marketing-worth-paying-for/"
+      ],
+      [
+        "planning.wedding: Is The Knot worth it for vendors?",
+        "https://planning.wedding/is-the-knot-worth-it-for-vendors"
+      ]
+    ]
+  },
+  {
+    "id": "hubspot-free-dedupe",
+    "name": "Clean Slate CRM",
+    "title": "Bulk duplicate cleanup for small businesses on HubSpot’s free and Starter plans",
+    "category": "Data & Integrations",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "A cheap bulk merge tool for small businesses on HubSpot’s free or Starter tiers, where duplicates pile up from imports and forms but bulk duplicate management needs Data Hub Professional. The pain and the upgrade gap are real, but the HubSpot marketplace already has several dedupe apps, including free tiers up to 5,000-10,000 records, so the gap is filled.",
+    "buyer": "Owners, marketers or operations staff at small businesses using HubSpot’s free or Starter CRM with a few thousand to tens of thousands of contacts. The user usually approves small app spend themselves.",
+    "problem": "HubSpot surfaces likely duplicates but bulk management and custom duplicate rules require Data Hub Professional or Enterprise. Free-tier users say merging a 10,000+ contact directory by hand is impossible, and anyone cleaning heavily can hit HubSpot’s 250-merge limit per record.",
+    "solution": "If pursued: a HubSpot marketplace app that finds duplicates with fuzzy rules, lets the user choose which values win, and merges in bulk on any HubSpot tier, priced below Data Hub Professional.",
+    "revenue": "Hypothesis (unvalidated): $15-40 per month. Existing offers anchor the range: Koalify is $0 under 10,000 records (Pro reported at $25 a month billed yearly), Dedupely lists $40-140 a month, Insycle prices per 1,000 records.",
+    "gap": "None found. Dedupely says it works on any HubSpot plan from Free to Enterprise and shows a 4.9 rating from 217 marketplace reviews. Koalify is free below 10,000 records. Dedupe Desk is free up to 5,000 contacts and companies. Insycle has a larger review base. HubSpot itself offers bulk duplicate management in Data Hub Professional. A new entrant would compete on price in a market that already has free tiers.",
+    "timing": "No new trigger. HubSpot’s move from Operations Hub to Data Hub and the credit system did not change who gets bulk duplicate management.",
+    "fit": "Unconfirmed assumptions. A solo builder can ship a HubSpot app and list it on the marketplace, which provides distribution. The builder has no confirmed edge against established dedupe vendors.",
+    "risks": [
+      "Crowded marketplace with free tiers (Koalify, Dedupe Desk) and established paid apps (Dedupely, Insycle).",
+      "Platform risk: HubSpot can move bulk duplicate management down to Starter.",
+      "Merging is destructive; a mistake in a customer’s CRM creates support load and liability.",
+      "Free-tier HubSpot users chose a free CRM and have shown low willingness to pay."
+    ],
+    "pilot": [
+      "Before building, install Koalify and Dedupe Desk on a test portal with seeded duplicates and list what they cannot do. Stop if they handle typical small-business cases.",
+      "Only if a specific gap appears, ask 10 HubSpot free-tier users in the HubSpot Community whether that gap blocked them and what they paid to fix it. Stop if fewer than 3 describe paying or losing time to it."
+    ],
+    "assumptions": [
+      "Marketplace prices come from HubSpot listings and G2 as seen in search summaries; HubSpot notes partner prices may be out of date.",
+      "Rating counts are a rough sign of usage, not proof of paying customers.",
+      "Whether HubSpot’s free tier now includes any bulk merge was not confirmed."
+    ],
+    "level": "existing-spend",
+    "verdict": "Pass",
+    "verdictRationale": "HubSpot free and Starter users clearly struggle with duplicates, and paid dedupe apps with many marketplace reviews show that people spend on the problem. But the specific gap, bulk merge below Data Hub Professional, is already served by several marketplace apps, two of them free for small databases. There is no evidence of a segment those apps fail. This would move to Watch only if testing showed a common duplicate case (for example, companies with different domains or deals and tickets) that the existing apps cannot merge.",
+    "nextStep": "Shelve. Do not revisit unless HubSpot changes its duplicate tooling or a free-tier dedupe app shuts down.",
+    "evidence": "Researched report",
+    "status": "Real pain, already served by free and cheap marketplace apps",
+    "sourceNote": "All page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so every entry relies on search-result summaries and is unverified until re-fetched. HubSpot Community replies that recommend third-party tools often come from vendors, so only the original posters’ problems are logged as customer voice. HubSpot’s pricing pages showed inconsistent Starter prices across versions; only the Professional price is used.",
+    "addedAt": "2026-12-14",
+    "reviewedAt": "2026-12-14",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A free-CRM user found the duplicate manager locked; an answer said free users can only identify and merge contacts manually, and the user replied that manually merging contacts in a 10k+ directory is highly impossible. A 2024 reply said bulk merging needs Operations Hub.",
+        "label": "HubSpot Community: Bulk merging duplicate contacts",
+        "url": "https://community.hubspot.com/t/bulk-merging-duplicate-contacts/113646",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Customer voice: free-tier users cannot clean duplicates at scale.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Single thread; exact dates not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "An idea post (status Idea Submitted) from a user who hit HubSpot’s all-time limit of 250 merges on companies or contacts while cleaning up more than 300 duplicates.",
+        "label": "HubSpot Community: Remove 250 merge limit",
+        "url": "https://community.hubspot.com/t/remove-250-merge-limit/119014",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Heavy cleanup runs into platform limits.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. One user; date not seen; the limit applies per record, not per account."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "An ideas-forum request for a more efficient way to find and merge duplicate contacts.",
+        "label": "HubSpot Community idea: More efficient way to find and merge duplicate contacts",
+        "url": "https://community.hubspot.com/t5/HubSpot-Ideas/More-efficient-way-to-find-and-merge-duplicate-contacts/idc-p/187849",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Users ask HubSpot for better duplicate tools.",
+        "level": "attention",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Only the title was seen; votes and date not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "HubSpot compares records daily to surface likely duplicates. Custom duplicate rules and bulk management require Data Hub Professional or Enterprise, which display up to 30,000 and 100,000 duplicate pairs respectively.",
+        "label": "HubSpot Knowledge Base: Manage duplicate records",
+        "url": "https://knowledge.hubspot.com/records/manage-duplicate-records",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Confirms the tier gap that third-party apps fill.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Cached versions differ (one says 10,000 pairs); what free and Starter users get was not stated in the summary."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Data Hub Professional is listed starting at $720 a month ($800 billed monthly) with one core seat; duplicate management and bulk duplicate management appear in the higher-tier feature lists.",
+        "label": "HubSpot: Data Hub pricing",
+        "url": "https://www.hubspot.com/pricing/data",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Upgrading for bulk dedupe is expensive for small businesses, which is why cheaper apps exist.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Starter prices differed across page versions; tier mapping of duplicate features was not clear in the summary."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "The listing shows a 4.9 rating from 217 ratings, requires a Dedupely subscription, and says it finds and merges duplicates on any HubSpot plan from Free to Enterprise, with unlimited matching and merging.",
+        "label": "HubSpot Marketplace: Dedupely",
+        "url": "https://ecosystem.hubspot.com/marketplace/listing/dedupely",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A paid app built for this exact problem has many reviewers, suggesting existing spend.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor claims; ratings show usage, not how many pay or on which HubSpot tier."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Plans listed at $40 (Starter), $80 (Basic) and $140 (Pro) per month, as provided by Dedupely.",
+        "label": "G2: Dedupely pricing",
+        "url": "https://www.g2.com/products/dedupely/pricing",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Price anchor for paid dedupe.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Vendor-supplied pricing; tier structure differs from the HubSpot listing."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A $0 plan for portals under 10,000 records with unlimited merges, duplicate detection and users; pricing based on record count of selected objects. A third-party listing reports a Pro plan at $25 a month billed yearly.",
+        "label": "HubSpot Marketplace: Koalify",
+        "url": "https://ecosystem.hubspot.com/marketplace/listing/koalify-io",
+        "sourceType": "vendor",
+        "publishedAt": "2026-02-23",
+        "supports": "Small HubSpot databases can already be deduplicated for free (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Eligibility wording differs between sources; Pro price is from a third party."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "A free plan scans up to 5,000 contacts and companies.",
+        "label": "HubSpot Marketplace: Dedupe Desk",
+        "url": "https://ecosystem.hubspot.com/marketplace/listing/dedupe-desk",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Another free option for small portals (counterevidence).",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. Paid tiers and adoption not seen."
+      },
+      {
+        "observedAt": "2026-12-14",
+        "observation": "Insycle has 187 G2 reviews averaging 4.7; reviewers credit it with saving hours merging HubSpot duplicates, while others call it expensive for larger HubSpot accounts.",
+        "label": "G2: Insycle reviews",
+        "url": "https://www.g2.com/products/insycle/reviews",
+        "sourceType": "review",
+        "publishedAt": null,
+        "supports": "Buyers already pay for HubSpot dedupe, and some find incumbents pricey.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (WebFetch could not resolve hosts outside the session allowlist), so wording is unverified. G2 reviews are self-selected; review count and rating vary by snapshot."
+      }
+    ],
+    "sources": [
+      [
+        "HubSpot Community: Bulk merging duplicate contacts",
+        "https://community.hubspot.com/t/bulk-merging-duplicate-contacts/113646"
+      ],
+      [
+        "HubSpot Community: Remove 250 merge limit",
+        "https://community.hubspot.com/t/remove-250-merge-limit/119014"
+      ],
+      [
+        "HubSpot Community idea: More efficient way to find and merge duplicate contacts",
+        "https://community.hubspot.com/t5/HubSpot-Ideas/More-efficient-way-to-find-and-merge-duplicate-contacts/idc-p/187849"
+      ],
+      [
+        "HubSpot Knowledge Base: Manage duplicate records",
+        "https://knowledge.hubspot.com/records/manage-duplicate-records"
+      ],
+      [
+        "HubSpot: Data Hub pricing",
+        "https://www.hubspot.com/pricing/data"
+      ],
+      [
+        "HubSpot Marketplace: Dedupely",
+        "https://ecosystem.hubspot.com/marketplace/listing/dedupely"
+      ],
+      [
+        "G2: Dedupely pricing",
+        "https://www.g2.com/products/dedupely/pricing"
+      ],
+      [
+        "HubSpot Marketplace: Koalify",
+        "https://ecosystem.hubspot.com/marketplace/listing/koalify-io"
+      ],
+      [
+        "HubSpot Marketplace: Dedupe Desk",
+        "https://ecosystem.hubspot.com/marketplace/listing/dedupe-desk"
+      ],
+      [
+        "G2: Insycle reviews",
+        "https://www.g2.com/products/insycle/reviews"
       ]
     ]
   }
