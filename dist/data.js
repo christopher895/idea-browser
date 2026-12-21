@@ -1063,7 +1063,7 @@ window.IDEAS = [
     "solution": "Manual-first: for one or two small PM firms, send vendors a no-login link per work order that requires before/after photos, an equipment label photo, a short completion checklist, and open-issue notes, then produce a one-page handoff record the PM can forward to the owner. Only build further if the record measurably reduces coordinator follow-up or owner disputes.",
     "revenue": "Hypothesis (unvalidated): $0.50-$1.00 per door per month with a ~$100/month minimum, positioned as an add-on rather than a replacement. Anchors: Property Meld lists $2.00/unit/month with a $200 monthly minimum; RentCheck sells per-door inspection plans with +$0.20/door add-ons including asset capture; CompanyCam starts at $63/month for one user. These are offers, not proof of buyers for this product.",
     "gap": "Incumbents already cover most of the workflow: AppFolio's vendor portal lets vendors add notes with up to 10 photos and mark work done; Property Meld lets vendors upload before/after photos; RentCheck offers time-stamped photos and appliance-label capture; CompanyCam sells photo documentation and shareable reports to contractors. The possible gap is narrow: firms whose PMS does not enforce photo or equipment capture at completion, and owner-facing proof of repairs for firms that want to reduce billing disputes. No source confirmed that this gap is unmet or that firms would pay separately for it.",
-    "timing": "Timing evidence is weak. Job listings from 2026 show continued hiring of (including offshore, part-time) maintenance coordinators for documentation work, but nothing found indicates a new trigger such as regulation or a platform shift that makes a standalone evidence tool newly necessary.",
+    "timing": "Still weak. 2026 job listings show continued hiring of maintenance coordinators for documentation work, and 2026 BiggerPockets threads show owners still asking for repair proof, but no new trigger such as regulation or a platform shift makes a standalone evidence tool newly necessary.",
     "fit": "Unconfirmed assumptions: the builder can ship a mobile-friendly no-login capture link quickly; the builder has no confirmed access to property managers or vendors; no domain experience in property maintenance is confirmed; distribution would likely require PMS integrations (AppFolio, Buildium, Rentvine) that a solo developer may not be able to obtain.",
     "risks": [
       "Feature, not product: AppFolio, Property Meld, and RentCheck already support vendor photo upload, completion status, and appliance/asset capture inside tools managers already pay for.",
@@ -1086,10 +1086,10 @@ window.IDEAS = [
     ],
     "level": "costly-workaround",
     "verdict": "Watch",
-    "verdictRationale": "Independent sources show repeated pain (owners denied photos and work orders; managers inheriting buildings with almost no records) and a costly workaround (coordinators hired to attach photos, chase vendors, and close only documented work orders). However, the core capability is already offered by tools the buyer likely pays for (AppFolio vendor portal, Property Meld, RentCheck asset capture, CompanyCam), and no source showed managers seeking or paying for a separate evidence layer. The concept is likely a feature of existing platforms. This would move to Interview if conversations show that managers on a common PMS repeatedly lose equipment history or face owner disputes that their current vendor portal does not fix, and to Pass if interviews show the PMS photo features are adequate.",
-    "nextStep": "Ask three small PM owners or coordinators to walk through their last disputed or repeat-visit work order and show what their current PMS captured; note whether the missing item was a tool gap or an enforcement gap.",
+    "verdictRationale": "Unchanged at Watch after the December 2026 refresh. Independent sources show repeated pain (owners denied photos, managers inheriting buildings with almost no records, 2026 threads where owners got photos for only some repairs) and a costly workaround (coordinators hired to chase vendors and close only documented work orders). The core capability is still offered by tools the buyer likely pays for (AppFolio vendor portal, Property Meld, RentCheck asset capture, CompanyCam), and some managers simply require photos by policy. New 2026 threads point to the owner side: absentee owners asking how to verify a manager’s repairs. That is a different buyer to test. This would move to Interview if managers on a common PMS repeatedly lose equipment history or face owner disputes their vendor portal does not fix, or if absentee owners show they pay for independent repair checks; it would move to Pass if interviews show PMS photo features are adequate.",
+    "nextStep": "Ask three small PM owners or coordinators to walk through their last disputed or repeat-visit work order and show what their current PMS captured, and ask three out-of-state owners how they verified their last large repair and whether they paid anyone to check it.",
     "evidence": "Researched report",
-    "status": "Pain observed; incumbents already cover the workflow; no spend for this offer",
+    "status": "Pain still observed in 2026; incumbents cover the workflow; no spend for this offer",
     "evidenceLog": [
       {
         "observation": "A rental owner on BiggerPockets described repeated small repair charges ($100-$230) on statements with only one-line descriptions; industry commenters said a good PM should provide before and after photos and materials/labor breakdowns, and the owner planned to verify repairs by calling tenants.",
@@ -1136,37 +1136,37 @@ window.IDEAS = [
         "limitations": "One anonymous listing; 15 hours/week; pay shown only as '20000' with no currency. Also counterevidence: the workaround is cheap labor, which a tool must beat."
       },
       {
-        "observation": "AppFolio's vendor portal lets vendors add notes with up to 10 photos per note, mark jobs 'Work Done' (moving them to review), create or upload invoices, download work order PDFs, and upload compliance documents; no vendor fee is mentioned.",
+        "observation": "AppFolio’s vendor portal lets vendors add notes with up to 10 photos per note, upload invoices, and mark work complete. No source in the December 2026 recheck said photos can be made mandatory before a work order is closed.",
         "label": "AppFolio help: Vendor Portal",
         "url": "https://www.appfolio.com/help/vendor-portal",
         "sourceType": "vendor",
         "publishedAt": null,
-        "observedAt": "2026-10-08",
+        "observedAt": "2026-12-21",
         "supports": "Counterevidence: the dominant PMS already provides vendor photo and completion capture",
         "level": "context",
-        "limitations": "Does not show whether photos can be required at completion or whether equipment identifiers are captured; does not show how consistently vendors use it."
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Absence of a mandatory-photo setting in search results is not proof it does not exist."
       },
       {
-        "observation": "Property Meld lists its Ops plan at $2.00 per unit per month with a $200 monthly minimum, aimed at management companies with 100+ doors, plus an after-hours add-on at $1.50 per unit, and a no-download responsive vendor interface.",
+        "observation": "Property Meld lists a Core plan reported at $1.60 per door per month with a $160 monthly minimum, an Ops plan at $2.00 per unit per month, and custom Enterprise pricing for portfolios up to 50,000 units; billing tracks active units each month.",
         "label": "Property Meld: pricing page",
         "url": "https://propertymeld.com/pricing/",
         "sourceType": "vendor",
         "publishedAt": null,
-        "observedAt": "2026-10-08",
+        "observedAt": "2026-12-21",
         "supports": "Price anchor for maintenance coordination software and evidence of a well-established incumbent",
         "level": "context",
-        "limitations": "A list price is an offer, not proof of customers. Pricing page does not describe photo requirements or asset history."
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Core price comes from third-party aggregators and a Property Meld page; G2 says the vendor provides no pricing and one audit says purchase paths lead to a sales call. A list price is an offer, not proof of customers."
       },
       {
-        "observation": "RentCheck sells per-door inspection plans with time-stamped photo, 360 and video capture, maintenance issue tracking, PMS work order integration, and $0.20/door add-ons including asset capture and a Property Meld integration; its asset capture feature stores appliance label data (via OCR) linked to the unit to track maintenance history.",
+        "observation": "RentCheck prices per door with a door-count calculator and lists Asset Capture, which turns photos of appliance labels into searchable model and serial data tied to the unit, as an upgrade rather than a base feature. Third-party listings put a Professional tier at $1.00-1.25 per unit per month.",
         "label": "RentCheck: pricing page and asset capture feature",
         "url": "https://www.getrentcheck.com/pricing",
         "sourceType": "vendor",
         "publishedAt": null,
-        "observedAt": "2026-10-08",
+        "observedAt": "2026-12-21",
         "supports": "Counterevidence: equipment identification and photo evidence are already sold as small per-door add-ons",
         "level": "context",
-        "limitations": "Base per-door prices were not visible in page text. Asset capture details come from https://getrentcheck.com/videos/how-to-capture-and-track-appliance-labels-with-rentcheck. Focused on inspections, not vendor completion."
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Official per-door amounts were not visible; third-party prices are unconfirmed. Focused on inspections, not vendor completion."
       },
       {
         "observation": "CompanyCam lists Core at $63/month (1 user), Crew at $129/month (3 users), Scale at $199/month, billed annually, with job photo reports, live client updates, and client/subcontractor access.",
@@ -1178,9 +1178,53 @@ window.IDEAS = [
         "supports": "Contractor-side photo documentation with shareable reports already exists and is sold to the vendor, not the PM",
         "level": "context",
         "limitations": "Contractor-oriented; does not mention property managers specifically or equipment tracking. Price is an offer, not evidence of PM demand."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "An owner says three items needed work and the property manager sent photos for only two; the missing one was drywall damaged by a leak. A commenter says the gap could support a complaint or small-claims case if the work was paid for and not done.",
+        "label": "BiggerPockets: Property Manager is not who I thought. Now what?",
+        "url": "https://www.biggerpockets.com/posts/7342750",
+        "sourceType": "community",
+        "publishedAt": "2026",
+        "supports": "Owner-side demand for repair proof continues in 2026.",
+        "level": "repeated-pain",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Single thread; exact date and resolution not seen; legal comments are forum opinion."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "An owner with a Kansas City rental, living in St. Louis, says costly surprises led them to ask whether owners would pay about $100-150 for an independent local tradesperson to inspect any repair over $1,500 within 48 hours. Replies say paid checks make most sense for repeat repairs and suggest free checks such as looking up city permits.",
+        "label": "BiggerPockets: Out-of-state with a PM? How do you check big repairs?",
+        "url": "https://www.biggerpockets.com/posts/7329527",
+        "sourceType": "community",
+        "publishedAt": "2026",
+        "supports": "Absentee owners want independent proof of repairs; the question tests willingness to pay for verification.",
+        "level": "repeated-pain",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. The post reads like an idea-validation question; no one reported paying. Date not seen precisely."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "An attorney asks whether owners could show, months later, when an issue was reported, how they responded and what work was done. Replies stress keeping invoices, photos and messages together with consistent file names; a follow-up post suggests texting the tenant 30 days after a repair and saving the reply.",
+        "label": "BiggerPockets: You handled the repair. Could you show what happened later?",
+        "url": "https://www.biggerpockets.com/posts/7330620",
+        "sourceType": "community",
+        "publishedAt": "2026",
+        "supports": "Repair records matter later in disputes; current practice is folders and habits, not a dedicated tool.",
+        "level": "attention",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Content-style post by a professional; partial text only."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A property management company’s 2026 newsletter to its vendors lists before-and-after photos as required on all work orders.",
+        "label": "Property manager’s Spring 2026 vendor newsletter",
+        "url": "https://irp.cdn-website.com/6a0d6c8f/files/uploaded/Spring+Vendor+Newsletter+-+2026.pdf",
+        "sourceType": "customer",
+        "publishedAt": "2026",
+        "supports": "Some managers enforce photo evidence by policy, suggesting an enforcement rather than a tool gap.",
+        "level": "attention",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Company not identified in the summary; unclear which software it uses or how it enforces the rule."
       }
     ],
-    "sourceNote": "Sources establish that owners and managers experience missing repair evidence and that firms pay coordinators to chase documentation, but also that the major property and inspection platforms already offer vendor photo upload, completion status, and asset capture; no source shows anyone seeking or paying for a standalone evidence layer, and Reddit threads could not be retrieved.",
+    "sourceNote": "Refreshed 2026-12-21: Property Meld, AppFolio and RentCheck entries were rechecked, and four new entries were added, all from search-result summaries because page fetches failed in this run. Entries with an October 2026 observedAt (the 2013 BiggerPockets and Cooperator items, both job listings, CompanyCam) were not rechecked, so CompanyCam prices may be out of date. The sources establish missing repair evidence and paid coordinator labor, but also that major platforms already offer vendor photo upload and asset capture; no source shows anyone paying for a standalone evidence layer.",
     "sources": [
       [
         "BiggerPockets: 'Leaky Sink Charge on Statements' thread",
@@ -1213,10 +1257,26 @@ window.IDEAS = [
       [
         "CompanyCam: pricing page",
         "https://companycam.com/pricing"
+      ],
+      [
+        "BiggerPockets: Property Manager is not who I thought. Now what?",
+        "https://www.biggerpockets.com/posts/7342750"
+      ],
+      [
+        "BiggerPockets: Out-of-state with a PM? How do you check big repairs?",
+        "https://www.biggerpockets.com/posts/7329527"
+      ],
+      [
+        "BiggerPockets: You handled the repair. Could you show what happened later?",
+        "https://www.biggerpockets.com/posts/7330620"
+      ],
+      [
+        "Property manager’s Spring 2026 vendor newsletter",
+        "https://irp.cdn-website.com/6a0d6c8f/files/uploaded/Spring+Vendor+Newsletter+-+2026.pdf"
       ]
     ],
     "addedAt": "2026-10-07",
-    "reviewedAt": "2026-10-08"
+    "reviewedAt": "2026-12-21"
   },
   {
     "id": "returns-intake",
@@ -1258,15 +1318,15 @@ window.IDEAS = [
     "problem": "Each award adds interim reports, final reports, budget tracking and compliance terms that small teams track in spreadsheets, calendars, or ad-hoc Airtable/Asana setups. Practitioners describe deadlines slipping and smaller funders 'slipping through the cracks', and organizations large enough to hire are posting roles whose core duty is a master calendar of post-award deadlines. CEP grantee data puts reporting and monitoring at about 8 hours per grant per year, so the cost per grant is modest; the larger risk is a missed or under-documented report.",
     "solution": "Start manual: read each award letter, build a confirmed obligation register (due dates, required content, budget lines, owner, internal buffer date), and send reminders plus a pre-report evidence checklist. Deliver it as a lightweight shared tool or a structured Airtable/Sheets base. Only productize after several organizations renew.",
     "revenue": "Hypothesis (untested): $30-$80/month or a $300-$800 annual subscription, plus an optional one-time setup service (assumption: $250-$750 per organization for award-letter intake). Anchors: Instrumentl Discover $299/month annual and Pre-Award (with award-letter deadline extraction) $499/month annual; Fluxx Grantseeker core is free with a $24.99/month premium tier (2019 announcement). Those anchors put a hard ceiling on price and a free floor.",
-    "gap": "Alternatives: spreadsheets, Airtable/Asana templates, free Fluxx Grantseeker, Bloomerang's grant module (CRM users), Instrumentl, Grantable, OpenGrants, and hired grants staff or consultants. Foundant retired GrantHub, a long-standing affordable small-shop tracker, on 2026-01-31. The possible gap is an affordable, post-award-only register with human-confirmed requirements for organizations that do not want a prospecting suite. This is unconfirmed: Instrumentl already extracts deadlines and requirements from award letters, and free tools already track deadlines.",
-    "timing": "Moderate. GrantHub's January 2026 sunset displaced small-shop users, and Instrumentl actively ran a migration campaign for them. That window may already have closed. No evidence found that funder reporting burdens are increasing for small private-grant recipients.",
+    "gap": "Alternatives: spreadsheets and free templates (Airtable, Holdings), Grantseeker with a free tier for unlimited grants, Bloomerang’s grant module, Instrumentl (Award Assistant from $499/month annually), Grantable, OpenGrants, and hired grants staff or consultants. Foundant retired GrantHub on 2026-01-31, and in the 2026 refresh, roundups name Grantseeker.io’s free tier as the GrantHub replacement for small shops. The hoped-for gap (an affordable post-award register for organizations that do not want a prospecting suite) now looks covered by free tools.",
+    "timing": "Weak. GrantHub’s January 2026 sunset was the trigger, and by December 2026 free and paid replacements had courted its users for nearly a year. No evidence found that reporting burdens on small private-grant recipients are increasing.",
     "fit": "Unconfirmed assumptions: the builder (solo software developer) has no confirmed nonprofit or grants-management experience, no confirmed access to executive directors, and limited capital. Building a simple register is technically easy. The hard parts are reaching price-sensitive buyers and reading award terms accurately, which needs domain knowledge or a partner.",
     "risks": [
-      "Free and low-cost alternatives already cover deadline tracking: free Fluxx Grantseeker core, Airtable/Asana templates, spreadsheets, and grant modules in donor CRMs like Bloomerang.",
-      "Instrumentl, a well-funded incumbent, already offers award-letter deadline and requirement extraction ($499/month annual tier), targeted GrantHub migrants with a 25% discount, and could bundle post-award features down-market.",
+      "Free and low-cost alternatives already cover deadline tracking: Grantseeker’s free tier (unlimited grants per listings), Airtable and spreadsheet templates, and grant modules in donor CRMs like Bloomerang.",
+      "Instrumentl, a well-funded incumbent, already offers award-letter deadline and requirement extraction and targeted GrantHub migrants.",
       "Small nonprofits are price-sensitive and per-grant reporting time is modest (about 8 hours per grant per year in CEP data), which weakens a willingness-to-pay case.",
-      "Funder requirements vary by award; a register that misreads terms creates liability. The product must preserve source text and not generate outcome claims.",
-      "Most direct pain signals found are indirect (a third-party summary of Reddit posts, job postings at mid-size organizations); no small-nonprofit buyer was observed paying specifically for a post-award register."
+      "Funder requirements vary by award; a register that misreads terms creates liability.",
+      "Most direct pain signals are indirect (a third-party summary of Reddit posts, job postings at mid-size organizations); no small-nonprofit buyer was observed paying specifically for a post-award register."
     ],
     "pilot": [
       "Interview 10 executive directors or development leads at nonprofits with 5-20 active grants (including former GrantHub users). Ask about the last report that was late or rushed, what it cost, and what they use now. Continue only if 5+ describe a recent incident and 3+ are unhappy with their current tool.",
@@ -1276,38 +1336,37 @@ window.IDEAS = [
     "assumptions": [
       "The target segment (5-20 active grants, no grants manager) is large enough and reachable; no count was found.",
       "Price ranges for subscription and setup are hypotheses, not observed willingness to pay.",
-      "Former GrantHub users have not all settled on a replacement.",
-      "Human-confirmed requirements are valued enough over automated extraction to justify a separate tool.",
+      "Grantseeker’s free-tier limits are as described in listings; listings conflict.",
       "The Reddit quotes summarized by a third-party page are accurate and representative; they were not fetched directly."
     ],
     "level": "existing-spend",
-    "verdict": "Watch",
-    "verdictRationale": "Spend on post-award compliance exists, but mostly as staff time at mid-size organizations (job posts that center on a master calendar of post-award deadlines), plus paid suites priced well above small budgets. Direct small-nonprofit pain is visible only second-hand. The landscape is crowded at both ends: free tools (Fluxx Grantseeker, templates) cover basic tracking, and Instrumentl already extracts deadlines from award letters and courted GrantHub migrants. With unconfirmed founder access to nonprofit buyers, this does not yet justify interviews ahead of stronger ideas. It would move to Interview if first-hand conversations or forum threads showed small nonprofits leaving free tools or paying consultants specifically for post-award tracking. It would move to Pass if former GrantHub users report being well served by free or existing tools.",
-    "nextStep": "Spend one hour reading the r/nonprofit and r/grantwriting threads listed on the webmatrices summary page directly in a browser. Count how many posters run multiple active grants with no system, and what they say they would pay for, before deciding whether to run interviews.",
+    "verdict": "Pass",
+    "verdictRationale": "Changed from Watch to Pass in the December 2026 refresh. Spend on post-award compliance exists, mostly as staff time at mid-size organizations and as paid suites priced well above small budgets. The October report said this would move to Pass if former GrantHub users were well served by free or existing tools; 2026 roundups now name Grantseeker.io’s free tier (unlimited grants) as the GrantHub replacement, free templates cover the register, and Instrumentl courted the same users. Direct small-nonprofit pain is still visible only second-hand. This would reopen only if first-hand sources showed small nonprofits leaving free tools or paying consultants specifically for post-award tracking.",
+    "nextStep": "Shelve. Revisit only if Grantseeker drops its free tier or nonprofit forums show small shops paying for post-award tracking.",
     "evidence": "Researched report",
-    "status": "Adjacent spend exists; crowded, free alternatives; offer untested",
+    "status": "Adjacent spend exists; free tools now court the displaced GrantHub users",
     "evidenceLog": [
       {
-        "observation": "Instrumentl lists Discover at $299/month (annual) with deadline tracking and tasks, Pre-Award at $499/month adding Award Assistant to 'Extract deadlines and requirements from award letters', and Full Lifecycle at $999/month with spenddown and budget-vs-actuals.",
+        "observation": "Instrumentl lists Discover at $299/month billed annually ($349 monthly, up to 3 users), Pre-Award at $499/month annually ($579 monthly) including Award Assistant, which extracts deadlines and requirements from award letters, and Full Lifecycle at $999/month annually ($1,159 monthly).",
         "label": "Instrumentl: pricing page",
         "url": "https://www.instrumentl.com/pricing",
         "sourceType": "vendor",
         "publishedAt": null,
-        "observedAt": "2026-10-08",
+        "observedAt": "2026-12-21",
         "supports": "Price anchors, and the counterevidence that an incumbent already automates award-letter obligation extraction.",
         "level": "context",
-        "limitations": "List prices are offers, not proof of small-nonprofit customers. The page does not show how many buyers use post-award features."
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Figures come from the pricing page summary and third-party trackers checked between June and November 2026; older pages still show retired $179 and $299 plan names."
       },
       {
-        "observation": "Instrumentl's GrantHub migration page targets users of Foundant's retiring GrantHub, claims '103' (elsewhere '93+') GrantHub users have moved, and offered 25% off for subscribing before December 31, 2025.",
+        "observation": "Instrumentl’s GrantHub migration page is still headed “103 GrantHub users have already moved—will you be ready before January 31, 2026?” and elsewhere claims 93+ switchers; it offered 25% off for subscribing before December 31, 2025.",
         "label": "Instrumentl: GrantHub migration page",
         "url": "https://www.instrumentl.com/granthub-migration",
         "sourceType": "vendor",
         "publishedAt": "2025",
-        "observedAt": "2026-10-08",
+        "observedAt": "2026-12-21",
         "supports": "Timing: GrantHub's sunset displaced small-shop users, and an incumbent actively competed for them.",
         "level": "context",
-        "limitations": "Self-reported, internally inconsistent migration counts. It does not show how many GrantHub users exist or where the rest went."
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor claim; the switcher count is unaudited and the page has not been updated since the sunset."
       },
       {
         "observation": "A grant software guide says Foundant's GrantHub, 'one of the most-recommended affordable options for small-shop grant tracking', has been discontinued. It notes many small nonprofits 'run happily for years on a discovery subscription plus a disciplined tracking spreadsheet' and that manual tracking breaks as volume grows.",
@@ -1396,9 +1455,53 @@ window.IDEAS = [
         "supports": "Sizing the cost of the workflow: the per-grant time burden is real but modest.",
         "level": "costly-workaround",
         "limitations": "Self-estimates from 2021 that include writing and evaluation, not only tracking. Not specific to small nonprofits, and it does not measure missed deadlines."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Foundant says it chose to sunset GrantHub and GrantHub Pro on January 31, 2026 and no longer serves those users with the software.",
+        "label": "Foundant: GrantHub sunset notice",
+        "url": "https://www.foundant.com/?p=64",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Confirms the displacement of small-shop GrantHub users.",
+        "level": "context",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. URL is a short WordPress link; exact page title not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A 2026 roundup lists Grantseeker.io for GrantHub migrants and small organizations, with a free tier, alongside Grantable and Instrumentl. Another roundup in the same results says Grantseeker.io was positioned explicitly as the GrantHub replacement with a free tier for unlimited users and unlimited grants.",
+        "label": "Grantsights: best grant management software for nonprofits 2026",
+        "url": "https://grantsights.com/blog/best-grant-management-software-2026",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Counterevidence: a free tool is already aimed at the displaced GrantHub segment.",
+        "level": "context",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Affiliate-style content; it lists Instrumentl at roughly $179/month, an outdated price. The second roundup’s URL could not be identified from the summary."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "GetApp listings describe a free Basic plan with unlimited grants and tasks and a Premium plan at $14.99/month that adds email deadline notifications and calendar integration. Another GetApp listing says Fluxx Grantseeker starts at $6,000 a year, scaled by grant volume.",
+        "label": "GetApp: Grantseeker listing",
+        "url": "https://www.getapp.com/nonprofit-software/a/grantseeker/",
+        "sourceType": "review",
+        "publishedAt": null,
+        "supports": "Free and cheap deadline tracking still exists, though terms are unclear.",
+        "level": "context",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. GetApp pages conflict with each other and with Capterra (which shows deadline emails on the $0 plan); it is unclear which listing is current or whether Grantseeker.io and Fluxx Grantseeker are the same product."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A free downloadable tracker covers per-grant budget versus actual, reporting deadlines, a deliverables checklist and a compliance log.",
+        "label": "Holdings: free grant management tracker template",
+        "url": "https://getholdings.com/downloads/nonprofit-grant-management-guide/grant-management-tracker.pdf",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Counterevidence: free templates cover the post-award register itself.",
+        "level": "context",
+        "limitations": "Rechecked 2026-12-21 only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor lead magnet; usage unknown."
       }
     ],
-    "sourceNote": "The sources establish that paid tools and staff roles exist for post-award tracking and that practitioners report losing track of deadlines. They do not establish that small nonprofits will pay for a separate post-award register over free tools or incumbents, and the most direct community evidence is second-hand.",
+    "sourceNote": "Refreshed 2026-12-21: Instrumentl pricing and the GrantHub migration page were rechecked, and four new entries were added, all from search-result summaries because page fetches failed in this run. Entries with an October 2026 observedAt (Fluxx, Bloomerang, Beancount, Webmatrices, Airtable, both job posts, CEP) were not rechecked. The sources show that paid tools and staff roles exist for post-award tracking and that practitioners lose track of deadlines. They do not show small nonprofits paying for a separate post-award register over free tools, and the most direct community evidence is second-hand.",
     "sources": [
       [
         "Instrumentl: pricing page",
@@ -1439,10 +1542,26 @@ window.IDEAS = [
       [
         "Center for Effective Philanthropy: blog on reporting requirements",
         "https://cep.org/blog/why-do-we-bother-the-tragedy-of-foundation-reporting-requirements/"
+      ],
+      [
+        "Foundant: GrantHub sunset notice",
+        "https://www.foundant.com/?p=64"
+      ],
+      [
+        "Grantsights: best grant management software for nonprofits 2026",
+        "https://grantsights.com/blog/best-grant-management-software-2026"
+      ],
+      [
+        "GetApp: Grantseeker listing",
+        "https://www.getapp.com/nonprofit-software/a/grantseeker/"
+      ],
+      [
+        "Holdings: free grant management tracker template",
+        "https://getholdings.com/downloads/nonprofit-grant-management-guide/grant-management-tracker.pdf"
       ]
     ],
     "addedAt": "2026-10-07",
-    "reviewedAt": "2026-10-08"
+    "reviewedAt": "2026-12-21"
   },
   {
     "id": "lesson-loop",
@@ -7087,6 +7206,575 @@ window.IDEAS = [
       [
         "G2: Insycle reviews",
         "https://www.g2.com/products/insycle/reviews"
+      ]
+    ]
+  },
+  {
+    "id": "tpt-direct-store",
+    "name": "Off-TPT Shelf",
+    "title": "A direct-sales storefront for Teachers Pay Teachers sellers who decline TPT’s new exclusivity",
+    "category": "Education",
+    "model": "B2C",
+    "type": "SaaS",
+    "summary": "A storefront and catalog-move tool for teacher-authors leaving TPT’s Premium tier, which retires on December 31, 2026. Sellers then choose between Exclusive (77.5% payout, sell only on TPT) and Basic (55% payout, sell anywhere). The anger is real and well timed. But Payhip, Sellfy, Getly and others already target these sellers with free or cheap plans, and what sellers lose by leaving TPT is its buyer traffic, which no storefront replaces.",
+    "buyer": "Teacher-authors who sold on TPT’s Premium tier, already sell or want to sell on their own website, email list or other marketplaces, and so will not sign TPT’s exclusivity terms. The seller is a sole proprietor who feels the pain and pays.",
+    "problem": "TPT closed Premium to new sellers on October 1, 2026 and replaced it with an Exclusive membership ($59.95 a year, 77.5% payout) that requires selling digital teaching resources only on TPT. Premium sellers who do not opt in by December 31, 2026 become Basic sellers (55% payout plus $0.30 per resource). Sellers with their own sites and email lists face a choice between giving up those channels and taking a large cut in TPT payout. Two petitions object to the change.",
+    "solution": "If pursued: a storefront made for classroom resources that imports a seller’s TPT catalog (titles, previews, grade and subject tags), delivers files, handles school purchase orders and multi-license sales, and gathers buyer emails, priced below what the TPT payout gap costs a mid-size seller.",
+    "revenue": "Hypothesis (unvalidated): $10-25 a month or 2-5% of sales. Existing offers anchor it low: Payhip’s free plan charges 5% per sale and its paid plans waive that fee, and Sellfy advertises zero transaction fees from $22 a month billed yearly. These are offers, not proof of buyers.",
+    "gap": "None found that software can close. Payhip has a page aimed at TPT sellers and a free plan with a marketplace; Sellfy, Getly and other stores publish TPT-alternative guides; general tools (Shopify, Stan) also exist. What a seller loses by leaving TPT is the marketplace’s teacher traffic, not a checkout. A possible narrow gap is catalog migration from TPT, but whether TPT offers a usable product export was not confirmed in this run.",
+    "timing": "Strong but brief. The Premium-to-Exclusive deadline is December 31, 2026. Sellers decide in the next ten days, and competitors are already courting them. A new product could not ship before the decision.",
+    "fit": "Unconfirmed assumptions. A solo builder can ship a digital-download store, but has no confirmed access to TPT seller communities (mostly Facebook groups and seller podcasts) and no edge over funded storefront vendors.",
+    "risks": [
+      "Crowded: Payhip, Sellfy, Getly and general storefronts already target departing TPT sellers, some with free plans.",
+      "Most sellers may stay on TPT. Some sources argue Exclusive pays off for anyone whose sales are mainly on TPT.",
+      "Own-store sales depend on the seller’s own audience; the tool cannot provide buyers, which is the hard part.",
+      "Teacher-authors are small, price-sensitive sole proprietors; many earn little.",
+      "TPT could soften the terms after the petitions, removing the trigger."
+    ],
+    "pilot": [
+      "Before building, read TPT’s Exclusive FAQs and the seller terms to confirm exactly what Basic sellers may do and whether a catalog export exists. Stop if exports are impossible and manual moves are the only route that competitors also offer.",
+      "Ask 10 TPT sellers who chose Basic in January 2027 what they set up instead and what it lacks. Continue only if at least 4 name the same unmet need that Payhip or Sellfy do not cover and say they would pay for it."
+    ],
+    "assumptions": [
+      "TPT terms and payout figures come from TPT’s seller page and help center as seen in search summaries, and match several third-party fee calculators; some third-party pages showed conflicting figures.",
+      "The number of Premium sellers who will choose Basic is unknown.",
+      "Seller blog posts were seen only by title; their content was not read."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "TPT’s exclusivity change is a real trigger: two petitions, seller blog posts and many fee calculators show that sellers are angry and choosing. But the job a departing seller needs done, selling downloads from their own site, is already served cheaply or for free by Payhip, Sellfy and others, several of which market directly to TPT sellers. The real loss, TPT’s buyer traffic, is not something a storefront fixes. No source showed a seller who tried existing stores and found a gap. This would move to Watch only if sellers who chose Basic report a specific unmet workflow, such as school purchase orders or catalog migration, that current stores fail.",
+    "nextStep": "Shelve. Revisit in February 2027 by reading TPT seller forums and podcasts for what Basic sellers set up and what broke.",
+    "evidence": "Researched report",
+    "status": "Fresh trigger and seller anger; storefront alternatives already court these sellers",
+    "sourceNote": "All page fetches failed in this run (the session’s network settings blocked every host tried), so every entry relies on search-result summaries and is unverified until re-fetched. The change.org petitions’ signature counts were not seen. Payhip, Sellfy and Getly are competitors with an interest in sellers leaving TPT, so their framing is marketing.",
+    "addedAt": "2026-12-21",
+    "reviewedAt": "2026-12-21",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-21",
+        "observation": "TPT lists Basic at a one-time $29 fee with a 55% payout and a $0.30 transaction fee per resource, and Exclusive at $59.95 a year with a 77.5% payout and a $0.15 fee only on orders under $3. Exclusive sellers must sell digital educational resources only on TPT.",
+        "label": "TPT: Become a Seller",
+        "url": "https://www.teacherspayteachers.com/become-a-seller",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Defines the payout gap and the exclusivity condition that creates the trigger.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Figures matched several third-party fee calculators; one third-party guide listed conflicting numbers."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Premium sellers who want to be Exclusive on January 1, 2027 must sign up by December 31, 2026, or their accounts convert to Basic on that date. Summaries from other sources say TPT waives the $29 Basic fee for converted Premium sellers and keeps their 80% payout through December 31, 2026.",
+        "label": "TPT Help: Exclusive Seller FAQs for Existing Premium Sellers",
+        "url": "https://help.teacherspayteachers.com/hc/en-us/articles/53904699940116-Exclusive-Seller-FAQs-for-Existing-Premium-Sellers",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Sets a hard decision deadline for every Premium seller.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. The fee waiver and 80% interim rate were reported by third-party pages, not seen on this page."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Sellers ask TPT to remove or revise restrictions on selling resources through their own websites, memberships, storefronts or other platforms, and to give meaningful notice before major changes. The petition says sellers have invested significant time and money into websites, email lists, memberships, marketing and direct customer relationships.",
+        "label": "Change.org petition: reconsider the new seller terms restricting off-platform sales",
+        "url": "https://www.change.org/p/teachers-pay-teachers-reconsider-the-new-seller-terms-restricting-off-platform-sales",
+        "sourceType": "community",
+        "publishedAt": "2026-10-01",
+        "supports": "Seller voice: the exclusivity terms collide with channels sellers already pay for.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Signature count not seen; petition authors are self-selected and organized."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Sellers who built part of their small businesses around TPT ask it to keep Premium and offer Exclusive as an optional tier with a substantially higher payout. They say exclusivity gives up the ability to sell through a personal website, another marketplace or future channels.",
+        "label": "Change.org petition: TPT keep Premium membership",
+        "url": "https://www.change.org/p/teachers-pay-teachers-tpt-keep-premium-membership",
+        "sourceType": "community",
+        "publishedAt": "2026",
+        "supports": "A second, independent seller objection to the same change.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Signature count and exact date not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A seller who also runs a membership site on their own domain published a post titled “Teachers Pay Teachers Wants Exclusivity but Pays Sellers Less.”",
+        "label": "Montessori Physical Education blog: TPT wants exclusivity but pays sellers less",
+        "url": "https://www.montessoriphysicaleducation.com/new-blog/tpt-wants-exclusivity-and-they-want-to-pay-me-less-for-it2026/10/23",
+        "sourceType": "customer",
+        "publishedAt": "2026-10-23",
+        "supports": "Seller voice from someone with an existing direct channel.",
+        "level": "attention",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the title and URL were seen; the post’s content was not read. Its own January 2025 membership pricing posts appeared in a separate result."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A TPT seller and seller coach published a post titled “Teachers Pay Teachers Changes: Why I’m Selling Direct.”",
+        "label": "Vicky Weber: Teachers Pay Teachers changes, why I’m selling direct",
+        "url": "https://www.vickyweber.com/post/teachers-pay-teachers-changes",
+        "sourceType": "customer",
+        "publishedAt": null,
+        "supports": "Shows at least one established seller choosing direct sales.",
+        "level": "attention",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the title was seen; reasons and audience size unknown. The author sells coaching to other sellers, so the post may also be marketing."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Payhip markets a TPT-alternative page. Its free plan charges 5% per sale plus PayPal or Stripe fees, paid plans waive the 5%, and it says the free plan has no feature gating. A Payhip marketplace opens to sellers after $10 in sales and staff approval.",
+        "label": "Payhip: Teachers Pay Teachers alternative",
+        "url": "https://payhip.com/tpt-alternatives",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Counterevidence: a free storefront aimed at TPT sellers already exists.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor marketing; page title referred to 2025; marketplace terms came from another Payhip page."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Sellfy compares nine TPT alternatives and advertises zero transaction fees from $22 a month billed yearly. It argues TPT Basic has no exclusivity, so TPT can stay the discovery channel while the seller’s own store serves their social and email audience.",
+        "label": "Sellfy blog: Teachers Pay Teachers alternatives",
+        "url": "https://sellfy.com/blog/teachers-pay-teachers-alternatives/",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Counterevidence: competitors already court departing sellers and frame Basic plus own store as the default.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Competitor marketing with an interest in the outcome."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Getly says TPT retired Premium on October 1, 2026, and that selling the same resources elsewhere means a seller cannot be Exclusive for them.",
+        "label": "Getly: Teachers Pay Teachers alternatives",
+        "url": "https://www.getly.store/alternatives/teachers-pay-teachers",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Another store targeting the same sellers.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Competitor marketing; dates are its own account."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A podcast for TPT sellers, from a business listed as offering web design, systems and marketing, says sales are way down for many TPT sellers.",
+        "label": "Small Business Savvy podcast: navigating TPT seller burnout and slumps",
+        "url": "https://www.buzzsprout.com/1998537/13486429-63-refuel-refocus-navigating-tpt-seller-burnout-and-slumps",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Services firms already sell websites and systems to TPT sellers; also suggests TPT income is under pressure.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. No figures or causes; publication date not seen and may predate the 2026 change."
+      }
+    ],
+    "sources": [
+      [
+        "TPT: Become a Seller",
+        "https://www.teacherspayteachers.com/become-a-seller"
+      ],
+      [
+        "TPT Help: Exclusive Seller FAQs for Existing Premium Sellers",
+        "https://help.teacherspayteachers.com/hc/en-us/articles/53904699940116-Exclusive-Seller-FAQs-for-Existing-Premium-Sellers"
+      ],
+      [
+        "Change.org petition: reconsider the new seller terms restricting off-platform sales",
+        "https://www.change.org/p/teachers-pay-teachers-reconsider-the-new-seller-terms-restricting-off-platform-sales"
+      ],
+      [
+        "Change.org petition: TPT keep Premium membership",
+        "https://www.change.org/p/teachers-pay-teachers-tpt-keep-premium-membership"
+      ],
+      [
+        "Montessori Physical Education blog: TPT wants exclusivity but pays sellers less",
+        "https://www.montessoriphysicaleducation.com/new-blog/tpt-wants-exclusivity-and-they-want-to-pay-me-less-for-it2026/10/23"
+      ],
+      [
+        "Vicky Weber: Teachers Pay Teachers changes, why I’m selling direct",
+        "https://www.vickyweber.com/post/teachers-pay-teachers-changes"
+      ],
+      [
+        "Payhip: Teachers Pay Teachers alternative",
+        "https://payhip.com/tpt-alternatives"
+      ],
+      [
+        "Sellfy blog: Teachers Pay Teachers alternatives",
+        "https://sellfy.com/blog/teachers-pay-teachers-alternatives/"
+      ],
+      [
+        "Getly: Teachers Pay Teachers alternatives",
+        "https://www.getly.store/alternatives/teachers-pay-teachers"
+      ],
+      [
+        "Small Business Savvy podcast: navigating TPT seller burnout and slumps",
+        "https://www.buzzsprout.com/1998537/13486429-63-refuel-refocus-navigating-tpt-seller-burnout-and-slumps"
+      ]
+    ]
+  },
+  {
+    "id": "publisher-file-rescue",
+    "name": "Pub Rescue",
+    "title": "Converting old Microsoft Publisher files after Publisher’s retirement",
+    "category": "Data & Integrations",
+    "model": "B2C",
+    "type": "Consumer software",
+    "summary": "A conversion service for churches, clubs, schools and small offices with years of newsletters and flyers in Microsoft Publisher’s .pub format, which Microsoft retired in October 2026. Users are clearly upset, but free LibreOffice, Microsoft’s own batch-to-PDF script, $15-50 converter apps and paid Publisher replacements (PubKeep, Korva) already cover the job, and the buyers are price-sensitive.",
+    "buyer": "Volunteers and office staff at small organizations (churches, clubs, schools, small businesses) and individuals who kept newsletters, brochures and templates in .pub files. Often the same person uses and pays, with small budgets.",
+    "problem": "Microsoft ended Publisher support in October 2026, and Microsoft 365 subscribers lost access to the app. Users with archives of .pub files must convert them to PDF for keeping and to another editor to keep editing them. Microsoft’s batch script needs a working Publisher install, conversions can lose layout, and Word and PowerPoint do not open .pub files.",
+    "solution": "If pursued: an upload-and-convert service that turns folders of .pub files into PDFs plus editable files (Word, Canva-compatible or an open layout format), with a side-by-side check of each page for layout errors.",
+    "revenue": "Hypothesis (unvalidated): $19-49 one-time per archive, or a per-file price for large batches. Existing offers set the ceiling: iOS PUB Converter at $14.99, Mac converters at $39.99-49.99, Korva at a one-time $49, PubKeep at $149. These are offers, not proof of buyers.",
+    "gap": "None found. LibreOffice Draw opens Publisher 2003-2021 files for free; Microsoft publishes a batch-to-PDF script; perpetual Office installs reportedly keep running; paid replacements (PubKeep, Korva, PubHarbor and others listed on AlternativeTo) and converter apps already exist. Remaining pain is layout fidelity in conversion, which every tool shares because the format is reverse-engineered.",
+    "timing": "The trigger has passed: retirement took effect in October 2026, and replacements launched before and around it (PubKeep had an October 2026 founder price). Demand will fade as archives get converted once.",
+    "fit": "Unconfirmed assumptions. A solo builder could wrap open-source import libraries in a web service, but faces one-time buyers, support for layout complaints, and competitors already covered by the tech press.",
+    "risks": [
+      "Free alternatives (LibreOffice Draw, Microsoft’s PowerShell script for users with Publisher still installed) cover most conversions.",
+      "One-time need: each archive is converted once, so there is no recurring revenue.",
+      "Paid replacements launched first and gained press coverage (TidBITS, Office Watch, The Register).",
+      "Layout fidelity depends on reverse-engineered format libraries; complaints would land on the converter.",
+      "Buyers are volunteers and small organizations with little budget."
+    ],
+    "pilot": [
+      "Collect 20 real .pub newsletters from volunteers and convert them with LibreOffice and one paid tool. Stop if at least 17 convert acceptably for free.",
+      "Only if free conversion fails often, offer a $29 done-for-you conversion in two church-administrator or Publisher-refugee Facebook groups. Stop if fewer than 5 pay within two weeks."
+    ],
+    "assumptions": [
+      "Retirement dates differ across Microsoft page versions (October 1 or 13, 2026); this report uses October 2026.",
+      "Whether perpetual-license Publisher keeps running indefinitely was reported in Microsoft Q&A answers, not confirmed in Microsoft’s own text in this run.",
+      "Converter prices came from app store and press summaries and vary by country."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Many users complain about losing Publisher, and some have years of files to rescue, so the pain is real and widespread. But the job is one-time, free tools already do most of it, and several paid replacements and converters launched before the deadline and were covered by the tech press. The buyers (volunteers, churches, small offices) have small budgets. This would move to Watch only if testing showed that free and paid tools mangle a common file type that many users hold, and that those users would pay to fix it.",
+    "nextStep": "Shelve. No follow-up unless a test of real newsletters shows that conversion often fails.",
+    "evidence": "Researched report",
+    "status": "Widespread frustration; free and paid conversion routes already exist",
+    "sourceNote": "All page fetches failed in this run (the session’s network settings blocked every host tried), so every entry relies on search-result summaries and is unverified until re-fetched. Several Microsoft Q&A threads were seen only by title. Press coverage of replacement apps may reflect vendor outreach.",
+    "addedAt": "2026-12-21",
+    "reviewedAt": "2026-12-21",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Microsoft says Publisher support ends in October 2026 and Microsoft 365 subscribers lose access. It recommends converting important .pub files to PDF for archiving or to Word for editing, suggests Word, PowerPoint or Designer for new work, and provides a sample PowerShell script (Convert-PubFileToPDF.ps1) that batch-converts .pub files to PDF but requires a working, licensed Publisher install.",
+        "label": "Microsoft Support: Publisher will no longer be supported after October 2026",
+        "url": "https://support.microsoft.com/en-us/office/microsoft-publisher-will-no-longer-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7",
+        "sourceType": "vendor",
+        "publishedAt": "2026",
+        "supports": "Establishes the trigger and the official, free conversion route.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Page versions differ on the date (October 1 vs October 13, 2026)."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "One of many Microsoft Q&A threads protesting the retirement, alongside titles such as “Dropping Publisher stinks,” “Publisher Leaving” and “Why is Publisher being discontinued?” Answers say Microsoft has not signalled a reversal, and one notes that businesses, schools and individuals hold years of newsletters, brochures and templates in .pub format.",
+        "label": "Microsoft Q&A: We rely on Publisher",
+        "url": "https://learn.microsoft.com/en-us/answers/questions/5780492/we-rely-on-publisher",
+        "sourceType": "community",
+        "publishedAt": "2026",
+        "supports": "Customer voice: users depend on Publisher and its file archive.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only titles and summary text seen; the quoted answer could not be tied to a specific thread."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A user asks how to migrate Publisher files and what replaces Publisher.",
+        "label": "Microsoft Q&A: Can I migrate my Publisher files, what replaces it",
+        "url": "https://learn.microsoft.com/en-us/answers/questions/5780232/can-i-migrate-my-publisher-files-what-replaces-it",
+        "sourceType": "community",
+        "publishedAt": "2026",
+        "supports": "Users specifically seek a file migration path.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the title was seen; the answer content is unknown."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Neowin reports that hundreds of people in several Facebook groups are voicing displeasure, including users upset that they will not be able to open existing Publisher files.",
+        "label": "Neowin: People are furious that Microsoft is killing off Publisher",
+        "url": "https://www.neowin.net/reports/people-are-furious-that-microsoft-is-killing-off-publisher/",
+        "sourceType": "news",
+        "publishedAt": null,
+        "supports": "Independent report of broad frustration.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Publication date not seen; Facebook group posts were not checked directly."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A university IT help desk notes that third-party tools in the Microsoft Store can view and convert .pub files, though the university does not support them.",
+        "label": "UW–Madison KB: Microsoft Publisher end of life",
+        "url": "https://kb.wisc.edu/helpdesk/164232",
+        "sourceType": "research",
+        "publishedAt": "2026",
+        "supports": "Institutions point users to existing converters rather than a missing tool.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Classified as research for lack of a better source type; it is an IT help article."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Says LibreOffice Draw (Windows, Mac, Linux) opens files from Publisher 2003 through 2021 and Microsoft 365, with older files less reliable. Lists PubKeep ($149, free trial) as the most Publisher-like replacement, and Affinity, PubKeep and Korva as Mac options. Advises keeping a PDF for faithful viewing plus an editable copy.",
+        "label": "Office Watch: every way to open .pub files since Publisher died",
+        "url": "https://office-watch.com/2026/open-pub-files-without-publisher/",
+        "sourceType": "news",
+        "publishedAt": "2026",
+        "supports": "Counterevidence: free and paid routes already exist and are documented.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Snippets mixed this article with a sister Office Watch article; some details may come from either."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "TidBITS reports PubKeep, a Publisher replacement for Mac and Windows, with a 7-day trial, a $149 single-user license and a $99 founder price through October 31, 2026.",
+        "label": "TidBITS: PubKeep coverage",
+        "url": "https://tidbits.com/?p=76164",
+        "sourceType": "news",
+        "publishedAt": "2026",
+        "supports": "A paid replacement launched ahead of the deadline.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Price is an offer; no sales figures."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Korva, offline desktop publishing for macOS, Windows and Linux, is listed with a one-time $49 Pro license and a free first project.",
+        "label": "Purshology: Korva directory listing",
+        "url": "https://www.purshology.com/directory/korva/",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "A cheaper paid replacement also exists.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor-supplied details in a directory; .pub import capability was implied by AlternativeTo listings, not confirmed."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "An iOS and iPad app listed at $14.99 in the US store that batch-converts Publisher files to Word, PDF and RTF. Separate Mac listings sell converters at $39.99 and $49.99.",
+        "label": "Apple App Store: PUB Converter",
+        "url": "https://apps.apple.com/us/app/pub-converter/id1367141608",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Converters already sell at low prices.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Prices vary by country; ratings and download counts not seen."
+      }
+    ],
+    "sources": [
+      [
+        "Microsoft Support: Publisher will no longer be supported after October 2026",
+        "https://support.microsoft.com/en-us/office/microsoft-publisher-will-no-longer-be-supported-after-october-2026-ee6302a2-4bc7-4841-babf-8e9be3acbfd7"
+      ],
+      [
+        "Microsoft Q&A: We rely on Publisher",
+        "https://learn.microsoft.com/en-us/answers/questions/5780492/we-rely-on-publisher"
+      ],
+      [
+        "Microsoft Q&A: Can I migrate my Publisher files, what replaces it",
+        "https://learn.microsoft.com/en-us/answers/questions/5780232/can-i-migrate-my-publisher-files-what-replaces-it"
+      ],
+      [
+        "Neowin: People are furious that Microsoft is killing off Publisher",
+        "https://www.neowin.net/reports/people-are-furious-that-microsoft-is-killing-off-publisher/"
+      ],
+      [
+        "UW–Madison KB: Microsoft Publisher end of life",
+        "https://kb.wisc.edu/helpdesk/164232"
+      ],
+      [
+        "Office Watch: every way to open .pub files since Publisher died",
+        "https://office-watch.com/2026/open-pub-files-without-publisher/"
+      ],
+      [
+        "TidBITS: PubKeep coverage",
+        "https://tidbits.com/?p=76164"
+      ],
+      [
+        "Purshology: Korva directory listing",
+        "https://www.purshology.com/directory/korva/"
+      ],
+      [
+        "Apple App Store: PUB Converter",
+        "https://apps.apple.com/us/app/pub-converter/id1367141608"
+      ]
+    ]
+  },
+  {
+    "id": "square-qbo-reconcile",
+    "name": "Clean Close for Square",
+    "title": "Square-to-QuickBooks Online reconciliation for small retailers and cafés",
+    "category": "Data & Integrations",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "A sync and reconciliation tool for small Square sellers whose QuickBooks Online books show duplicate income and fees that do not match deposits. The complaints are numerous, but Intuit’s own connector, Square’s Commerce Sync, Synder, and Amaka’s free tier already sync Square to QuickBooks. The usual fix is an accounting setup (one connection, a clearing account), which bookkeepers already sell.",
+    "buyer": "Owners of small Square-based businesses (cafés, retail shops, salons) who keep their own QuickBooks Online books, and the freelance bookkeepers who serve them. The owner pays; a bookkeeper often chooses the tool.",
+    "problem": "When both the bank feed and a Square connector bring sales into QuickBooks Online, income is recorded twice. Square pays out net of fees and refunds, so deposits never match gross sales, and users report fees imported wrongly. Fixing it means excluding duplicates, matching net deposits, or setting up a clearing account, which many owners do not know how to do.",
+    "solution": "If pursued: a Square-to-QuickBooks sync that posts a daily summary to a clearing account, books fees separately, and matches each Square payout to its bank deposit, flagging any duplicates from the bank feed.",
+    "revenue": "Hypothesis (unvalidated): $15-30 a month per Square location. No reliable competitor price was confirmed in this run; Square describes Commerce Sync as flat-rate without showing the amount, and Amaka offers a free tier.",
+    "gap": "None found. Intuit’s Square connector imports sales individually or as a daily summary; Square lists Commerce Sync for nightly summary posting with deposit reconciliation; Square’s help center documents a Synder integration; Amaka syncs a daily summary for free. The common errors come from setup choices (two connections for the same money, no clearing account), which bookkeepers already fix as a service.",
+    "timing": "No new trigger. Many visible threads date from 2018-2019; no 2025-2026 connector change was found.",
+    "fit": "Unconfirmed assumptions. A solo builder can use both public APIs, but would compete with Intuit, Square’s own marketplace app and established sync vendors, and would carry the support load of other people’s books.",
+    "risks": [
+      "Crowded: Intuit’s connector, Square Commerce Sync, Synder and Amaka (free tier) already sync Square to QuickBooks.",
+      "The root cause is often bookkeeping setup, not missing software; a bookkeeper’s one-time fix competes with a subscription.",
+      "Errors in someone else’s books create support load and liability.",
+      "Platform risk: Intuit or Square can improve their own connectors at any time."
+    ],
+    "pilot": [
+      "Before building, set up a test Square account and QuickBooks Online file and run Intuit’s connector and Amaka with a clearing account. Stop if both produce clean reconciliations.",
+      "Only if a failure appears, ask 10 bookkeepers who serve Square clients how often they see it and what they charge to fix it. Stop if fewer than 4 see it monthly."
+    ],
+    "assumptions": [
+      "The number and age of complaint threads were judged from search results; many threads are old.",
+      "Competitor prices were not confirmed; listings conflicted or showed no figures.",
+      "Whether the Canadian connector still lacks daily summaries was not confirmed."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Square users clearly struggle to reconcile sales, fees and deposits in QuickBooks Online, as many community threads show. But at least four products already sync Square to QuickBooks, including Intuit’s own connector, Square’s marketplace app and a free tier from Amaka, and the threads point to setup mistakes that bookkeepers fix rather than a missing tool. No source showed users who tried these tools and still could not reconcile. This would move to Watch if testing found a common case, such as partial refunds, tips or multi-location payouts, that the existing tools post wrongly.",
+    "nextStep": "Shelve. Revisit only if Intuit or Square drops its connector or a test shows a repeatable failure in existing tools.",
+    "evidence": "Researched report",
+    "status": "Real setup pain, already served by several connectors and bookkeepers",
+    "sourceNote": "All page fetches failed in this run (the session’s network settings blocked every host tried), so every entry relies on search-result summaries and is unverified until re-fetched. Several community threads were seen only by title, and many date from 2018-2019. Bookkeeping-firm and repair-service guides are marketing.",
+    "addedAt": "2026-12-21",
+    "reviewedAt": "2026-12-21",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A user reports the Square integration creating duplicate entries in QuickBooks Online. Related threads in the same results attribute duplicates to the bank feed and the Square app both importing the same sales, with one Intuit answer advising to keep only one connection for the same money.",
+        "label": "QuickBooks Community: Square integration creating duplicate entries",
+        "url": "https://quickbooks.intuit.com/learn-support/en-us/reports-and-accounting/square-integration-creating-duplicate-entries/00/1436507",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Customer voice: duplicate income from overlapping connections.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. The thread’s own text was seen only as a title; the cause and fix come from summaries of related threads. Date not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A user reports that Square fees in QuickBooks do not match Square’s records; summaries mention transactions with overstated Square fees and double transactions as a likely cause.",
+        "label": "QuickBooks Community: Fees in QB not matching to Square",
+        "url": "https://quickbooks.intuit.com/learn-support/en-us/reports-and-accounting/fees-in-qb-not-matching-to-square/00/1384899",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Fee mismatches are a recurring complaint.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Summary text may blend several threads; date not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A user says their Square transactions do not match their deposits in QuickBooks.",
+        "label": "QuickBooks Community: Square transactions not the same as deposits",
+        "url": "https://quickbooks.intuit.com/community/other-questions-88/hello-my-transaction-from-square-is-not-the-same-as-deposits-it-doesn-t-match-with-each-other-180287",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Deposits net of fees confuse owners.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the title was seen; date not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A Square seller reports that Square app transactions are messing up their QuickBooks Online books.",
+        "label": "Square Community: Square app transactions messing up in QuickBooks Online",
+        "url": "https://community.squareup.com/t5/Troubleshooting/Square-App-Transactions-messing-up-in-quickbooks-online/m-p/732933",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "The same pain appears on Square’s side, not only Intuit’s.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the title was seen; date not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A Canadian user reports that the Canadian version of the Square connection imports only individual transactions, not a daily summary.",
+        "label": "QuickBooks Community: Square connect setup does not allow daily sync",
+        "url": "https://quickbooks.intuit.com/community/other-questions-72/square-connect-set-up-does-not-allow-daily-sync-with-qb-142600",
+        "sourceType": "community",
+        "publishedAt": null,
+        "supports": "Possible regional gap in Intuit’s connector.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. May be outdated; no date seen; regional behavior not confirmed."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Intuit’s Square connection lets users import sales individually or as a daily summary, and Intuit recommends the daily summary because many individual transactions can cause performance issues.",
+        "label": "QuickBooks Help: Connect your Square account to QuickBooks Online",
+        "url": "https://quickbooks.intuit.com/learn-support/en-us/banking/connect-your-square-account-to-quickbooks-online/00/818576",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Counterevidence: the platform already offers summary posting.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Feature details beyond import mode not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Square lists Commerce Sync as a flat-rate, unlimited-sales app with multi-location support that transfers Square sales to QuickBooks or Xero nightly, by summary or by category, and handles deposit reconciliation.",
+        "label": "Square App Marketplace: Commerce Sync for QuickBooks & Xero",
+        "url": "https://squareup.com/us/en/app-marketplace/app/commerce-sync-for-quickbooks-xero",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Counterevidence: a reconciliation-focused app is already in Square’s marketplace.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Price amount not shown in summaries; vendor claims; usage not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Square’s help center says Square integrates with Synder to automate bookkeeping of Square sales in QuickBooks and Xero.",
+        "label": "Square Help: Synder and Square",
+        "url": "https://squareup.com/help/us/en/article/7542-synder-and-square",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Another established sync vendor is endorsed by Square.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Synder pricing conflicted across listings and is not used here."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "Amaka offers a free Square-to-QuickBooks integration that syncs a summary of the previous day’s sales into QuickBooks as an invoice.",
+        "label": "Amaka: Square to QuickBooks integration",
+        "url": "https://amaka.com/integrations/square/quickbooks/",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Counterevidence: a free summary sync exists.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Free-tier limits and paid prices not seen."
+      },
+      {
+        "observedAt": "2026-12-21",
+        "observation": "A bookkeeping firm publishes a guide explaining that Square payouts are net of fees and refunds, so they never equal gross sales, and that the connectors import transactions but do not reconcile the books on their own.",
+        "label": "McKi Bookkeeping: why your Square deposits don’t match QuickBooks",
+        "url": "https://mckibookkeeping.com/why-your-square-deposits-dont-match-quickbooks/",
+        "sourceType": "vendor",
+        "publishedAt": null,
+        "supports": "Bookkeepers already sell the fix, which is mostly setup knowledge.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Marketing content; attribution of specific advice across several guides in the summary is uncertain."
+      }
+    ],
+    "sources": [
+      [
+        "QuickBooks Community: Square integration creating duplicate entries",
+        "https://quickbooks.intuit.com/learn-support/en-us/reports-and-accounting/square-integration-creating-duplicate-entries/00/1436507"
+      ],
+      [
+        "QuickBooks Community: Fees in QB not matching to Square",
+        "https://quickbooks.intuit.com/learn-support/en-us/reports-and-accounting/fees-in-qb-not-matching-to-square/00/1384899"
+      ],
+      [
+        "QuickBooks Community: Square transactions not the same as deposits",
+        "https://quickbooks.intuit.com/community/other-questions-88/hello-my-transaction-from-square-is-not-the-same-as-deposits-it-doesn-t-match-with-each-other-180287"
+      ],
+      [
+        "Square Community: Square app transactions messing up in QuickBooks Online",
+        "https://community.squareup.com/t5/Troubleshooting/Square-App-Transactions-messing-up-in-quickbooks-online/m-p/732933"
+      ],
+      [
+        "QuickBooks Community: Square connect setup does not allow daily sync",
+        "https://quickbooks.intuit.com/community/other-questions-72/square-connect-set-up-does-not-allow-daily-sync-with-qb-142600"
+      ],
+      [
+        "QuickBooks Help: Connect your Square account to QuickBooks Online",
+        "https://quickbooks.intuit.com/learn-support/en-us/banking/connect-your-square-account-to-quickbooks-online/00/818576"
+      ],
+      [
+        "Square App Marketplace: Commerce Sync for QuickBooks & Xero",
+        "https://squareup.com/us/en/app-marketplace/app/commerce-sync-for-quickbooks-xero"
+      ],
+      [
+        "Square Help: Synder and Square",
+        "https://squareup.com/help/us/en/article/7542-synder-and-square"
+      ],
+      [
+        "Amaka: Square to QuickBooks integration",
+        "https://amaka.com/integrations/square/quickbooks/"
+      ],
+      [
+        "McKi Bookkeeping: why your Square deposits don’t match QuickBooks",
+        "https://mckibookkeeping.com/why-your-square-deposits-dont-match-quickbooks/"
       ]
     ]
   }
