@@ -437,8 +437,8 @@
     "buyer": "Operations or finance leads at small companies (roughly 10-200 staff) without a procurement team; the same person usually feels the pain and approves the spend. A possibly sharper segment is offline-heavy small businesses (e.g. medical practices, multi-site services) whose evergreen contracts are leases, maintenance and service agreements rather than SaaS.",
     "problem": "Many B2B contracts auto-renew and require written notice of non-renewal 30-120 days before term end. A vendor dataset reports that 72% of contracts it processed in Q2 2026 contained auto-renewal clauses. Public accounts describe companies missing the notice window and being billed for another full term, sometimes tens of thousands of dollars, and practices tracking these dates in spreadsheets and calendar reminders. Independent first-hand customer reports found in this research were few and hard to verify.",
     "solution": "If pursued at all: a manual-first contract inventory service for a narrow vertical, where the builder abstracts notice deadlines from the customer's contracts, has the customer confirm each date, and delivers a shared calendar plus owner reminders. Software follows only if paid inventories repeat.",
-    "revenue": "Hypothesis, unvalidated: a one-time inventory fee (assumption: $300-$1,000) plus an annual reminder subscription. Anchors: Ramp's free plan already includes contract extraction; Renewly lists a free tier for 5 contracts and $149-$499/month paid tiers; directory listings show RenewalWatch from $29/month and RenewQ from $19; ContractSafe lists plans from $450/month. Generic software pricing would be squeezed between free bundles and many sub-$50 indie tools.",
-    "gap": "The generic gap is largely closed. Spend platforms (Ramp free plan, Cledara free/basic plans), contract repositories (ContractSafe) and several small renewal trackers (Renewly, RenewalWatch, RenewQ, Termora) already extract dates and send 30/60/90-day reminders. A free tracker (Stitchflow Renewal Tracker) has been shut down. The only plausible underserved slice is small businesses whose important renewals are non-software contracts that never pass through a card or spend platform, and who want the inventory done for them rather than another tool; this was not verified.",
+    "revenue": "Hypothesis, unvalidated: a one-time inventory fee (assumption: $300-$1,000) plus an annual reminder subscription. Anchors: Ramp bundles contract extraction and renewal reminders (its pricing page listed this on the Free plan in October 2026; not reconfirmed in December); Renewly listings now show a free 5-contract tier and $99/month Pro (previously $149-$499 tiers); directory listings show RenewalWatch, RenewQ from $19, Termora from $19.99, Contracko and Expiro; ContractSafe lists plans from $450/month. Generic pricing is squeezed between free bundles and many sub-$100 tools.",
+    "gap": "The generic gap is closed and more crowded than in October. Spend platforms (Ramp, Cledara), contract repositories (ContractSafe) and a growing set of small renewal trackers (Renewly, RenewalWatch, RenewQ, Termora, Contracko, Expiro, PactAlert) already extract dates and send notice-deadline reminders. The only plausible underserved slice is small businesses whose important renewals are non-software contracts that never pass through a spend platform and who want the inventory done for them; this was not verified.",
     "timing": "Timing evidence is weak. The rising share of auto-renewal clauses reported by Vertice and cheap AI extraction cut both ways: they increase the problem slightly but also made the feature a commodity that spend platforms now include for free.",
     "fit": "Unconfirmed assumptions: the builder can build extraction and reminders quickly, but has no confirmed access to small-company ops/finance buyers, no confirmed procurement or legal domain experience, and no confirmed capital for paid acquisition in a crowded category. Handling confidential contracts also requires security practices a solo developer would need to demonstrate.",
     "risks": [
@@ -462,7 +462,7 @@
     ],
     "level": "repeated-pain",
     "verdict": "Pass",
-    "verdictRationale": "The problem is real and repeatedly described, but evidence shows the generic solution is already free inside spend platforms (Ramp free plan) and sold by multiple small vendors at low prices, while a free tracker was discontinued. Customer voices found were few, partly unverifiable (members-only forum, a 2020 HN anecdote) and do not show willingness to pay a new vendor. For a solo developer with unconfirmed buyer access, this is a crowded, low-price category. This would change to Interview if conversations with a specific vertical (e.g. medical practices or multi-site service businesses) showed repeated costly missed renewals on non-software contracts that spend tools do not capture, and buyers asked for a done-for-you inventory.",
+    "verdictRationale": "The problem is real and repeatedly described, but the generic solution is bundled into spend platforms and sold by a growing number of small vendors, several under $100 a month, and the December 2026 refresh found more entrants rather than fewer. Customer voices remain few and partly unverifiable, and none show willingness to pay a new vendor. For a solo developer with unconfirmed buyer access, this is a crowded, low-price category. This would change to Interview if conversations in one vertical (e.g. medical practices or multi-site service businesses) showed repeated costly missed renewals on non-software contracts that existing tools miss, and buyers asked for a done-for-you inventory.",
     "nextStep": "Do not build. If curious, spend one hour asking 3 small-business operators in one vertical how they caught their last auto-renewing contract, and only revisit if 2+ report a recent costly miss with no existing tool.",
     "evidence": "Researched report",
     "status": "Pain acknowledged; market crowded with free and cheap tools",
@@ -476,7 +476,7 @@
         "observedAt": "2026-10-08",
         "supports": "Auto-renewal clauses are prevalent, so notice deadlines are a widespread exposure.",
         "level": "context",
-        "limitations": "Vendor data from its own customer base; no sample size or methodology disclosed; likely skewed to mid-market and enterprise, not small companies. Prevalence of clauses is not evidence of missed deadlines."
+        "limitations": "Vendor data from its own customer base; no sample size or methodology disclosed; likely skewed to mid-market and enterprise, not small companies. Prevalence of clauses is not evidence of missed deadlines. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "A poster identifying as an operations director describes a $48k/year SaaS contract the company stopped using; the vendor invoiced a renewal because the company missed a 90-day written non-renewal notice by 14 days.",
@@ -487,7 +487,7 @@
         "observedAt": "2026-10-08",
         "supports": "Missing a notice deadline can cost a full annual term.",
         "level": "repeated-pain",
-        "limitations": "Single anonymous post on a forum labelled members-only; identity and facts cannot be verified, and the forum is operated by a legal services site. Does not show willingness to pay for a tracking tool."
+        "limitations": "Single anonymous post on a forum labelled members-only; identity and facts cannot be verified, and the forum is operated by a legal services site. Does not show willingness to pay for a tracking tool. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "A long-time small/medium business customer of 8x8 describes difficulty confirming an auto-renewal and an early-termination fee demand of more than half a year, waived only after many calls and a legal threat.",
@@ -498,7 +498,7 @@
         "observedAt": "2026-10-08",
         "supports": "Small businesses experience costly auto-renewal disputes with software vendors.",
         "level": "repeated-pain",
-        "limitations": "Old (2020) anecdote; the customer says they gave notice, so the problem was a vendor dispute rather than a forgotten deadline. One person."
+        "limitations": "Old (2020) anecdote; the customer says they gave notice, so the problem was a vendor dispute rather than a forgotten deadline. One person. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "A healthcare practice consultant writes that many practice contracts are evergreen and that no one reviews them annually, so practices lose chances to renegotiate, cancel or rebid; recommends an Excel list with a notification trigger date plus Outlook reminders sent to more than one person.",
@@ -509,7 +509,7 @@
         "observedAt": "2026-10-08",
         "supports": "Small offline businesses face the problem with non-software contracts, and the standard workaround is a spreadsheet plus calendar.",
         "level": "repeated-pain",
-        "limitations": "Advisor opinion from 2015, not a customer report; no cost figures; shows a free workaround is considered adequate."
+        "limitations": "Advisor opinion from 2015, not a customer report; no cost figures; shows a free workaround is considered adequate. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "Ramp's pricing page lists 'Automated vendor tracking and contract extraction' on its $0/user Free plan; Plus is $15/user/month plus a platform fee.",
@@ -520,7 +520,7 @@
         "observedAt": "2026-10-08",
         "supports": "Contract extraction is available free inside a widely used spend platform, which undercuts a standalone tool.",
         "level": "context",
-        "limitations": "Pricing page does not mention renewal alerts explicitly; full renewal features may need other plans or add-ons. Requires adopting Ramp cards/spend management."
+        "limitations": "Pricing page does not mention renewal alerts explicitly; full renewal features may need other plans or add-ons. Requires adopting Ramp cards/spend management. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "Ramp's Contracts & renewals help article describes contract upload, bulk upload, email forwarding, Ironclad import, company-wide reminder defaults and per-contract reminders tied to end date and 'Last date to action', with renewal requests needing the Procurement add-on.",
@@ -531,7 +531,7 @@
         "observedAt": "2026-10-08",
         "supports": "Incumbent spend platforms already cover notice-deadline reminders and owners.",
         "level": "context",
-        "limitations": "Product documentation, not proof of adoption or that reminders prevent misses."
+        "limitations": "Product documentation, not proof of adoption or that reminders prevent misses. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "In Ramp's community wishlist (2024), a Ramp product lead asked procurement teams how they handle renewals; one user asked for extraction of subscription terms from receipts and invoices, and Ramp replied that contract parsing and renewal notifications already existed.",
@@ -542,7 +542,7 @@
         "observedAt": "2026-10-08",
         "supports": "Some users want automatic extraction of renewal terms; incumbents respond by shipping it.",
         "level": "attention",
-        "limitations": "One user request, no cost or pain described; no other users replied to the product lead's question."
+        "limitations": "One user request, no cost or pain described; no other users replied to the product lead's question. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "ContractSafe advertises automated reminders for renewals, expirations and notice deadlines (30/60/90 days or custom), with plans listed from $450/month and a claim of 1,900+ organizations.",
@@ -553,7 +553,7 @@
         "observedAt": "2026-10-08",
         "supports": "A budget exists among some organizations for contract repositories with notice-deadline reminders.",
         "level": "context",
-        "limitations": "Customer count is a vendor claim; buyers likely want a broader contract repository, not just renewal reminders; price is an offer, not proof of spend by small companies."
+        "limitations": "Customer count is a vendor claim; buyers likely want a broader contract repository, not just renewal reminders; price is an offer, not proof of spend by small companies. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "Renewly, aimed at 11-500 person teams tracking contracts in spreadsheets, extracts renewal date, auto-renewal clause, notice window and value from PDFs and alerts at 90/60/30/7 days; listed with a free 5-contract plan and $149-$499/month paid tiers, with 0 likes and no reviews on the listing.",
@@ -564,7 +564,7 @@
         "observedAt": "2026-10-08",
         "supports": "The proposed product already exists nearly feature-for-feature for the same buyer.",
         "level": "context",
-        "limitations": "Listing added by the vendor; no evidence of customers or revenue."
+        "limitations": "Listing added by the vendor; no evidence of customers or revenue. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "Search results showed directory listings for several small renewal trackers: RenewalWatch (Capterra, from US$29, flat rate, aimed at small businesses tracking notice periods), RenewQ (Capterra, from US$19) and Termora (PeerPush, from $19.99). The Stitchflow free SaaS renewal tracker page now states the tool has been sunset.",
@@ -575,10 +575,43 @@
         "observedAt": "2026-10-08",
         "supports": "The category is crowded with low-priced tools and at least one free tool was discontinued, suggesting weak monetization.",
         "level": "context",
-        "limitations": "Capterra pages returned 403 on fetch; RenewalWatch/RenewQ/Termora prices come from search result snippets only. Stitchflow's reason for sunsetting is not stated."
+        "limitations": "Capterra pages returned 403 on fetch; RenewalWatch/RenewQ/Termora prices come from search result snippets only. Stitchflow's reason for sunsetting is not stated. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Directory listings describe Renewly with a free tier of about 5 contracts and a Pro plan at $99 a month for unlimited contracts, with alerts timed to the last day to give notice rather than the renewal date. GetApp’s own page showed no pricing.",
+        "label": "Slashdot: Renewly listing",
+        "url": "https://slashdot.org/software/p/Renewly/",
+        "sourceType": "review",
+        "supports": "Low-priced renewal trackers persist; the listed paid price appears lower than the $149-$499 seen in October.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Listings disagree with each other and with the October figures; the price change is unconfirmed."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Capterra describes RenewalWatch as aimed at small businesses, operations teams and freelancers tracking renewal dates, notice periods and auto-renewal deadlines, extracting them from PDFs or links with AI. Results also showed Contracko (entry tier about 50 a month for 100 contracts), Expiro (90/60/30/7-day alerts by email, SMS or chat) and PactAlert.",
+        "label": "Capterra: RenewalWatch",
+        "url": "https://www.capterra.ca/software/1240389/RenewalWatch",
+        "sourceType": "review",
+        "supports": "More small renewal trackers have appeared since October; the category keeps getting more crowded.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. RenewalWatch price not shown; Contracko’s currency not shown; vendor descriptions."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Ramp’s blog says customers can upload vendor contracts and Ramp uses AI to extract key details into a vendor record and set 30- or 60-day renewal reminders. A third-party write-up citing Ramp’s pricing page in September 2026 lists Free at $0 and Plus at $15 per user per month.",
+        "label": "Ramp blog: Introducing vendor management",
+        "url": "https://ramp.com/blog/introducing-vendor-management",
+        "sourceType": "vendor",
+        "supports": "Spend platforms still bundle renewal reminders.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Which tier includes contract extraction could not be reconfirmed this run; blog date not seen."
       }
     ],
-    "sourceNote": "Sources establish that auto-renewal clauses are common and that the reminder/extraction workflow is widely offered free or cheaply; they do not establish small-company willingness to pay a new vendor, and first-hand customer reports were few, dated or unverifiable (Reddit was not accessible to this research).",
+    "sourceNote": "Refreshed on 2026-12-28 from search-result summaries only; page fetches were blocked in this run, so October entries could not be re-fetched and new entries are unverified. Sources establish that auto-renewal clauses are common and that reminder and extraction tools are widely offered free or cheaply; they do not establish small-company willingness to pay a new vendor, and first-hand customer reports were few, dated or unverifiable.",
     "sources": [
       [
         "Vertice: auto-renewal clause insights",
@@ -619,10 +652,22 @@
       [
         "Capterra/PeerPush listings and Stitchflow tracker page",
         "https://stitchflow.com/tools/renewal-tracker"
+      ],
+      [
+        "Slashdot: Renewly listing",
+        "https://slashdot.org/software/p/Renewly/"
+      ],
+      [
+        "Capterra: RenewalWatch",
+        "https://www.capterra.ca/software/1240389/RenewalWatch"
+      ],
+      [
+        "Ramp blog: Introducing vendor management",
+        "https://ramp.com/blog/introducing-vendor-management"
       ]
     ],
     "addedAt": "2026-10-07",
-    "reviewedAt": "2026-10-08"
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "change-order",
@@ -887,8 +932,8 @@
     ],
     "level": "costly-workaround",
     "verdict": "Pass",
-    "verdictRationale": "The pain is real and measurable: unfilled late-cancellation slots, inconsistent refill workflows, and staff time spent working a list. But the evidence shows automatic or one-click waitlist offers are already standard in major practice platforms (Jane, Open Dental, NexHealth, Weave, Luma, Phreesia) and sold by many add-on vendors, some from $25/month. A solo builder without healthcare distribution or EHR integrations would be entering a crowded, commoditizing feature category, and no customer evidence was found that existing tools fall short. This would change to Watch or Interview with independent evidence of a sizable clinic segment, such as therapy practices on a PM that lacks cancellation fill, where managers say they would pay for a standalone fix and where the builder has direct access.",
-    "nextStep": "Shelve the idea. If you want to test the one remaining angle, spend one hour checking whether SimplePractice or another large PM without native cancellation fill has public user requests for it, and drop the idea if none exist.",
+    "verdictRationale": "The pain is real and measurable: unfilled late-cancellation slots, inconsistent refill workflows, and staff time spent working a list. But automatic or one-click waitlist offers are standard in major practice platforms (Jane, Open Dental, NexHealth, Weave, Luma, Phreesia), in general booking tools (Square, Acuity, Fresha, Mindbody), and sold by many add-on vendors, some from $25/month. The December 2026 refresh confirmed Jane’s pricing and plan gating and found no public demand from SimplePractice users for cancellation fill, the one remaining angle. This would change to Watch or Interview with independent evidence of a sizable clinic segment on a platform without cancellation fill, where managers say they would pay for a standalone fix and the builder has direct access.",
+    "nextStep": "Shelve. The SimplePractice angle was checked in December 2026 and no public user requests were found; revisit only if such requests appear.",
     "evidence": "Researched report",
     "status": "Real pain; heavily served by incumbents",
     "evidenceLog": [
@@ -901,7 +946,7 @@
         "observedAt": "2026-10-08",
         "supports": "Late cancellations leave a measurable share of clinic capacity unused.",
         "level": "costly-workaround",
-        "limitations": "Single academic neurology department, not independent clinics. It is a conference abstract, and it does not test a waitlist intervention."
+        "limitations": "Single academic neurology department, not independent clinics. It is a conference abstract, and it does not test a waitlist intervention. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "Mayo Clinic Health System practice paper found inconsistent methods for refilling late-cancellation openings and no defined refill process understood by the whole care team. Refill rates were lower in specialties requiring preparatory evaluation and in high-demand departments. It recommends proactive use of the waiting list.",
@@ -912,7 +957,7 @@
         "observedAt": "2026-10-08",
         "supports": "Refill workflows are ad hoc, and eligibility complexity limits simple matching.",
         "level": "repeated-pain",
-        "limitations": "Large health system, not independent clinics. Only the abstract was accessible, so numeric refill rates were not visible."
+        "limitations": "Large health system, not independent clinics. Only the abstract was accessible, so numeric refill rates were not visible. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "A facility receptionist job posting lists active monitoring of the patient cancellation list as a duty and requirement, alongside check-out and payment collection.",
@@ -923,7 +968,7 @@
         "observedAt": "2026-10-08",
         "supports": "Clinics assign paid staff time to working cancellation lists.",
         "level": "costly-workaround",
-        "limitations": "Seen only in a search result. The page returned 403 on fetch, so the employer, date and clinic type are unverified. Shows a staffed duty, not willingness to buy software."
+        "limitations": "Seen only in a search result. The page returned 403 on fetch, so the employer, date and clinic type are unverified. Shows a staffed duty, not willingness to buy software. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "GetApp's summary of about 92 Jane user reviews says users like handling late cancellations through the waitlist but some want more control over rebooking and mention manual text notifications.",
@@ -934,7 +979,7 @@
         "observedAt": "2026-10-08",
         "supports": "Customers of an incumbent use its built-in waitlist and see it as adequate, with minor gaps (counterevidence).",
         "level": "context",
-        "limitations": "Seen only in a search-result summary. The page returned 403 on fetch, and individual reviews were not read."
+        "limitations": "Seen only in a search-result summary. The page returned 403 on fetch, and individual reviews were not read. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "Jane's wait list notifications hold canceled spots for eligible waitlisted clients and can send automatically after a buffer. The FAQ says there is no prioritization, no restriction by patient or appointment type, no custom message text, and the feature requires the Thrive or Legacy plan.",
@@ -945,7 +990,7 @@
         "observedAt": "2026-10-08",
         "supports": "A major allied-health platform already ships cancellation-fill. Its limits mark the only visible gaps.",
         "level": "context",
-        "limitations": "Vendor documentation. It does not show whether the limits matter to buyers."
+        "limitations": "Vendor documentation. It does not show whether the limits matter to buyers. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "Jane pricing lists Balance $59, Practice $79 and Thrive $99 per month, with Thrive including automated patient waitlist management.",
@@ -956,7 +1001,7 @@
         "observedAt": "2026-10-08",
         "supports": "Price anchor: waitlist automation is bundled into a roughly $99/month full practice platform.",
         "level": "context",
-        "limitations": "A list price is an offer, not proof of how many clinics use the feature."
+        "limitations": "A list price is an offer, not proof of how many clinics use the feature. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "The NexHealth Waitlist reads ASAP and recall lists from the practice's record system, texts open slots filtered by provider and appointment type, books with one tap via its Synchronizer, and claims fills in about 20 minutes.",
@@ -967,7 +1012,7 @@
         "observedAt": "2026-10-08",
         "supports": "Well-funded engagement vendors already offer integrated, preference-aware waitlists.",
         "level": "context",
-        "limitations": "Vendor marketing. The fill-time claim is unverified."
+        "limitations": "Vendor marketing. The fill-time claim is unverified. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "DoctorConnect's waitlist texts opted-in patients matching a canceled slot, gives it to the first to claim it with staff approval, and claims 100+ EHR/PM integrations. No pricing is published.",
@@ -978,7 +1023,7 @@
         "observedAt": "2026-10-08",
         "supports": "Standalone add-on vendors already sell the proposed workflow, including consent and staff approval.",
         "level": "context",
-        "limitations": "Vendor marketing. Customer count and pricing are unknown."
+        "limitations": "Vendor marketing. Customer count and pricing are unknown. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "A vendor comparison (March 2026, updated September 2026) lists DoctorConnect ARIA, Doctible EasyFill, MaxAssist, Clearwave, CERTIFY ASAP List and Phreesia as cancellation-fill products, all without public pricing.",
@@ -989,7 +1034,7 @@
         "observedAt": "2026-10-08",
         "supports": "The category is crowded with funded competitors.",
         "level": "context",
-        "limitations": "Written by a competitor in the category. Its claims about rivals are not independently verified."
+        "limitations": "Written by a competitor in the category. Its claims about rivals are not independently verified. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
       },
       {
         "observation": "AlternativeTo lists Patient Waitlist Management (added February 2026) as an AI waitlist tool with SMS and voice outreach, preference matching and EHR sync, starting at $25/month, with zero reviews. It names 10 alternatives.",
@@ -1000,10 +1045,54 @@
         "observedAt": "2026-10-08",
         "supports": "Low-price new entrants are already crowding the niche, which limits pricing.",
         "level": "context",
-        "limitations": "Directory listing with no reviews. It does not show that anyone buys it."
+        "limitations": "Directory listing with no reviews. It does not show that anyone buys it. Not re-fetched on 2026-12-28 (this session’s network settings blocked page fetches); kept from the 2026-10-08 review."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Jane’s guide says wait lists are available on all plans but wait list notifications are only on the Thrive plan and the Legacy Base and Legacy Insurance plans, and notifications cannot be sent for class or group appointments. A review site lists Thrive at $99 a month.",
+        "label": "Jane guide: Setting up your wait list notifications",
+        "url": "https://jane.app/guide/setting-up-your-wait-list-notifications",
+        "sourceType": "vendor",
+        "supports": "Confirms the October pricing and plan gating; cancellation fill remains a standard paid-tier feature.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor documentation; the $99 figure came from Software Advice’s summary, not Jane’s page."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "SimplePractice’s support article says its client waitlist is available only on the Plus and Essential plans and can be viewed but not adjusted in the mobile app; no automatic open-slot notification was mentioned, and no SimplePractice feature request for it was found.",
+        "label": "SimplePractice Support: client waitlist",
+        "url": "https://support.simplepractice.com/hc/en-us/articles/19385683508237",
+        "sourceType": "vendor",
+        "supports": "The one open angle (SimplePractice lacking cancellation fill) is still unconfirmed, and no public demand for it was found.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Absence of a feature in a summary is not proof it does not exist; the full article was not read."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Square announced waitlist automation in which clients on the waitlist with matching availability preferences are notified when an appointment is canceled or rescheduled; Acuity, Fresha and Mindbody describe similar automatic waitlist notifications.",
+        "label": "Square Community: Buyer availability preferences and automation for Waitlist",
+        "url": "https://community.squareup.com/t5/Product-Updates/Buyer-availability-preferences-amp-automation-for-Waitlist/bc-p/659015/highlight/true",
+        "sourceType": "vendor",
+        "supports": "Counterevidence: general booking tools also include automatic cancellation fill.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Post date not seen; the other vendors’ features came from the same summary."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "A user on GoHighLevel’s ideas board asks for automatic text and email notification of the next customer in line when a calendar slot opens.",
+        "label": "GoHighLevel ideas: Waitlist for all calendars",
+        "url": "https://ideas.gohighlevel.com/scheduling-calendar/p/waitlist-for-all-calendars",
+        "sourceType": "community",
+        "supports": "Some platforms still lack the feature and users ask for it, though this is not a clinic platform.",
+        "level": "attention",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. One request on a marketing-agency platform; vote count and date not seen."
       }
     ],
-    "sourceNote": "The sources establish that late-cancellation slot loss is real and that refill work is ad hoc. They also show cancellation-fill waitlists are already widely offered by incumbents and add-on vendors. No independent customer source showed unmet demand or willingness to pay for a new standalone tool.",
+    "sourceNote": "Refreshed on 2026-12-28 from search-result summaries only; page fetches were blocked in this run, so October entries could not be re-fetched and new entries are unverified. The sources establish that late-cancellation slot loss is real and that cancellation-fill waitlists are widely offered by incumbents and add-on vendors. No independent customer source showed unmet demand or willingness to pay for a new standalone tool.",
     "sources": [
       [
         "AAN abstract: neurology late-cancellation QI study",
@@ -1044,10 +1133,26 @@
       [
         "AlternativeTo: Patient Waitlist Management",
         "https://alternativeto.net/software/patient-waitlist-management/about"
+      ],
+      [
+        "Jane guide: Setting up your wait list notifications",
+        "https://jane.app/guide/setting-up-your-wait-list-notifications"
+      ],
+      [
+        "SimplePractice Support: client waitlist",
+        "https://support.simplepractice.com/hc/en-us/articles/19385683508237"
+      ],
+      [
+        "Square Community: Buyer availability preferences and automation for Waitlist",
+        "https://community.squareup.com/t5/Product-Updates/Buyer-availability-preferences-amp-automation-for-Waitlist/bc-p/659015/highlight/true"
+      ],
+      [
+        "GoHighLevel ideas: Waitlist for all calendars",
+        "https://ideas.gohighlevel.com/scheduling-calendar/p/waitlist-for-all-calendars"
       ]
     ],
     "addedAt": "2026-10-07",
-    "reviewedAt": "2026-10-08"
+    "reviewedAt": "2026-12-28"
   },
   {
     "id": "field-proof",
@@ -7774,6 +7879,394 @@
       [
         "McKi Bookkeeping: why your Square deposits don’t match QuickBooks",
         "https://mckibookkeeping.com/why-your-square-deposits-dont-match-quickbooks/"
+      ]
+    ]
+  },
+  {
+    "id": "delivery-dispute-recovery",
+    "name": "Payout Guard",
+    "title": "Delivery-app error charge disputes for independent restaurants",
+    "category": "Food & Beverage",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "A tool that finds DoorDash, Uber Eats and Grubhub error charges deducted from an independent restaurant’s payouts and helps dispute them. The cost is real and operators say disputing is slow, but Otter, Loop, Voosh, Orders.co, Restaurant365 and Deliverect already sell automated recovery, some on a no-recovery-no-fee basis, and DoorDash says third-party dispute filing breaks its portal terms.",
+    "buyer": "Owners or general managers of single-location or small multi-unit independent restaurants with steady third-party delivery volume. The owner feels the lost payout and approves spend.",
+    "problem": "Delivery apps deduct error charges (missing or wrong items, customer refunds) from restaurant payouts. DoorDash says these can run from 25% to 100% of the item price plus tax. Disputing means reviewing each order in each merchant portal within a short window; operators describe it as complicated and time-consuming, so many do not file at all.",
+    "solution": "If pursued: a read-only payout analyzer that pulls error charges from each delivery platform, matches them to POS and kitchen records, ranks which charges are worth disputing, and pre-fills evidence for the owner to submit themselves.",
+    "revenue": "Hypothesis (unvalidated): a share of recovered money (for example 20-30%) or a flat $49-99 a month per location. No competitor price was confirmed in this run; Orders.co advertises “No Recovery, No Fee” and Loop shows only a demo request.",
+    "gap": "None found for a new entrant. Otter (Revenue Recapture), Loop, Voosh, Orders.co, Restaurant365 and Deliverect (Reclaim) all advertise automated detection or filing of delivery disputes. Voosh was described as aimed at chains, but Otter and Orders.co sell to smaller operators, and Orders.co’s contingency model removes the price objection. The bigger obstacle is that DoorDash’s help center says using third parties to submit error-charge disputes goes against its portal terms, and it caps how many charges a merchant can dispute.",
+    "timing": "Industry attention is rising: Otter published a 2026 report on delivery errors and fraud, and press has covered restaurants over- or double-billed by DoorDash. But the same attention has drawn many vendors in.",
+    "fit": "Unconfirmed assumptions. A solo builder would need access to merchant payout data on three platforms that offer no open dispute API, would compete with funded vendors that already have integrations, and would carry platform risk from DoorDash’s terms.",
+    "risks": [
+      "DoorDash says third-party filing of error-charge disputes violates its Merchant Portal terms and limits how many charges a merchant can dispute.",
+      "Crowded: Otter, Loop, Voosh, Orders.co, Restaurant365 and Deliverect already sell recovery, some on contingency.",
+      "Data access depends on portal logins or POS integrations that platforms can block; Otter has publicly accused Toast of blocking its integration.",
+      "Recovery rates and loss figures come mostly from vendors with an interest in the problem."
+    ],
+    "pilot": [
+      "Before building, ask 10 independent restaurant owners with delivery volume whether they already use Otter, Orders.co or a POS add-on for disputes. Stop if 7 or more already use one or say the amounts are too small to bother.",
+      "Only if several do not, review one month of payout statements by hand for 3 restaurants and measure disputable charges. Stop if disputable charges average under $150 a month per location."
+    ],
+    "assumptions": [
+      "The 2.5-3% of revenue and 3.5% of orders figures come from vendors (Voosh’s CEO and Otter) and were not independently verified.",
+      "Whether Uber Eats and Grubhub restrict third-party dispute filing the way DoorDash does was not checked.",
+      "Competitor prices were not seen; Orders.co’s contingency rate is unknown."
+    ],
+    "level": "existing-spend",
+    "verdict": "Pass",
+    "verdictRationale": "The money lost to delivery error charges is real and operators say disputes are tedious, and vendor case studies show restaurant brands paying for automated recovery. But at least six vendors already sell this, one with no fee unless money is recovered, and DoorDash’s own terms prohibit third parties from filing disputes and cap how many a merchant may dispute, so any tool depends on a platform that can shut it out. No source showed an independent restaurant that tried these tools and found them lacking. This would move to Watch if delivery platforms opened a sanctioned dispute API, or if interviews found many independents with meaningful losses who are turned away by existing vendors.",
+    "nextStep": "Shelve. Revisit only if a delivery platform publishes a dispute API for partners, or if owner interviews show existing vendors ignore single locations.",
+    "evidence": "Researched report",
+    "status": "Real losses, already served by several recovery vendors and constrained by platform terms",
+    "sourceNote": "All page fetches failed in this run (the session’s network settings blocked every host tried), so every entry relies on search-result summaries and is unverified until re-fetched. Loss and recovery figures come from vendors or vendor executives quoted in trade press. Case studies are vendor-published. No Reddit or forum posts from restaurant owners were found in results.",
+    "addedAt": "2026-12-28",
+    "reviewedAt": "2026-12-28",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Trade press reports that a Georgia café owner wins back about 60% of disputed delivery chargebacks but that the process costs him time. Voosh’s CEO is quoted saying 2.5% to 3% of operators’ total revenue is caught up in disputes with delivery providers, operators say filing is so complicated and time-consuming that many brands do not file, and one franchisee said that 99% of the time they were not at fault.",
+        "label": "Restaurant Business: restaurants say they’re bearing the brunt of delivery chargebacks",
+        "url": "https://www.restaurantbusinessonline.com/technology/restaurants-say-theyre-bearing-brunt-delivery-chargebacks",
+        "sourceType": "news",
+        "supports": "Operators lose money and time disputing error charges, and many give up.",
+        "level": "costly-workaround",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Publication date not seen. The revenue share is a vendor executive’s estimate."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "DoorDash’s merchant help center says error charges are deducted from payouts and can be 25% to 100% of the item price plus tax; errors reported 72 hours or more after delivery are absorbed by DoorDash; merchants can dispute only a certain percentage of charges before contacting support; and using third parties to access the Merchant Portal or submit error-charge disputes goes against its portal terms.",
+        "label": "DoorDash Merchant Help: Understanding error charges and disputes",
+        "url": "https://help.doordash.com/en-us/merchants/article/what-are-order-error-adjustments",
+        "sourceType": "vendor",
+        "supports": "Defines the cost and shows the platform restricts third-party dispute filing.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Several regional versions of this page appeared; details were combined from their summaries and may differ by country."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": "2026",
+        "observation": "Otter’s 2026 guide claims 3.5% of delivery orders are flagged for errors or disputes and projects $1.8 billion in US delivery refund and fraud-related losses in 2026.",
+        "label": "Otter: The state of restaurant delivery errors and fraud 2026",
+        "url": "https://www.tryotter.com/resource/guides/the-state-of-restaurant-delivery-errors-fraud-2026",
+        "sourceType": "vendor",
+        "supports": "Size of the problem, as claimed by a vendor.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor figures with a commercial interest; methodology not seen."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Otter publishes a case study in which the Mr. Pickle’s sandwich franchise uses Otter’s Revenue Recapture tool, which Otter says automatically detects delivery errors and files disputes.",
+        "label": "Otter case study: Mr. Pickle’s and Revenue Recapture",
+        "url": "https://www.tryotter.com/blog/case-study/mr.-pickles-sandwich-shop-a-west-coast-favorite-kn",
+        "sourceType": "vendor",
+        "supports": "A restaurant brand pays for automated dispute recovery from an established vendor.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor-published case study; results and price not seen. A franchise, not a single independent restaurant."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "A case study says Rally’s (Arizona) used Loop AI to cut order errors and chargebacks by 60%, saving about $5,000 a year. Loop is described elsewhere as automating chargeback and refund recovery and sales reconciliation, with QuickBooks Online and Sage Intacct integrations; its pricing was not shown.",
+        "label": "Case study: Rally’s reduces order errors and chargebacks with Loop AI",
+        "url": "https://www.casestudies.com/company/loop-ai/case-study/rallys-az-reduces-order-errors-and-chargebacks-by-60-using-loop",
+        "sourceType": "vendor",
+        "supports": "Spend on recovery software exists; the per-location saving is modest.",
+        "level": "existing-spend",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Vendor-supplied case study; whether the saving covers one or several locations was not clear."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Orders.co advertises automated dispute management for delivery orders under a “No Recovery, No Fee” model.",
+        "label": "Orders.co: dispute management assistant",
+        "url": "https://orders.co/dispute-management-assistant/",
+        "sourceType": "vendor",
+        "supports": "Counterevidence: a contingency-priced competitor removes the cost objection for small restaurants.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Contingency rate not seen; vendor claim."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Restaurant365 markets automated dispute resolution software to recover lost restaurant revenue from delivery platforms.",
+        "label": "Restaurant365: automated dispute resolution",
+        "url": "https://www.restaurant365.com/accounting/automated-dispute-resolution/",
+        "sourceType": "vendor",
+        "supports": "Counterevidence: restaurant accounting platforms bundle dispute recovery.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the page title and a short description were seen; pricing not seen."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Deliverect, a delivery-integration platform, lists a product called Reclaim among its offerings, which appeared in results for delivery chargeback recovery.",
+        "label": "Deliverect: Reclaim",
+        "url": "https://www.deliverect.com/en/reclaim-by-deliverect",
+        "sourceType": "vendor",
+        "supports": "Counterevidence: delivery middleware vendors also offer recovery.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the page title was seen; what Reclaim does was inferred from the search context and is unverified."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "A California bakery is reported to have paid about $100,000 extra to DoorDash after being double-billed for eight years, with advice on how to avoid delivery overcharges.",
+        "label": "Moneywise: California bakery paid extra $100K to DoorDash after double-billing",
+        "url": "https://moneywise.com/news/california-bakery-paid-extra-100k-to-doordash-after-being-double-billed-for-8-years-how-to-avoid-delivery-overcharges",
+        "sourceType": "news",
+        "supports": "Payout errors can go unnoticed for years without reconciliation.",
+        "level": "costly-workaround",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. This concerns commission billing, not error charges; publication date not seen; a single case."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Otter’s parent company has publicly accused Toast of blocking new Otter customers from sending online orders into Toast’s POS.",
+        "label": "Nation’s Restaurant News: Kalanick calls out Toast for allegedly blocking Otter",
+        "url": "https://nrn.com/restaurant-technology/travis-kalanick-calls-out-toast-for-allegedly-blocking-otter",
+        "sourceType": "news",
+        "supports": "Integration access in restaurant tech can be cut off by platforms, a risk for any new entrant.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. One side’s account of a commercial dispute; date not seen."
+      }
+    ],
+    "sources": [
+      [
+        "Restaurant Business: restaurants say they’re bearing the brunt of delivery chargebacks",
+        "https://www.restaurantbusinessonline.com/technology/restaurants-say-theyre-bearing-brunt-delivery-chargebacks"
+      ],
+      [
+        "DoorDash Merchant Help: Understanding error charges and disputes",
+        "https://help.doordash.com/en-us/merchants/article/what-are-order-error-adjustments"
+      ],
+      [
+        "Otter: The state of restaurant delivery errors and fraud 2026",
+        "https://www.tryotter.com/resource/guides/the-state-of-restaurant-delivery-errors-fraud-2026"
+      ],
+      [
+        "Otter case study: Mr. Pickle’s and Revenue Recapture",
+        "https://www.tryotter.com/blog/case-study/mr.-pickles-sandwich-shop-a-west-coast-favorite-kn"
+      ],
+      [
+        "Case study: Rally’s reduces order errors and chargebacks with Loop AI",
+        "https://www.casestudies.com/company/loop-ai/case-study/rallys-az-reduces-order-errors-and-chargebacks-by-60-using-loop"
+      ],
+      [
+        "Orders.co: dispute management assistant",
+        "https://orders.co/dispute-management-assistant/"
+      ],
+      [
+        "Restaurant365: automated dispute resolution",
+        "https://www.restaurant365.com/accounting/automated-dispute-resolution/"
+      ],
+      [
+        "Deliverect: Reclaim",
+        "https://www.deliverect.com/en/reclaim-by-deliverect"
+      ],
+      [
+        "Moneywise: California bakery paid extra $100K to DoorDash after double-billing",
+        "https://moneywise.com/news/california-bakery-paid-extra-100k-to-doordash-after-being-double-billed-for-8-years-how-to-avoid-delivery-overcharges"
+      ],
+      [
+        "Nation’s Restaurant News: Kalanick calls out Toast for allegedly blocking Otter",
+        "https://nrn.com/restaurant-technology/travis-kalanick-calls-out-toast-for-allegedly-blocking-otter"
+      ]
+    ]
+  },
+  {
+    "id": "gmc-misrep-audit",
+    "name": "Listing Clearance",
+    "title": "Google Merchant Center “misrepresentation” suspension audit for small online shops",
+    "category": "Commerce",
+    "model": "B2B",
+    "type": "SaaS",
+    "summary": "A store audit that finds the inconsistencies behind Google Merchant Center “misrepresentation” suspensions so a small shop can fix them before appealing. Many merchants describe repeated rejected appeals, but free checkers and several Shopify apps already exist, freelancers sell fixes for $50-220, and Google’s review stays opaque whatever the tool says.",
+    "buyer": "Owners of small Shopify and WooCommerce stores that rely on Google Shopping ads or free listings. The owner both feels the pain and pays.",
+    "problem": "Google suspends Merchant Center accounts for “misrepresentation” without naming the exact cause. Merchants guess at fixes (policy pages, contact details, mismatched prices or shipping terms) and appeal; forum posts describe weeks or months of rejected appeals and cooldowns, during which Google Shopping traffic stops.",
+    "solution": "If pursued: a crawler that compares a store’s policy pages, checkout shipping rates, product feed and business details against Google’s published requirements and produces a ranked fix list and an appeal checklist.",
+    "revenue": "Hypothesis (unvalidated): a one-time audit at $29-79, or $9-19 a month for monitoring. Anchors are offers, not proof of buyers: one Upwork seller lists $50, $120 and $220 tiers for a fix, and AdNabu offers a free checker.",
+    "gap": "None found. AdNabu offers a free misrepresentation checker; Shopify’s app store lists GMC Shield, ShieldKit, ShopSniff and ComplianceGuard AI (which has a free audit tier); Google itself tells merchants to run an online shop audit against its checklist; and many freelancers sell manual fixes. The core uncertainty is Google’s decision, which no audit tool can guarantee to satisfy.",
+    "timing": "Complaints continue in 2025-2026 threads, and new Shopify apps for this keep appearing, which suggests the problem is active but also being competed for.",
+    "fit": "Unconfirmed assumptions. The crawler is feasible for a solo builder, but outcomes depend on Google’s opaque review, refunds and support requests would follow failed appeals, and distribution would mean competing in a crowded Shopify app category.",
+    "risks": [
+      "Google does not reveal the trigger, so an audit can pass a store that stays suspended, damaging trust in the tool.",
+      "Crowded: a free checker and at least four Shopify apps already target this, plus many low-cost freelancers.",
+      "Demand is episodic: a merchant needs help once per suspension, then churns.",
+      "Some suspensions reflect real problems (dropshipping claims, business identity) that software cannot fix."
+    ],
+    "pilot": [
+      "Before building, run the free AdNabu checker and two Shopify apps on 5 suspended stores from public forum threads (with permission). Stop if they already flag the issues that forum replies later identified as the cause.",
+      "Only if they miss common causes, offer a $49 manual audit in Shopify community threads. Stop if fewer than 5 of 30 merchants contacted pay."
+    ],
+    "assumptions": [
+      "Forum thread counts and dates were judged from search-result titles; many threads were seen only by title.",
+      "Shopify app details (checks, ratings, prices) come from listing summaries and were not verified.",
+      "Freelancer prices come from one listing and are not a market average."
+    ],
+    "level": "repeated-pain",
+    "verdict": "Pass",
+    "verdictRationale": "Small shops clearly and repeatedly struggle with misrepresentation suspensions and rejected appeals, as many Shopify Community threads show. But the audit the idea would sell already exists free (AdNabu) and in several Shopify apps, Google tells merchants to run the same checklist, and freelancers sell fixes for under $250. Because Google never states the exact trigger, no tool can promise reinstatement, so the product would carry support and refund load from outcomes it cannot control. This would move to Watch if Google published machine-readable reasons or an appeal API, or if testing showed the existing checkers miss a common, detectable cause.",
+    "nextStep": "Shelve. Revisit only if Google exposes specific suspension reasons, or if a test of existing checkers on real suspended stores shows they miss frequent causes.",
+    "evidence": "Researched report",
+    "status": "Real, repeated pain; free checkers, apps and cheap freelancers already cover the audit",
+    "sourceNote": "All page fetches failed in this run (the session’s network settings blocked every host tried), so every entry relies on search-result summaries and is unverified until re-fetched. Several forum threads were seen by title only. Freelancer and app listings are seller offers, not evidence that anyone buys.",
+    "addedAt": "2026-12-28",
+    "reviewedAt": "2026-12-28",
+    "evidenceLog": [
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "A merchant says they identified and fixed a likely cause of a misrepresentation suspension (a genuine price mismatch) but every appeal was still rejected, and notes that fixing one issue does not confirm it was the only signal.",
+        "label": "Shopify Community: Merchant Center misrepresentation – likely cause fixed, all appeals still rejected",
+        "url": "https://community.shopify.com/t/merchant-center-misrepresentation-likely-cause-identified-fixed-all-appeals-still-rejected-any-real-recovery-stories/658263",
+        "sourceType": "community",
+        "supports": "Customer voice: fixes do not reliably lead to reinstatement.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Date not seen."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "A Shopify merchant describes two months of struggling with a misrepresentation suspension and asks others to review their store.",
+        "label": "Shopify Community: Suspension for misrepresentation – 2 months of struggling",
+        "url": "https://community.shopify.com/t/suspension-for-misrepresentation-2-months-of-struggling-need-help-reviewing-my-shopify-store/583934",
+        "sourceType": "community",
+        "supports": "Suspensions can last months, implying lost Google Shopping sales.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the title was seen; date not seen."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "A merchant reports receiving a misrepresentation suspension right after starting a new website.",
+        "label": "Shopify Community: Misrepresentation suspension right after starting a new website",
+        "url": "https://community.shopify.com/t/received-google-merchant-center-misrepresentation-suspension-right-after-i-started-my-new-website/374862",
+        "sourceType": "community",
+        "supports": "New stores hit the problem early.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Only the title was seen; date not seen."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Other threads in the same results report that each rejected review starts a cooldown, that one user was on their last allowed appeal, and that Google does not say exactly what triggered a suspension.",
+        "label": "Shopify Community: Help with Google Merchant Center suspension for misrepresentation",
+        "url": "https://community.shopify.com/t/help-with-google-merchant-center-suspension-for-misrepresentation/371794",
+        "sourceType": "community",
+        "supports": "Opaque reasons and appeal limits are recurring complaints.",
+        "level": "repeated-pain",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. The summary blended several threads; which statement came from this specific thread is uncertain. Appeal limits and cooldowns are users’ claims, not confirmed Google policy."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Google’s misrepresentation policy page tells merchants who believe the suspension is an error to submit an appeal and explain why.",
+        "label": "Google Merchant Center Help: Misrepresentation policy",
+        "url": "https://support.google.com/merchants/answer/6150127",
+        "sourceType": "vendor",
+        "supports": "The decision and appeal stay with Google.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Policy details beyond the appeal guidance were not seen."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "Google’s help article on fixing Merchant Center policy issues says merchants using the Shopify Google & YouTube app should run an online shop audit against the misrepresentation policy and editorial requirements, then request a review.",
+        "label": "Google Merchant Center Help: Fix Merchant Center policy warnings and issues",
+        "url": "https://support.google.com/merchants/answer/13693195?hl=en",
+        "sourceType": "vendor",
+        "supports": "Counterevidence: Google already prescribes the self-audit.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. The checklist itself was not seen in full."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "A Search Engine Land guide says shipping methods, handling and shipping times, costs, return timelines, refund process, exceptions and restocking fees must exactly match between Merchant Center and the store’s policy pages.",
+        "label": "Search Engine Land: How to fix a suspended Google Merchant Center account",
+        "url": "https://searchengineland.com/fix-suspended-google-merchant-center-account-474404",
+        "sourceType": "news",
+        "supports": "Many causes are detectable consistency checks, which existing tools also target.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Publication date not seen; one practitioner’s case study."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "AdNabu offers a free AI-powered Misrepresentation Checker that crawls a store’s homepage, contact page, policy pages and product listings for Google Shopping policy issues.",
+        "label": "AdNabu: Google Merchant Center Misrepresentation Checker",
+        "url": "https://adnabu.com/free-tools/misrepresentation-checker",
+        "sourceType": "vendor",
+        "supports": "Counterevidence: the core audit is already free.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Accuracy not verified."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "GMC Shield on the Shopify App Store says it combines 25 deterministic compliance checks with AI to detect contradictions across refund policy, shipping policy, FAQ, footer and live checkout shipping rates. Results also listed ShieldKit (a 10-point scan), ShopSniff and ComplianceGuard AI (free audit-only tier, 3.7 rating from 3 reviews).",
+        "label": "Shopify App Store: GMC Shield – Misrepresentation",
+        "url": "https://apps.shopify.com/gmc-shield-ai",
+        "sourceType": "vendor",
+        "supports": "Counterevidence: several Shopify apps already sell this audit.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Listing claims; prices and install counts not seen. The other apps’ details came from the same summary."
+      },
+      {
+        "observedAt": "2026-12-28",
+        "publishedAt": null,
+        "observation": "An Upwork seller offers to recover suspended Merchant Center accounts with Starter $50, Standard $120 and Advanced $220 tiers; many similar Fiverr gigs appeared in results.",
+        "label": "Upwork service: Recover suspended Google Merchant account (misrepresentation)",
+        "url": "https://www.upwork.com/services/product/marketing-a-approved-google-merchant-center-account-after-misrepresentation-1910585954507252841",
+        "sourceType": "vendor",
+        "supports": "Cheap manual fixes set a low price ceiling.",
+        "level": "context",
+        "limitations": "Seen only in search-result summaries; page fetches failed in this run (this session’s network settings blocked the host), so wording is unverified. Seller offer, not proof of buyers; one listing, not a market average."
+      }
+    ],
+    "sources": [
+      [
+        "Shopify Community: Merchant Center misrepresentation – likely cause fixed, all appeals still rejected",
+        "https://community.shopify.com/t/merchant-center-misrepresentation-likely-cause-identified-fixed-all-appeals-still-rejected-any-real-recovery-stories/658263"
+      ],
+      [
+        "Shopify Community: Suspension for misrepresentation – 2 months of struggling",
+        "https://community.shopify.com/t/suspension-for-misrepresentation-2-months-of-struggling-need-help-reviewing-my-shopify-store/583934"
+      ],
+      [
+        "Shopify Community: Misrepresentation suspension right after starting a new website",
+        "https://community.shopify.com/t/received-google-merchant-center-misrepresentation-suspension-right-after-i-started-my-new-website/374862"
+      ],
+      [
+        "Shopify Community: Help with Google Merchant Center suspension for misrepresentation",
+        "https://community.shopify.com/t/help-with-google-merchant-center-suspension-for-misrepresentation/371794"
+      ],
+      [
+        "Google Merchant Center Help: Misrepresentation policy",
+        "https://support.google.com/merchants/answer/6150127"
+      ],
+      [
+        "Google Merchant Center Help: Fix Merchant Center policy warnings and issues",
+        "https://support.google.com/merchants/answer/13693195?hl=en"
+      ],
+      [
+        "Search Engine Land: How to fix a suspended Google Merchant Center account",
+        "https://searchengineland.com/fix-suspended-google-merchant-center-account-474404"
+      ],
+      [
+        "AdNabu: Google Merchant Center Misrepresentation Checker",
+        "https://adnabu.com/free-tools/misrepresentation-checker"
+      ],
+      [
+        "Shopify App Store: GMC Shield – Misrepresentation",
+        "https://apps.shopify.com/gmc-shield-ai"
+      ],
+      [
+        "Upwork service: Recover suspended Google Merchant account (misrepresentation)",
+        "https://www.upwork.com/services/product/marketing-a-approved-google-merchant-center-account-after-misrepresentation-1910585954507252841"
       ]
     ]
   }
